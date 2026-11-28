@@ -4,25 +4,29 @@ Stan: 28 listopada 2026. Agent przygotowuje kod, backend, testy, dokumentację i
 Właściciel sprawdza i scala PR-y. Produkcyjne SQL/sekrety wymagają właściciela;
 nie wykonywać ich w tle. Brak informacji właściciela nie oznacza zgody na merge.
 
-## Bieżące przekazanie — #51 scalony, SQL nadal odłożony
+## Bieżące przekazanie — #52 scalony, Supabase bez zmian
 
-#51 scalony 28 listopada (`42e6013`), potwierdzenie właściciela i GitHub.
-Partie 07 (#50) i 08 (#51) mają przygotowane 6 par trasa/POI, ale SQL nadal
-czeka na wspólne okno. Nie powtarzać merge ani zakończonych importów #37/#38/#40.
+Właściciel potwierdził: „Merged ale Supabase nie ruszałem”. GitHub potwierdza
+#52 scalony 28 listopada (`f9e9ed7`). Partie 07 (#50), 08 (#51) i 09 (#52)
+są scalone w kodzie, ale **żaden SQL 07–09 nie został wykonany**. Nie prosić
+o ponowienie merge #50–#52 ani zakończonych importów #37/#38/#40.
 
-Kolejna partia 09: Trojak i Ptasia Kopa, 2 trasy, 2 POI, 16 tekstów i 270
-źródłowych wysokości. Ptasia Kopa zachowuje pełne 9 segmentów oficjalnego GPX PTTK.
-Sokolik odłożony: zamknięta platforma/czerwone podejście wymagają osobnego
-przeglądu dostępności; szczegóły w `docs/catalogue/nonkgp-09/unresolved.json`.
+Gotowe przyszłe okno: `docs/catalogue/nonkgp-07-09/README.md`, jeden `apply.sql`
+i `verify.sql`, 8 tras, 8 POI, 64 teksty. Pozostaje odłożone. Kod przygotowuje
+17 profili / 2637 próbek; wdrożone dane nadal obsługują 9 / 1278.
+Publiczne braki pozostają 32 bez trasy / 35 bez POI poza KGP; nie odejmować
+od nich przygotowanych pakietów. Przewidywane 24/27 wymaga późniejszego importu.
 
-Aktualne przyszłe okno to `docs/catalogue/nonkgp-07-09/README.md`: jeden
-`apply.sql` i jeden `verify.sql`, 8 par, 64 tłumaczenia. SQL **niewykonany**.
-Kod przygotowuje 17 profili / 2637 próbek, produkcja nadal ma 9 / 1278.
-Przygotowanych partii nie odejmować od publicznych braków: 32 bez tras, 35 bez POI
-poza KGP. Po przyszłym potwierdzonym imporcie 07–09 oczekujemy 24/27; to nie obecny wynik.
+PR #53 dodaje datowany komunikat dostępu na stronie Sokolika (id 44,
+slug `sokolik-wielki`), widoczny we wszystkich zakładkach i czterech językach.
+To frontend: wymaga wyłącznie merge, bez SQL i konfiguracji. Podaje publikację
+źródła 2 listopada 2024 i sprawdzenie 28 listopada 2026 jako osobne daty,
+nie deklaruje statusu na żywo ani otwarcia w planowanym terminie remontu.
+Źródła, zakres i utrzymanie: `docs/access-notices/sokolik/README.md`.
+Nie zmienia pinezki, wysokości, pasma, opisu w bazie ani odłożonego pakietu 07–09.
 
-Testy pozostają na przypiętej stabilnej wersji Playwright 1.64.1 z #51;
-nie usuwać kontroli ARIA/Axe ani wracać do 1.65.x bez sprawdzenia poprawionego silnika.
+Playwright pozostaje przypięty do stabilnej 1.64.1 z #51. Wszystkie przeglądarki
+i skany ARIA/Axe pozostają włączone. Nie wracać do błędnej 1.65.x bez sprawdzenia poprawki.
 
 ## Pięć etapów frontendu — ukończone
 

@@ -20,6 +20,7 @@ import { formatDuration } from '../utils/format';
 import { parseCoordinates } from '../utils/coordinates';
 import PeakDaylightCard from '../features/daylight/PeakDaylightCard';
 import { useHeightVariable } from '../hooks/useHeightVariable';
+import PeakAccessNotice from '../features/access-notices/PeakAccessNotice';
 
 export default function PeakDetailsPage({ lang = 'pl' }) {
   const measureTabs = useHeightVariable('--peak-tabs-height');
@@ -359,6 +360,8 @@ export default function PeakDetailsPage({ lang = 'pl' }) {
           <p style={heroSubtitle}>{labels.descriptionMissing}</p>
         )}
       </section>
+
+      <PeakAccessNotice peak={peak} lang={lang} />
 
       {/* Tab navigation */}
 

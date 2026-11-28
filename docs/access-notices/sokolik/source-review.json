@@ -1,0 +1,38 @@
+{
+  "reviewed_on": "2026-11-28",
+  "production_writes": false,
+  "scope": "Sokolik viewing platform and stairs, not a blanket closure of the mountain range. This is a dated source advisory, not live access status.",
+  "identity": {
+    "id": 44,
+    "slug": "sokolik-wielki"
+  },
+  "primary_source": {
+    "url": "https://sniezka.wroclaw.lasy.gov.pl/aktualnosci/-/asset_publisher/awblERDC1Zrx/content/zamknieta-platforma-na-sokoliku-duzym",
+    "published_on": "2024-11-02",
+    "http_status": 200,
+    "retrieval": "Direct public HTTP read on review day; browser search fetch also returned 403 in one attempt.",
+    "observed_content": "Forestry closes the platform and stairs pending renovation. No reopening is confirmed by this notice.",
+    "snapshot_sha256": "67e97f021638acc9edbcd7083f417da0c1163fa190e90e809d1cfd16f77812c1"
+  },
+  "official_pttk_confirmation": {
+    "url": "https://www.pttk-jg.pl/na-szlaku/szlaki/2606-zamkniecie-wejscia-na-platforme-na-sokolik-duzy.html",
+    "published_on": "2024-11-06",
+    "http_status": 200,
+    "observed_content": "Official PTTK notice relays the forestry decision to close access until necessary repairs.",
+    "snapshot_sha256": "de41ea44c3a0fc45060933564b0e322cee4223ff716c96950e8b6804260d43da"
+  },
+  "current_route_observation": {
+    "observed_at": "2026-11-28T20:31:17.242289+00:00",
+    "url": "https://mapa-turystyczna.pl/route?q=50.863113,15.872685;50.869599,15.869221",
+    "notices": [
+      "Trasa zawiera odcinek zamknięty do odwołania (remont).",
+      "Szlak zamknięty do odwołania (remont platformy widokowej na Sokoliku)."
+    ]
+  },
+  "manager_updates": {
+    "url": "https://sniezka.wroclaw.lasy.gov.pl/aktualnosci",
+    "http_status": 200
+  },
+  "review_conclusion": "Reopening was not confirmed during this review. Show the original publication date, source-review date and manager update link; do not infer opening from a planned construction end date.",
+  "database": "No update, import, SQL, cron, mail or secrets. The existing four-language peak descriptions are preserved."
+}
