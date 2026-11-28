@@ -17,7 +17,7 @@ i `verify.sql`, 8 tras, 8 POI, 64 teksty. Pozostaje odłożone. Kod przygotowuje
 Publiczne braki pozostają 32 bez trasy / 35 bez POI poza KGP; nie odejmować
 od nich przygotowanych pakietów. Przewidywane 24/27 wymaga późniejszego importu.
 
-Kolejny PR dodaje datowany komunikat dostępu na stronie Sokolika (id 44,
+PR #53 dodaje datowany komunikat dostępu na stronie Sokolika (id 44,
 slug `sokolik-wielki`), widoczny we wszystkich zakładkach i czterech językach.
 To frontend: wymaga wyłącznie merge, bez SQL i konfiguracji. Podaje publikację
 źródła 2 listopada 2024 i sprawdzenie 28 listopada 2026 jako osobne daty,
