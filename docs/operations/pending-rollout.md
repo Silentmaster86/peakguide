@@ -16,9 +16,19 @@ Oczekiwane 8 wierszy z trasą/POI/geometrią po 1, czterema językami i obiema
 flagami `true`. [Instrukcja](../catalogue/nonkgp-07-09/README.md). Starych
 indywidualnych i wspólnych pakietów nie wykonywać jako osobnych nowych zadań.
 
-Produkcja nadal: 9 profili / 1278 próbek; kod przygotowuje 17 / 2637.
-Komunikat dostępu Sokolika w PR #53 jest zmianą frontendu, wymagającą tylko merge.
-Nie powiększa ani nie zmienia odłożonego pakietu SQL.
+Produkcja nadal: 9 profili / 1278 próbek; kod przygotowuje 30 / 5480.
+#53 scalony (`aa06231`); komunikat Sokolika sprawdzono na produkcji w czterech
+językach. [Raport](../access-notices/sokolik/production-rollout-53.json). Bez zaległego
+merge lub SQL dla #53. Nie powiększa ani nie zmienia odłożonego pakietu SQL.
+
+## 13 profili nonkgp-02/03/04 — przygotowane, tylko merge
+
+13 tras z partii 02/03/04 już istnieje w produkcji (id 43–55). Dodano
+2843 źródłowe wysokości. Pełna geometria i adresy
+źródłowe ponownie porównane z publicznymi rekordami. Po merge i publicznej
+kontroli będzie 22 profili / 4121 próbek na produkcji.
+**Nie uruchamiać ponownie SQL nonkgp-02/03/04.**
+[Źródła i kontrole](../catalogue/elevation-profiles/nonkgp-02-04/README.md).
 
 ## Import #40 — zakończony
 

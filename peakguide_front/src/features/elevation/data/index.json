@@ -83,5 +83,70 @@
     "peak_id": 51,
     "gpx_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/2872",
     "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/2872-dolnoslaskie-schr-harcowka-ptasia-kopa"
+  },
+  "rotunda-regietow-czerwony-wejscie": {
+    "peak_id": 74,
+    "gpx_url": "https://mapa-turystyczna.pl/route/qjms.gpx",
+    "geometry_source_url": "https://mapa-turystyczna.pl/route/qjms"
+  },
+  "niemcowa-piwniczna-pkp-zolty-wejscie": {
+    "peak_id": 68,
+    "gpx_url": "https://malopolska.szlaki.pttk.pl/item/gpx/659",
+    "geometry_source_url": "https://malopolska.szlaki.pttk.pl/659-pttk-malopolska-piwniczna-zdroj-pkp-niemcowa"
+  },
+  "barania-gora-wisla-czarne-niebieski-wejscie": {
+    "peak_id": 77,
+    "gpx_url": "https://mapa-turystyczna.pl/route/p540.gpx",
+    "geometry_source_url": "https://mapa-turystyczna.pl/route/p540"
+  },
+  "klimczok-szczyrk-niebieski-czarny-wejscie": {
+    "peak_id": 78,
+    "gpx_url": "https://mapa-turystyczna.pl/route/3s6.gpx",
+    "geometry_source_url": "https://mapa-turystyczna.pl/route/3s6"
+  },
+  "cwilin-gruszowiec-niebieski-wejscie": {
+    "peak_id": 72,
+    "gpx_url": "https://mapa-turystyczna.pl/route/15kp3.gpx",
+    "geometry_source_url": "https://mapa-turystyczna.pl/route/15kp3"
+  },
+  "lyzka-przyszowa-czarny-wejscie": {
+    "peak_id": 71,
+    "gpx_url": "https://mapa-turystyczna.pl/route/3vfnn.gpx",
+    "geometry_source_url": "https://mapa-turystyczna.pl/route/3vfnn"
+  },
+  "mala-babia-markowe-brona-wejscie": {
+    "peak_id": 61,
+    "gpx_url": "https://mapa-turystyczna.pl/route/3bm9s.gpx",
+    "geometry_source_url": "https://mapa-turystyczna.pl/route/3bm9s"
+  },
+  "polica-krowiarki-czerwony-wejscie": {
+    "peak_id": 62,
+    "gpx_url": "https://mapa-turystyczna.pl/route/my5.gpx",
+    "geometry_source_url": "https://mapa-turystyczna.pl/route/my5"
+  },
+  "halicz-wolosate-bukowska-rozsypaniec-wejscie": {
+    "peak_id": 64,
+    "gpx_url": "https://mapa-turystyczna.pl/route/fz6f.gpx",
+    "geometry_source_url": "https://mapa-turystyczna.pl/route/fz6f"
+  },
+  "krzemien-wolosate-szlak-pod-wierzcholkiem": {
+    "peak_id": 63,
+    "gpx_url": "https://mapa-turystyczna.pl/route/export?q=49.0621450,22.6862450;49.0865370,22.7375980",
+    "geometry_source_url": "https://mapa-turystyczna.pl/route?q=49.0621450,22.6862450;49.0865370,22.7375980"
+  },
+  "jaworzyna-kamienicka-turbacz-polana-przejscie": {
+    "peak_id": 66,
+    "gpx_url": "https://mapa-turystyczna.pl/route/3n28c.gpx",
+    "geometry_source_url": "https://mapa-turystyczna.pl/route/3n28c"
+  },
+  "kudlon-przyslop-podskaly-wejscie": {
+    "peak_id": 65,
+    "gpx_url": "https://mapa-turystyczna.pl/route/export?q=49.5937260,20.2245920;49.5725870,20.1762270",
+    "geometry_source_url": "https://mapa-turystyczna.pl/route?q=49.5937260,20.2245920;49.5725870,20.1762270"
+  },
+  "jelenia-kopa-przelecz-klodzka-niebieski": {
+    "peak_id": 141,
+    "gpx_url": "https://mapa-turystyczna.pl/route/export?q=50.4313700,16.7649340;50.4478120,16.7578330",
+    "geometry_source_url": "https://mapa-turystyczna.pl/route?q=50.4313700,16.7649340;50.4478120,16.7578330"
   }
 }

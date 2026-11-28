@@ -1,0 +1,125 @@
+{
+  "checked_at": "2026-11-28T21:09:56.736Z",
+  "method": "Read-only production browser responses; compare exact identity, GPX/source URLs and every geometry coordinate",
+  "production_writes": false,
+  "checks": [
+    {
+      "trail_slug": "rotunda-regietow-czerwony-wejscie",
+      "peak_slug": "rotunda",
+      "peak_id": 74,
+      "public_route_id": 43,
+      "review_matches": true,
+      "gpx_source_and_full_geometry_match": true,
+      "profile_ui_status": "not_yet_deployed"
+    },
+    {
+      "trail_slug": "niemcowa-piwniczna-pkp-zolty-wejscie",
+      "peak_slug": "niemcowa",
+      "peak_id": 68,
+      "public_route_id": 44,
+      "review_matches": true,
+      "gpx_source_and_full_geometry_match": true,
+      "profile_ui_status": "not_yet_deployed"
+    },
+    {
+      "trail_slug": "barania-gora-wisla-czarne-niebieski-wejscie",
+      "peak_slug": "barania-gora",
+      "peak_id": 77,
+      "public_route_id": 45,
+      "review_matches": true,
+      "gpx_source_and_full_geometry_match": true,
+      "profile_ui_status": "not_yet_deployed"
+    },
+    {
+      "trail_slug": "klimczok-szczyrk-niebieski-czarny-wejscie",
+      "peak_slug": "klimczok",
+      "peak_id": 78,
+      "public_route_id": 46,
+      "review_matches": true,
+      "gpx_source_and_full_geometry_match": true,
+      "profile_ui_status": "not_yet_deployed"
+    },
+    {
+      "trail_slug": "cwilin-gruszowiec-niebieski-wejscie",
+      "peak_slug": "cwilin",
+      "peak_id": 72,
+      "public_route_id": 47,
+      "review_matches": true,
+      "gpx_source_and_full_geometry_match": true,
+      "profile_ui_status": "not_yet_deployed"
+    },
+    {
+      "trail_slug": "lyzka-przyszowa-czarny-wejscie",
+      "peak_slug": "lakowa-wyspowy",
+      "peak_id": 71,
+      "public_route_id": 48,
+      "review_matches": true,
+      "gpx_source_and_full_geometry_match": true,
+      "profile_ui_status": "not_yet_deployed"
+    },
+    {
+      "trail_slug": "mala-babia-markowe-brona-wejscie",
+      "peak_slug": "maly-babia-gora",
+      "peak_id": 61,
+      "public_route_id": 49,
+      "review_matches": true,
+      "gpx_source_and_full_geometry_match": true,
+      "profile_ui_status": "not_yet_deployed"
+    },
+    {
+      "trail_slug": "polica-krowiarki-czerwony-wejscie",
+      "peak_slug": "polica",
+      "peak_id": 62,
+      "public_route_id": 50,
+      "review_matches": true,
+      "gpx_source_and_full_geometry_match": true,
+      "profile_ui_status": "not_yet_deployed"
+    },
+    {
+      "trail_slug": "halicz-wolosate-bukowska-rozsypaniec-wejscie",
+      "peak_slug": "halicz",
+      "peak_id": 64,
+      "public_route_id": 51,
+      "review_matches": true,
+      "gpx_source_and_full_geometry_match": true,
+      "profile_ui_status": "not_yet_deployed"
+    },
+    {
+      "trail_slug": "krzemien-wolosate-szlak-pod-wierzcholkiem",
+      "peak_slug": "krzemien",
+      "peak_id": 63,
+      "public_route_id": 52,
+      "review_matches": true,
+      "gpx_source_and_full_geometry_match": true,
+      "profile_ui_status": "not_yet_deployed"
+    },
+    {
+      "trail_slug": "jaworzyna-kamienicka-turbacz-polana-przejscie",
+      "peak_slug": "jaworzyna-kamienicka",
+      "peak_id": 66,
+      "public_route_id": 53,
+      "review_matches": true,
+      "gpx_source_and_full_geometry_match": true,
+      "profile_ui_status": "not_yet_deployed"
+    },
+    {
+      "trail_slug": "kudlon-przyslop-podskaly-wejscie",
+      "peak_slug": "kudlon",
+      "peak_id": 65,
+      "public_route_id": 54,
+      "review_matches": true,
+      "gpx_source_and_full_geometry_match": true,
+      "profile_ui_status": "not_yet_deployed"
+    },
+    {
+      "trail_slug": "jelenia-kopa-przelecz-klodzka-niebieski",
+      "peak_slug": "jelenia-kopa",
+      "peak_id": 141,
+      "public_route_id": 55,
+      "review_matches": true,
+      "gpx_source_and_full_geometry_match": true,
+      "profile_ui_status": "not_yet_deployed"
+    }
+  ],
+  "additional_checked_at": "2026-11-28T21:17:19.807Z"
+}

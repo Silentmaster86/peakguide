@@ -1,0 +1,44 @@
+{
+  "checked_at": "2026-11-28T21:08:03.592Z",
+  "base": "https://peak-guide.netlify.app",
+  "data_mode": "Production public catalogue and deployed frontend; read-only anonymous browsing, not SQL import",
+  "production_writes": false,
+  "checks": [
+    {
+      "lang": "pl",
+      "theme": "light",
+      "width": 390,
+      "real_public_record": true,
+      "all_tabs": true,
+      "axe_violations": 0,
+      "no_overflow": true
+    },
+    {
+      "lang": "en",
+      "theme": "dark",
+      "width": 1440,
+      "real_public_record": true,
+      "all_tabs": true,
+      "axe_violations": 0,
+      "no_overflow": true
+    },
+    {
+      "lang": "ua",
+      "theme": "light",
+      "width": 390,
+      "real_public_record": true,
+      "all_tabs": true,
+      "axe_violations": 0,
+      "no_overflow": true
+    },
+    {
+      "lang": "zh",
+      "theme": "dark",
+      "width": 1440,
+      "real_public_record": true,
+      "all_tabs": true,
+      "axe_violations": 0,
+      "no_overflow": true
+    }
+  ]
+}
