@@ -13,7 +13,7 @@ z #36/#37/#38. Dodajemy wykresy wysokości dla tych samych wariantów;
 | Barania Góra | [Źródło](https://mapa-turystyczna.pl/route/p540) | 295 | 1 | 566–1220 m |
 | Klimczok | [Źródło](https://mapa-turystyczna.pl/route/3s6) | 271 | 1 | 514–1117 m |
 | Ćwilin | [Źródło](https://mapa-turystyczna.pl/route/15kp3) | 136 | 1 | 676–1072 m |
-| Łąkowa | [Źródło](https://mapa-turystyczna.pl/route/3vfnn) | 175 | 1 | 421–800 m |
+| Łyżka (zachowany slug `lakowa-wyspowy`) | [Źródło](https://mapa-turystyczna.pl/route/3vfnn) | 175 | 1 | 421–800 m |
 | Mała Babia Góra | [Źródło](https://mapa-turystyczna.pl/route/3bm9s) | 149 | 1 | 1188–1517 m |
 | Polica | [Źródło](https://mapa-turystyczna.pl/route/my5) | 225 | 1 | 1012–1369 m |
 | Halicz | [Źródło](https://mapa-turystyczna.pl/route/fz6f) | 518 | 1 | 727–1333 m |
@@ -29,6 +29,9 @@ Pozostałe 12 profili ma po jednym segmencie. Nie dodano dystansu między
 segmentami. Wysokość końca GPX nie nadpisuje wysokości szczytu w bazie;
 profil opisuje ślad źródłowy, nie nowy pomiar szczytu. Dotychczasowe
 warianty, dystanse, podejścia, czasy i ostrzeżenia tras pozostają bez zmian.
+Profil przypisany Krzemieniowi dotyczy istniejącego legalnego szlaku pod
+wierzchołkiem, nie wejścia na sam szczyt. Zachowano też istniejące adresy
+`lakowa-wyspowy` dla Łyżki i `maly-babia-gora` dla Małej Babiej Góry.
 
 [Ponowny odczyt 13 źródeł](source-review.json) potwierdza zgodność pełnych
 fingerprintów GPX z wcześniejszymi przeglądami, wszystkich współrzędnych oraz
