@@ -4,7 +4,18 @@ Stan: 28 listopada 2026. Agent przygotowuje kod, backend, testy, dokumentację i
 Właściciel sprawdza i scala PR-y. Produkcyjne SQL/sekrety wymagają właściciela;
 nie wykonywać ich w tle. Brak informacji właściciela nie oznacza zgody na merge.
 
-## Bieżące przekazanie — #52 scalony, Supabase bez zmian
+## Bieżące przekazanie — #53 wdrożony, Supabase bez zmian
+
+#53 scalony (`aa06231`, 28 listopada 21:07 UTC), potwierdzenie właściciela i GitHub.
+Komunikat Sokolika sprawdzono na produkcji w czterech językach:
+[raport](../access-notices/sokolik/production-rollout-53.json). Bez zaległego merge/SQL.
+
+Przygotowano cztery profile już wdrożonych tras nonkgp-02: Rotunda, Niemcowa,
+Barania Góra, Klimczok. 805 źródłowych wysokości, publiczne trasy id 43–46 zgodne
+z pełną geometrią i źródłami. [Zakres i źródła](../catalogue/elevation-profiles/nonkgp-02/README.md).
+Tylko merge; **nie powtarzać SQL nonkgp-02**. Do tego merge i kontroli produkcja
+ma nadal 9 profili / 1278 próbek; po wdrożeniu będzie 13 / 2083. Kod przygotowuje
+21 / 3442, z czego osiem profili nadal czeka na SQL 07–09.
 
 Właściciel potwierdził: „Merged ale Supabase nie ruszałem”. GitHub potwierdza
 #52 scalony 28 listopada (`f9e9ed7`). Partie 07 (#50), 08 (#51) i 09 (#52)
@@ -13,13 +24,13 @@ o ponowienie merge #50–#52 ani zakończonych importów #37/#38/#40.
 
 Gotowe przyszłe okno: `docs/catalogue/nonkgp-07-09/README.md`, jeden `apply.sql`
 i `verify.sql`, 8 tras, 8 POI, 64 teksty. Pozostaje odłożone. Kod przygotowuje
-17 profili / 2637 próbek; wdrożone dane nadal obsługują 9 / 1278.
+21 profili / 3442 próbek; wdrożone dane nadal obsługują 9 / 1278.
 Publiczne braki pozostają 32 bez trasy / 35 bez POI poza KGP; nie odejmować
 od nich przygotowanych pakietów. Przewidywane 24/27 wymaga późniejszego importu.
 
-PR #53 dodaje datowany komunikat dostępu na stronie Sokolika (id 44,
+#53 wdrożył datowany komunikat dostępu na stronie Sokolika (id 44,
 slug `sokolik-wielki`), widoczny we wszystkich zakładkach i czterech językach.
-To frontend: wymaga wyłącznie merge, bez SQL i konfiguracji. Podaje publikację
+Merge i publiczna kontrola są zakończone; bez zaległego SQL i konfiguracji. Podaje publikację
 źródła 2 listopada 2024 i sprawdzenie 28 listopada 2026 jako osobne daty,
 nie deklaruje statusu na żywo ani otwarcia w planowanym terminie remontu.
 Źródła, zakres i utrzymanie: `docs/access-notices/sokolik/README.md`.
@@ -65,7 +76,7 @@ wykresów, koniec suwaka klawiaturą, cztery języki, Light/Dark i 320/390/1440 
 Nie ma zaległego merge ani SQL dla #48.
 
 Utrzymanie: `python scripts/build_elevation_profiles.py --check` porównuje
-artefakty i tożsamości z jawną listą partii nonkgp-01, nonkgp-05, nonkgp-06 oraz przygotowanymi nonkgp-07, nonkgp-08 i nonkgp-09.
+artefakty i tożsamości z jawną listą partii nonkgp-01, nonkgp-02, nonkgp-05, nonkgp-06 oraz przygotowanymi nonkgp-07, nonkgp-08 i nonkgp-09.
 `--check --check-sources` dodatkowo czyta przejrzane publiczne GPX i odmawia
 po zmianie pełnego fingerprintu lub próbek. Nie przyjmuje dowolnej ścieżki partii.
 `docs/catalogue/elevation-profiles/review.json` zawiera sprawdzone wysokości

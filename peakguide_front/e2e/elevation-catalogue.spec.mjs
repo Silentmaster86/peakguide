@@ -3,7 +3,7 @@ import {readFileSync} from 'node:fs';
 import {profileText} from '../src/features/elevation/text.js';
 import {localeFor} from '../src/utils/format.js';
 const languages=['pl','en','ua','zh'];
-const trails=['nonkgp-05','nonkgp-06'].flatMap(batch=>JSON.parse(readFileSync(new URL(`../../docs/catalogue/${batch}/records.json`,import.meta.url),'utf8')).filter(row=>row.kind==='trail').map(row=>row.body));
+const trails=['nonkgp-05','nonkgp-06','nonkgp-02'].flatMap(batch=>JSON.parse(readFileSync(new URL(`../../docs/catalogue/${batch}/records.json`,import.meta.url),'utf8')).filter(row=>row.kind==='trail').map(row=>row.body));
 for(const [i,body]of trails.entries())test(`reviewed profile: ${body.peak_slug}`,async({page})=>{
  const data=JSON.parse(readFileSync(new URL(`../src/features/elevation/data/${body.slug}.json`,import.meta.url),'utf8'));
  const lang=languages[i%languages.length],theme=i%2?'dark':'light',t=profileText[lang];

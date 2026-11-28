@@ -16,9 +16,19 @@ Oczekiwane 8 wierszy z trasą/POI/geometrią po 1, czterema językami i obiema
 flagami `true`. [Instrukcja](../catalogue/nonkgp-07-09/README.md). Starych
 indywidualnych i wspólnych pakietów nie wykonywać jako osobnych nowych zadań.
 
-Produkcja nadal: 9 profili / 1278 próbek; kod przygotowuje 17 / 2637.
-Komunikat dostępu Sokolika w PR #53 jest zmianą frontendu, wymagającą tylko merge.
-Nie powiększa ani nie zmienia odłożonego pakietu SQL.
+Produkcja nadal: 9 profili / 1278 próbek; kod przygotowuje 21 / 3442.
+#53 scalony (`aa06231`); komunikat Sokolika sprawdzono na produkcji w czterech
+językach. [Raport](../access-notices/sokolik/production-rollout-53.json). Bez zaległego
+merge lub SQL dla #53. Nie powiększa ani nie zmienia odłożonego pakietu SQL.
+
+## Cztery profile nonkgp-02 — przygotowane, tylko merge
+
+Rotunda, Niemcowa, Barania Góra i Klimczok: 805 źródłowych wysokości,
+cztery trasy już istnieją w produkcji (id 43–46). Pełna geometria i adresy
+źródłowe ponownie porównane z publicznymi rekordami. Po merge i publicznej
+kontroli będzie 13 profili / 2083 próbek na produkcji.
+**Nie uruchamiać ponownie SQL nonkgp-02.**
+[Źródła i kontrole](../catalogue/elevation-profiles/nonkgp-02/README.md).
 
 ## Import #40 — zakończony
 
