@@ -10,12 +10,12 @@ Języki UI/danych: pl/en/ua/zh; poczta: pl/en/uk/zh. Chiński uproszczony.
 Komunikat Sokolika sprawdzono na produkcji w czterech językach:
 [raport](../access-notices/sokolik/production-rollout-53.json). Bez zaległego merge/SQL.
 
-Przygotowano cztery profile już wdrożonych tras nonkgp-02: Rotunda, Niemcowa,
-Barania Góra, Klimczok. 805 źródłowych wysokości, publiczne trasy id 43–46 zgodne
-z pełną geometrią i źródłami. [Zakres i źródła](../catalogue/elevation-profiles/nonkgp-02/README.md).
-Tylko merge; **nie powtarzać SQL nonkgp-02**. Do tego merge i kontroli produkcja
-ma nadal 9 profili / 1278 próbek; po wdrożeniu będzie 13 / 2083. Kod przygotowuje
-21 / 3442, z czego osiem profili nadal czeka na SQL 07–09.
+Przygotowano 13 profili już wdrożonych tras nonkgp-02/03/04. 2843 źródłowe
+wysokości, publiczne trasy id 43–55 zgodne
+z pełną geometrią i źródłami. [Zakres i źródła](../catalogue/elevation-profiles/nonkgp-02-04/README.md).
+Tylko merge; **nie powtarzać SQL nonkgp-02/03/04**. Do tego merge i kontroli produkcja
+ma nadal 9 profili / 1278 próbek; po wdrożeniu będzie 22 / 4121. Kod przygotowuje
+30 / 5480, z czego osiem profili nadal czeka na SQL 07–09.
 
 Właściciel potwierdził: „Merged ale Supabase nie ruszałem”. GitHub potwierdza
 #52 scalony 28 listopada (`f9e9ed7`). Partie 07 (#50), 08 (#51) i 09 (#52)
@@ -24,7 +24,7 @@ o ponowienie merge #50–#52 ani zakończonych importów #37/#38/#40.
 
 Gotowe przyszłe okno: `docs/catalogue/nonkgp-07-09/README.md`, jeden `apply.sql`
 i `verify.sql`, 8 tras, 8 POI, 64 teksty. Pozostaje odłożone. Kod przygotowuje
-21 profili / 3442 próbek; wdrożone dane nadal obsługują 9 / 1278.
+30 profili / 5480 próbek; wdrożone dane nadal obsługują 9 / 1278.
 Publiczne braki pozostają 32 bez trasy / 35 bez POI poza KGP; nie odejmować
 od nich przygotowanych pakietów. Przewidywane 24/27 wymaga późniejszego importu.
 
@@ -107,7 +107,7 @@ Aktualny publiczny audyt: `docs/audit/2026-11-28/catalogue-coverage.json` i CSV.
 Nie powtarzać #37/#38/#40, #46/#47/#48/#49.
 
 Rejestr `docs/catalogue/elevation-profiles/review.json` wskazuje dla każdej trasy
-`catalogue_batch`; generator akceptuje wyłącznie nonkgp-01/02/05/06/07/08/09 i sprawdza
+`catalogue_batch`; generator akceptuje wyłącznie nonkgp-01/02/03/04/05/06/07/08/09 i sprawdza
 rodzica, każdy punkt geometrii, źródło oraz wysokości. Wykres pojawia się tylko
 przy zgodności z bieżącym rekordem. Narzędzia:
 `scripts/build_elevation_profiles.py --check` / `--check --check-sources`.

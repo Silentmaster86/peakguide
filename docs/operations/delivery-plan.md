@@ -10,12 +10,12 @@ nie wykonywać ich w tle. Brak informacji właściciela nie oznacza zgody na mer
 Komunikat Sokolika sprawdzono na produkcji w czterech językach:
 [raport](../access-notices/sokolik/production-rollout-53.json). Bez zaległego merge/SQL.
 
-Przygotowano cztery profile już wdrożonych tras nonkgp-02: Rotunda, Niemcowa,
-Barania Góra, Klimczok. 805 źródłowych wysokości, publiczne trasy id 43–46 zgodne
-z pełną geometrią i źródłami. [Zakres i źródła](../catalogue/elevation-profiles/nonkgp-02/README.md).
-Tylko merge; **nie powtarzać SQL nonkgp-02**. Do tego merge i kontroli produkcja
-ma nadal 9 profili / 1278 próbek; po wdrożeniu będzie 13 / 2083. Kod przygotowuje
-21 / 3442, z czego osiem profili nadal czeka na SQL 07–09.
+Przygotowano 13 profili już wdrożonych tras nonkgp-02/03/04. 2843 źródłowe
+wysokości, publiczne trasy id 43–55 zgodne
+z pełną geometrią i źródłami. [Zakres i źródła](../catalogue/elevation-profiles/nonkgp-02-04/README.md).
+Tylko merge; **nie powtarzać SQL nonkgp-02/03/04**. Do tego merge i kontroli produkcja
+ma nadal 9 profili / 1278 próbek; po wdrożeniu będzie 22 / 4121. Kod przygotowuje
+30 / 5480, z czego osiem profili nadal czeka na SQL 07–09.
 
 Właściciel potwierdził: „Merged ale Supabase nie ruszałem”. GitHub potwierdza
 #52 scalony 28 listopada (`f9e9ed7`). Partie 07 (#50), 08 (#51) i 09 (#52)
@@ -24,7 +24,7 @@ o ponowienie merge #50–#52 ani zakończonych importów #37/#38/#40.
 
 Gotowe przyszłe okno: `docs/catalogue/nonkgp-07-09/README.md`, jeden `apply.sql`
 i `verify.sql`, 8 tras, 8 POI, 64 teksty. Pozostaje odłożone. Kod przygotowuje
-21 profili / 3442 próbek; wdrożone dane nadal obsługują 9 / 1278.
+30 profili / 5480 próbek; wdrożone dane nadal obsługują 9 / 1278.
 Publiczne braki pozostają 32 bez trasy / 35 bez POI poza KGP; nie odejmować
 od nich przygotowanych pakietów. Przewidywane 24/27 wymaga późniejszego importu.
 
@@ -76,7 +76,7 @@ wykresów, koniec suwaka klawiaturą, cztery języki, Light/Dark i 320/390/1440 
 Nie ma zaległego merge ani SQL dla #48.
 
 Utrzymanie: `python scripts/build_elevation_profiles.py --check` porównuje
-artefakty i tożsamości z jawną listą partii nonkgp-01, nonkgp-02, nonkgp-05, nonkgp-06 oraz przygotowanymi nonkgp-07, nonkgp-08 i nonkgp-09.
+artefakty i tożsamości z jawną listą partii nonkgp-01, nonkgp-02, nonkgp-03, nonkgp-04, nonkgp-05, nonkgp-06 oraz przygotowanymi nonkgp-07, nonkgp-08 i nonkgp-09.
 `--check --check-sources` dodatkowo czyta przejrzane publiczne GPX i odmawia
 po zmianie pełnego fingerprintu lub próbek. Nie przyjmuje dowolnej ścieżki partii.
 `docs/catalogue/elevation-profiles/review.json` zawiera sprawdzone wysokości
