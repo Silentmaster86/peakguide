@@ -4,21 +4,25 @@ Stan: 28 listopada 2026. Repo: Silentmaster86/peakguide.
 Produkcja: https://peak-guide.netlify.app/. React/Vite w `peakguide_front`, Supabase.
 Języki UI/danych: pl/en/ua/zh; poczta: pl/en/uk/zh. Chiński uproszczony.
 
-## Bieżące przekazanie — merge #50 potwierdzony
+## Bieżące przekazanie — #51 scalony, SQL nadal odłożony
 
-#50 scalony 28 listopada (`9ccbc0a`), potwierdzenie właściciela i GitHub.
-Suchawa i Lesista Wielka: kod gotowy, **SQL partii 07 nadal odłożony**.
-Nowa partia 08: Wołek, Trzy Korony, Zamkowa Góra (Góry Opawskie), Srebrna Kopa.
-Cztery trasy/POI, 32 tłumaczenia i 842 próbki profili. Nie zmienia tożsamości szczytów.
+#51 scalony 28 listopada (`42e6013`), potwierdzenie właściciela i GitHub.
+Partie 07 (#50) i 08 (#51) mają przygotowane 6 par trasa/POI, ale SQL nadal
+czeka na wspólne okno. Nie powtarzać merge ani zakończonych importów #37/#38/#40.
 
-Wspólne przyszłe okno: `docs/catalogue/nonkgp-07-08/README.md`, jeden `apply.sql`
-i jeden `verify.sql`. Razem 6 tras, 6 POI, 48 tłumaczeń, 1089 nowych próbek.
-To **przygotowane pakiety**, nie potwierdzenie importu. Na razie tylko merge.
-Nie prosić o ponowienie zakończonych importów #37/#38/#40 ani merge #45–#50.
-Na produkcji pozostaje 9 profili / 1278 próbek; kod przygotowuje 15 / 2367,
-z czego 6 profili czeka na SQL 07/08. Publiczny audyt nadal: poza KGP 32 bez
-trasy i 35 bez POI; przygotowanych pakietów nie odejmować od tych braków.
+Kolejna partia 09: Trojak i Ptasia Kopa, 2 trasy, 2 POI, 16 tekstów i 270
+źródłowych wysokości. Ptasia Kopa zachowuje pełne 9 segmentów oficjalnego GPX PTTK.
+Sokolik odłożony: zamknięta platforma/czerwone podejście wymagają osobnego
+przeglądu dostępności; szczegóły w `docs/catalogue/nonkgp-09/unresolved.json`.
 
+Aktualne przyszłe okno to `docs/catalogue/nonkgp-07-09/README.md`: jeden
+`apply.sql` i jeden `verify.sql`, 8 par, 64 tłumaczenia. SQL **niewykonany**.
+Kod przygotowuje 17 profili / 2637 próbek, produkcja nadal ma 9 / 1278.
+Przygotowanych partii nie odejmować od publicznych braków: 32 bez tras, 35 bez POI
+poza KGP. Po przyszłym potwierdzonym imporcie 07–09 oczekujemy 24/27; to nie obecny wynik.
+
+Testy pozostają na przypiętej stabilnej wersji Playwright 1.64.1 z #51;
+nie usuwać kontroli ARIA/Axe ani wracać do 1.65.x bez sprawdzenia poprawionego silnika.
 
 ## Bieżący stan — najpierw przeczytaj
 
@@ -88,7 +92,7 @@ Aktualny publiczny audyt: `docs/audit/2026-11-28/catalogue-coverage.json` i CSV.
 Nie powtarzać #37/#38/#40, #46/#47/#48/#49.
 
 Rejestr `docs/catalogue/elevation-profiles/review.json` wskazuje dla każdej trasy
-`catalogue_batch`; generator akceptuje wyłącznie nonkgp-01/05/06/07 i sprawdza
+`catalogue_batch`; generator akceptuje wyłącznie nonkgp-01/05/06/07/08/09 i sprawdza
 rodzica, każdy punkt geometrii, źródło oraz wysokości. Wykres pojawia się tylko
 przy zgodności z bieżącym rekordem. Narzędzia:
 `scripts/build_elevation_profiles.py --check` / `--check --check-sources`.

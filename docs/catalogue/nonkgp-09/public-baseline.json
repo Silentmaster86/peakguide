@@ -1,0 +1,42 @@
+{
+  "observed_at": "2026-11-28T19:30:56.976315+00:00",
+  "scope": "Anonymous public tourist rows only; SQL separately protects hidden existing records.",
+  "production_writes": false,
+  "public_totals": {
+    "peaks": 88,
+    "trails": 56,
+    "pois": 53,
+    "trail_access": 34,
+    "trail_parking": 31
+  },
+  "peaks": [
+    {
+      "identity": {
+        "id": 45,
+        "slug": "trojak-zlote",
+        "range_id": 9,
+        "latitude": 50.338347,
+        "longitude": 16.911458,
+        "elevation_m": 766,
+        "active": true,
+        "is_korona": false
+      },
+      "visible_trails": 0,
+      "visible_pois": 0
+    },
+    {
+      "identity": {
+        "id": 51,
+        "slug": "ptasia-kopa",
+        "range_id": 12,
+        "latitude": 50.786944,
+        "longitude": 16.302222,
+        "elevation_m": 590,
+        "active": true,
+        "is_korona": false
+      },
+      "visible_trails": 0,
+      "visible_pois": 0
+    }
+  ]
+}

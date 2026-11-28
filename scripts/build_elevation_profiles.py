@@ -12,7 +12,7 @@ from build_foreign_gpx_01 import semantic_gpx_hash
 ROOT = Path(__file__).resolve().parents[1]
 REVIEW = ROOT / 'docs/catalogue/elevation-profiles/review.json'
 OUTPUT = ROOT / 'peakguide_front/src/features/elevation/data'
-CATALOGUE_BATCHES = {'nonkgp-01', 'nonkgp-05', 'nonkgp-06', 'nonkgp-07', 'nonkgp-08'}
+CATALOGUE_BATCHES = {'nonkgp-01', 'nonkgp-05', 'nonkgp-06', 'nonkgp-07', 'nonkgp-08', 'nonkgp-09'}
 
 
 def samples_hash(segments):
@@ -50,7 +50,9 @@ def profile_samples(segments):
             if height is not None:
                 height_values.append(height)
             converted.append([*point, round(total, 3)])
-        if i and segments[i-1][-1][:2] != segment[0][:2]:
+        # A height mismatch at the same coordinate is also a source break.
+        # Keep both samples and the separate lines; do not smooth the join.
+        if i and segments[i-1][-1] != segment[0]:
             discontinuities = True
         output.append(converted)
     if not usable_pair or round(total, 3) <= 0:

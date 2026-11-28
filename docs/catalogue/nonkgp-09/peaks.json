@@ -1,0 +1,22 @@
+[
+  {
+    "id": 45,
+    "slug": "trojak-zlote",
+    "range_id": 9,
+    "latitude": 50.338347,
+    "longitude": 16.911458,
+    "elevation_m": 766,
+    "active": true,
+    "is_korona": false
+  },
+  {
+    "id": 51,
+    "slug": "ptasia-kopa",
+    "range_id": 12,
+    "latitude": 50.786944,
+    "longitude": 16.302222,
+    "elevation_m": 590,
+    "active": true,
+    "is_korona": false
+  }
+]

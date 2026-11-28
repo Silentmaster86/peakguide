@@ -4,6 +4,21 @@ Stan: 28 listopada 2026. Właściciel potwierdził verify #37 (5/5) i #38 (4/4):
 po 1 trasie, POI i geometrii, PL/EN/UA/ZH, review_matches/package_applied=true.
 **Nie ma już zaległego SQL z #37/#38. Nie powtarzać importów.** #39 scalony, bez SQL.
 
+## Aktualne przyszłe okno — partie 07–09
+
+#51 scalony (`42e6013`, 28 listopada), potwierdzenie właściciela i GitHub.
+SQL 07/08 nadal odłożony. Partia 09 dodaje Trojak i Ptasią Kopę. Łącznie
+przygotowane są 8 tras, 8 POI, 64 teksty i 8 profili z 1359 nowych próbek.
+Na razie tylko merge kolejnego PR.
+
+Preferowane pliki późniejszego okna: `docs/catalogue/nonkgp-07-09/verify.sql` →
+`apply.sql` → `verify.sql`. Oczekiwany wynik: 8 wierszy, po trasie/POI/geometrii,
+cztery języki i obie flagi `true`. [Pełna instrukcja](../catalogue/nonkgp-07-09/README.md).
+Poprzednie okno 07–08 poniżej pozostaje alternatywą/historycznym zakresem;
+nie wykonywać obu jako nowych importów. Nie ponawiać #37/#38/#40.
+
+Produkcja nadal: 9 profili / 1278 próbek; kod przygotowuje 17 / 2637.
+
 ## Import #40 — zakończony
 
 Właściciel przekazał 25 listopada pełny wynik zbiorczego verify: **5/5 wierszy**.

@@ -1,0 +1,16 @@
+{
+  "reviewed_on": "2026-11-28",
+  "changes_applied": false,
+  "excluded_candidates": [
+    {
+      "peak_id": 44,
+      "slug": "sokolik-wielki",
+      "reason": "The full direct Szwajcarka-to-Sokolik variant includes a red section flagged closed until further notice for platform works. The forestry source closes access pending repairs; no confirmed reopening was found. Do not replace an opening notice with a planned construction end date.",
+      "primary_source_url": "https://sniezka.wroclaw.lasy.gov.pl/aktualnosci/-/asset_publisher/awblERDC1Zrx/content/zamknieta-platforma-na-sokoliku-duzym",
+      "additional_primary_source_url": "https://sniezka.wroclaw.lasy.gov.pl/pl/aktualnosci/-/asset_publisher/awblERDC1Zrx/content/postepowanie-przetargowe-remont-platformy-na-sokoliku-duzym",
+      "route_review": "https://mapa-turystyczna.pl/route?q=50.863113,15.872685;50.869599,15.869221",
+      "rejected_alternative": "https://mapa-turystyczna.pl/route/g463",
+      "next_step": "Review a current authoritative access notice and existing peak texts. Prepare a guarded warning/access update separately; do not import a normal summit approach while closure remains unresolved."
+    }
+  ]
+}

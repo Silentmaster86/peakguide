@@ -1,0 +1,41 @@
+{
+  "reviewed_on": "2026-11-28",
+  "ptasia_kopa": {
+    "primary_source_url": "https://dolnoslaskie.szlaki.pttk.pl/2872-dolnoslaskie-schr-harcowka-ptasia-kopa",
+    "gpx_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/2872",
+    "published_distance_km": 3.84,
+    "published_ascent_m": 346,
+    "published_time_min": 110,
+    "source_segments": 9,
+    "source_track_points": 110,
+    "source_elevation_points": 110,
+    "start_waypoint": [
+      16.28418943,
+      50.77117233
+    ],
+    "poi_rounded_to_six_decimals": [
+      16.284189,
+      50.771172
+    ],
+    "scope": "Full source green route. No current hut services inferred from historical start label; no connector to summit pin.",
+    "source_height_jump": {
+      "coordinate": [
+        16.28391324,
+        50.77124525
+      ],
+      "before_m": 481.7,
+      "after_m": 487.2,
+      "policy": "Preserve both source samples and separate paths; mark discontinuity, with no smoothing or invented connector distance."
+    }
+  },
+  "trojak": {
+    "primary_poi_source_url": "https://dolnoslaskie.szlaki.pttk.pl/2092-dolnoslaskie-trojak-skaly-platforma-widokowa",
+    "published_poi": [
+      16.911168,
+      50.338593
+    ],
+    "platform_opened_year": 2023,
+    "source_height_conflict": "750 m card header vs 766 m massif description; current peak 766 m preserved. Source GPX maximum 761 m also does not replace it.",
+    "scope": "Platform marker and trail endpoint are separate source points; no linking path or live opening guarantee."
+  }
+}

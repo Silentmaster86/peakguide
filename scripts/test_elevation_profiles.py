@@ -29,6 +29,16 @@ class ElevationProfilesTest(unittest.TestCase):
         self.assertEqual(value['height_count'], 3)
         self.assertAlmostEqual(value['distance_m'], 3335.848, places=2)
 
+    def test_height_jump_at_shared_coordinate_is_marked_without_smoothing(self):
+        first = [[16, 50, 480], [16, 50.001, 481.7]]
+        second = [[16, 50.001, 487.2], [16, 50.002, 490]]
+        value = profiles.profile_samples([first, second])
+        self.assertTrue(value['has_discontinuities'])
+        self.assertEqual(value['segments'][0][-1][2], 481.7)
+        self.assertEqual(value['segments'][1][0][2], 487.2)
+        self.assertEqual(value['segments'][0][-1][3], value['segments'][1][0][3])
+        self.assertEqual(value['point_count'], 4)
+
     def test_rejects_nonfinite_invalid_and_absent_elevations(self):
         for data in [[], [None], [[[0, 0, None], [0, .01, None]]], [[[0, 0, 10], [0, .01, None]]], [[[0, 0, True], [0, .01, 20]]], [[[181, 0, 10], [0, .01, 20]]], [[[0, 0, float('nan')], [0, .01, 20]]]]:
             with self.subTest(data=data), self.assertRaises(ValueError):
@@ -48,11 +58,11 @@ class ElevationProfilesTest(unittest.TestCase):
 
     def test_reviewed_assets_match_offline_generator(self):
         generated = profiles.generate()
-        self.assertEqual(len(generated), 16)
+        self.assertEqual(len(generated), 18)
         for name, content in generated.items():
             self.assertEqual((profiles.OUTPUT/name).read_text(encoding='utf-8'), content)
         rows = [json.loads(content) for name, content in generated.items() if name != 'index.json']
-        self.assertEqual(sum(r['height_count'] for r in rows), 2367)
+        self.assertEqual(sum(r['height_count'] for r in rows), 2637)
         self.assertTrue(all(r['point_count'] == r['height_count'] for r in rows))
 
     def test_source_or_geometry_edits_need_review(self):
