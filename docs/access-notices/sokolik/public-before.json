@@ -1,0 +1,44 @@
+{
+  "peaks": [
+    {
+      "id": 44,
+      "slug": "sokolik-wielki",
+      "range_id": 8,
+      "active": true,
+      "is_korona": false,
+      "latitude": 50.8697,
+      "longitude": 15.8679,
+      "elevation_m": 642,
+      "peaks_i18n": [
+        {
+          "lang": "en",
+          "name": "Sokolik Wielki",
+          "tips": null,
+          "description": "Sokolik Wielki is a distinctive rocky hill in the Rudawy Janowickie range, perfect for a short scenic hike. The ascent is fairly easy, but can be stony and slippery after rain. Wear good-grip shoes and choose a clear day for the best views.",
+          "short_description": null
+        },
+        {
+          "lang": "pl",
+          "name": "Sokolik Wielki",
+          "tips": null,
+          "description": "Sokolik Wielki to charakterystyczna skałkowa góra w Rudawach Janowickich, świetna na krótką, widokową wycieczkę. Podejście jest umiarkowanie łatwe, ale miejscami kamieniste i może być ślisko po deszczu. Warto zabrać buty z dobrą przyczepnością i wybrać pogodny dzień na najlepsze panoramy.",
+          "short_description": null
+        },
+        {
+          "lang": "ua",
+          "name": "Sokolik Wielki",
+          "tips": null,
+          "description": "Соколик Вєлький — характерна скеляста гора в Рудавах Яновицьких, чудова для короткого оглядового походу. Підйом відносно легкий, але місцями кам’янистий і слизький після дощу. Взувайте взуття з хорошим зчепленням і обирайте ясний день для найкращих панорам.",
+          "short_description": null
+        },
+        {
+          "lang": "zh",
+          "name": "Sokolik Wielki",
+          "tips": null,
+          "description": "大索科利克峰（Sokolik Wielki）位于亚诺维茨基鲁达维山脉，是一座很有特点的岩石山丘，适合短途观景徒步。上升整体较轻松，但路面多碎石，雨后可能湿滑。建议穿抓地力好的鞋，并选择晴朗天气以获得最佳视野。",
+          "short_description": null
+        }
+      ]
+    }
+  ]
+}

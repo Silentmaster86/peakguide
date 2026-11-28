@@ -4,20 +4,21 @@ Stan: 28 listopada 2026. Właściciel potwierdził verify #37 (5/5) i #38 (4/4):
 po 1 trasie, POI i geometrii, PL/EN/UA/ZH, review_matches/package_applied=true.
 **Nie ma już zaległego SQL z #37/#38. Nie powtarzać importów.** #39 scalony, bez SQL.
 
-## Aktualne przyszłe okno — partie 07–09
+## Aktualne przyszłe okno — partie 07–09, SQL niewykonany
 
-#51 scalony (`42e6013`, 28 listopada), potwierdzenie właściciela i GitHub.
-SQL 07/08 nadal odłożony. Partia 09 dodaje Trojak i Ptasią Kopę. Łącznie
-przygotowane są 8 tras, 8 POI, 64 teksty i 8 profili z 1359 nowych próbek.
-Na razie tylko merge kolejnego PR.
+#52 scalony (`f9e9ed7`, 28 listopada). Właściciel potwierdził, że nie ruszał
+Supabase. Kod 07/08/09 jest scalony; **SQL wszystkich trzech partii czeka**.
+Gotowe są 8 tras, 8 POI, 64 teksty i 8 profili z 1359 nowych próbek.
+Nie prosić o powtórny merge #50/#51/#52 ani o stare importy #37/#38/#40.
 
-Preferowane pliki późniejszego okna: `docs/catalogue/nonkgp-07-09/verify.sql` →
-`apply.sql` → `verify.sql`. Oczekiwany wynik: 8 wierszy, po trasie/POI/geometrii,
-cztery języki i obie flagi `true`. [Pełna instrukcja](../catalogue/nonkgp-07-09/README.md).
-Poprzednie okno 07–08 poniżej pozostaje alternatywą/historycznym zakresem;
-nie wykonywać obu jako nowych importów. Nie ponawiać #37/#38/#40.
+Przyszłe pliki: `docs/catalogue/nonkgp-07-09/verify.sql` → `apply.sql` → `verify.sql`.
+Oczekiwane 8 wierszy z trasą/POI/geometrią po 1, czterema językami i obiema
+flagami `true`. [Instrukcja](../catalogue/nonkgp-07-09/README.md). Starych
+indywidualnych i wspólnych pakietów nie wykonywać jako osobnych nowych zadań.
 
 Produkcja nadal: 9 profili / 1278 próbek; kod przygotowuje 17 / 2637.
+Kolejny komunikat dostępu Sokolika jest zmianą frontendu, wymagającą tylko merge.
+Nie powiększa ani nie zmienia odłożonego pakietu SQL.
 
 ## Import #40 — zakończony
 
