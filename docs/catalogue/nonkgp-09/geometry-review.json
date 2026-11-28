@@ -1,0 +1,44 @@
+[
+  {
+    "peak_slug": "trojak-zlote",
+    "source_page": "https://mapa-turystyczna.pl/route/32gv8",
+    "source_gpx": "https://mapa-turystyczna.pl/route/32gv8.gpx",
+    "adaptation": "none",
+    "time_policy": "mapa_relative_export_times",
+    "source_sha256": "94c68c13c9613d74b4cb04e08173f9e7eefb7bf2aeaca59e83ae5c475f7ac4a1",
+    "source_semantic_sha256": "336c10a11fd977cca966785d15336e9115706fbe4e6ebc3813ff5646ab0699ff",
+    "points": 160,
+    "segments": 1,
+    "first": [
+      16.871686,
+      50.346036
+    ],
+    "last": [
+      16.911616,
+      50.338591
+    ],
+    "coordinates_sha256": "e2a64b6c18fb08e0265ac752163dfdc53c8f525a4b94749b21765fc148ebe385",
+    "verified_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "peak_slug": "ptasia-kopa",
+    "source_page": "https://dolnoslaskie.szlaki.pttk.pl/2872-dolnoslaskie-schr-harcowka-ptasia-kopa",
+    "source_gpx": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/2872",
+    "adaptation": "none",
+    "time_policy": "none",
+    "source_sha256": "91dddbec390b885036cbe0fb03d4f4a7f6969949014efaf8e1a74cd7275d2452",
+    "source_semantic_sha256": "5aaab0375db25746672a0573c8e1f52e01593d47ce2f33583429182bc3a5371d",
+    "points": 110,
+    "segments": 9,
+    "first": [
+      16.28418943,
+      50.77117233
+    ],
+    "last": [
+      16.302657,
+      50.786529
+    ],
+    "coordinates_sha256": "a6ad204e972ca59623813b95ee5fe4874a2e996a81b553bd2241b03efb1be679",
+    "verified_at": "2026-11-28T00:00:00Z"
+  }
+]

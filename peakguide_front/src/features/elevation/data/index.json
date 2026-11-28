@@ -73,5 +73,15 @@
     "peak_id": 57,
     "gpx_url": "https://mapa-turystyczna.pl/route/export?q=50.2877390,17.4729770;50.27271111,17.45885000;50.25692778,17.45519722",
     "geometry_source_url": "https://mapa-turystyczna.pl/route?q=50.2877390,17.4729770;50.27271111,17.45885000;50.25692778,17.45519722"
+  },
+  "trojak-ladek-niebieski-wejscie": {
+    "peak_id": 45,
+    "gpx_url": "https://mapa-turystyczna.pl/route/32gv8.gpx",
+    "geometry_source_url": "https://mapa-turystyczna.pl/route/32gv8"
+  },
+  "ptasia-kopa-harcowka-zielony": {
+    "peak_id": 51,
+    "gpx_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/2872",
+    "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/2872-dolnoslaskie-schr-harcowka-ptasia-kopa"
   }
 }
