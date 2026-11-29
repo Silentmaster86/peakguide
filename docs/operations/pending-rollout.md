@@ -3,6 +3,14 @@
 Stan: 29 listopada 2026. **Brak zaległego SQL dla zakończonych partii 01–09.**
 Nie oznacza to ukończenia całego katalogu ani przyszłych funkcji.
 
+## Trzy profile legacy-01 — przygotowane, tylko merge
+
+Łysica, Howerla i Krywań: 1369 źródłowych wysokości, trzy już istniejące trasy.
+#55 jest scalony (`365140a`); dokumentacja zakończonego importu pozostaje aktualna.
+Na produkcji nadal **30 profili / 5480 próbek**; po wdrożeniu i kontroli będzie
+**33 / 6849**. Bez SQL, sekretów i konfiguracji. Ostrzeżenie Krywania pozostaje
+bez zmian. [Źródła i zakres](../catalogue/elevation-profiles/legacy-01/README.md).
+
 ## Partie 07/08/09 — import zakończony
 
 Właściciel przekazał pełne wyniki verify przed i po apply: **8/8 wierszy**.

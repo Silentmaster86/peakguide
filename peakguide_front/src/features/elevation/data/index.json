@@ -148,5 +148,20 @@
     "peak_id": 141,
     "gpx_url": "https://mapa-turystyczna.pl/route/export?q=50.4313700,16.7649340;50.4478120,16.7578330",
     "geometry_source_url": "https://mapa-turystyczna.pl/route?q=50.4313700,16.7649340;50.4478120,16.7578330"
+  },
+  "lysica-czas-w-las-petla": {
+    "peak_id": 28,
+    "gpx_url": "https://swietokrzyskie.szlaki.pttk.pl/item/gpx/1364",
+    "geometry_source_url": "https://swietokrzyskie.szlaki.pttk.pl/item/gpx/1364"
+  },
+  "hoverla-mountain-trail": {
+    "peak_id": 148,
+    "gpx_url": "https://karpatskyi-park.in.ua/wp-content/uploads/2021/01/Na-horu-Hoverla-1.gpx",
+    "geometry_source_url": "https://karpatskyi-park.in.ua/en/route/hoverla-mount/"
+  },
+  "krivan-tri-studnicky-loop": {
+    "peak_id": 150,
+    "gpx_url": "https://mapa-turystyczna.pl/route/31p2a.gpx",
+    "geometry_source_url": "https://mapa-turystyczna.pl/route/31p2a"
   }
 }

@@ -4,6 +4,22 @@ Stan: 29 listopada 2026. Repo: Silentmaster86/peakguide.
 Produkcja: https://peak-guide.netlify.app/. React/Vite w `peakguide_front`, Supabase.
 Języki UI/danych: pl/en/ua/zh; poczta: pl/en/uk/zh. Chiński uproszczony.
 
+## Kolejny etap — trzy profile bez SQL
+
+#55 scalony (`365140a`, 29 listopada 14:47 UTC), potwierdzenie właściciela i GitHub.
+Dokumentacja zamkniętego importu 07–09 jest na main. Nie ponawiać SQL ani merge.
+
+Przygotowano profile Łysicy, Howerli i Krywania: 1369 rzeczywistych wysokości
+z dokładnie zgodnych istniejących GPX. Na produkcji pozostaje **30 / 5480**;
+po merge i kontroli tego etapu będzie **33 / 6849**. Właściciel tylko scala PR,
+bez SQL i konfiguracji. Źródła, wiązania i ograniczenia:
+[legacy-01](../catalogue/elevation-profiles/legacy-01/README.md).
+Ostrzeżenie sezonowego zamknięcia Krywania jest zachowane. Pętla Łysicy ma
+13 segmentów i przerwy; nie dodawać łączników ani sztucznych wysokości.
+Generator akceptuje dodatkowo tylko trzy jawne tożsamości `legacy-01`,
+sprawdzane względem oryginalnych `batch-01` i `foreign-gpx-01` oraz osobnego
+przeglądu źródłowego. Przed wdrożeniem nie doliczać tych trzech do produkcji.
+
 ## Bieżące przekazanie — #54 i SQL 07–09 zakończone
 
 Właściciel 29 listopada przekazał pełne wyniki verify przed i po apply.sql:
