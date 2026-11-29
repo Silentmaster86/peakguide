@@ -58,11 +58,11 @@ class ElevationProfilesTest(unittest.TestCase):
 
     def test_reviewed_assets_match_offline_generator(self):
         generated = profiles.generate()
-        self.assertEqual(len(generated), 31)
+        self.assertEqual(len(generated), 34)
         for name, content in generated.items():
             self.assertEqual((profiles.OUTPUT/name).read_text(encoding='utf-8'), content)
         rows = [json.loads(content) for name, content in generated.items() if name != 'index.json']
-        self.assertEqual(sum(r['height_count'] for r in rows), 5480)
+        self.assertEqual(sum(r['height_count'] for r in rows), 6849)
         self.assertTrue(all(r['point_count'] == r['height_count'] for r in rows))
 
     def test_source_or_geometry_edits_need_review(self):
@@ -86,13 +86,15 @@ class ElevationProfilesTest(unittest.TestCase):
 
     def test_catalogue_family_and_source_cannot_be_swapped(self):
         original = json.loads(profiles.REVIEW.read_text(encoding='utf-8'))
-        for change in ['wrong_batch', 'unreviewed_batch', 'wrong_gpx']:
+        for change in ['wrong_batch', 'unreviewed_batch', 'wrong_gpx', 'wrong_legacy_family']:
             rows = copy.deepcopy(original)
             row = next(r for r in rows if r['peak_slug'] == 'stog-izerski')
             if change == 'wrong_batch':
                 row['catalogue_batch'] = 'nonkgp-06'
             elif change == 'unreviewed_batch':
                 row['catalogue_batch'] = '../nonkgp-05'
+            elif change == 'wrong_legacy_family':
+                row['catalogue_batch'] = 'legacy-01'
             else:
                 row['source_gpx'] = next(r['source_gpx'] for r in rows if r['peak_slug'] == 'wiezyca')
             with tempfile.TemporaryDirectory() as folder:
@@ -100,3 +102,53 @@ class ElevationProfilesTest(unittest.TestCase):
                 path.write_text(json.dumps(rows), encoding='utf-8')
                 with patch.object(profiles, 'REVIEW', path), self.assertRaises(ValueError):
                     profiles.generate()
+
+    def test_legacy_profiles_match_full_public_geometry_and_original_parents(self):
+        path = profiles.ROOT/'docs/catalogue/elevation-profiles/legacy-01/public-binding.json'
+        public = json.loads(path.read_text(encoding='utf-8'))
+        generated = profiles.generate()
+        self.assertEqual(len(public['trails']), 3)
+        for trail in public['trails']:
+            data = json.loads(generated[trail['slug']+'.json'])
+            self.assertEqual(data['peak_id'], trail['peak_id'])
+            self.assertEqual(data['gpx_url'], trail['gpx_url'])
+            self.assertEqual(data['geometry_source_url'], trail['geometry_source_url'])
+            self.assertEqual([[p[:2] for p in s] for s in data['segments']], trail['route_geometry']['coordinates'])
+        self.assertEqual(sum(json.loads(generated[t['slug']+'.json'])['height_count'] for t in public['trails']), 1369)
+
+    def test_legacy_source_manifest_cannot_override_canonical_identity_or_policy(self):
+        relative = 'docs/catalogue/elevation-profiles/legacy-01/sources.json'
+        originals = json.loads((profiles.ROOT/relative).read_text(encoding='utf-8'))
+        for change in ['id', 'page', 'gpx', 'policy', 'adaptation', 'fingerprint', 'missing', 'extra']:
+            sources = copy.deepcopy(originals)
+            row = next(s for s in sources if s['peak_slug'] == 'krivan')
+            if change == 'id': row['peak_id'] = 999
+            elif change == 'page': row['source_url'] = 'https://example.com/other'
+            elif change == 'gpx': row['source_gpx'] = 'https://example.com/other.gpx'
+            elif change == 'policy': row['time_policy'] = 'none'
+            elif change == 'adaptation': row['adaptation'] = 'reverse_all'
+            elif change == 'fingerprint': row['source_semantic_sha256'] = 'a'*64
+            elif change == 'missing': sources.pop()
+            else: sources.append(copy.deepcopy(row))
+            with self.subTest(change=change), tempfile.TemporaryDirectory() as folder:
+                root = Path(folder)
+                for name in ['docs/catalogue/batch-01/records.json', 'docs/catalogue/foreign-gpx-01/changes.json']:
+                    target = root/name
+                    target.parent.mkdir(parents=True, exist_ok=True)
+                    target.write_bytes((profiles.ROOT/name).read_bytes())
+                target = root/relative
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_text(json.dumps(sources), encoding='utf-8')
+                with patch.object(profiles, 'ROOT', root), self.assertRaises(ValueError):
+                    profiles.legacy_parents()
+
+    def test_rehashing_legacy_heights_does_not_bypass_the_source_review(self):
+        rows = json.loads(profiles.REVIEW.read_text(encoding='utf-8'))
+        row = next(r for r in rows if r['catalogue_batch'] == 'legacy-01')
+        row['segments'][0][0][2] += 1
+        row['samples_sha256'] = profiles.samples_hash(row['segments'])
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder)/'review.json'
+            path.write_text(json.dumps(rows), encoding='utf-8')
+            with patch.object(profiles, 'REVIEW', path), self.assertRaisesRegex(ValueError, 'Legacy elevations changed'):
+                profiles.generate()

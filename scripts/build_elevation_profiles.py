@@ -13,6 +13,49 @@ ROOT = Path(__file__).resolve().parents[1]
 REVIEW = ROOT / 'docs/catalogue/elevation-profiles/review.json'
 OUTPUT = ROOT / 'peakguide_front/src/features/elevation/data'
 CATALOGUE_BATCHES = {'nonkgp-01', 'nonkgp-02', 'nonkgp-03', 'nonkgp-04', 'nonkgp-05', 'nonkgp-06', 'nonkgp-07', 'nonkgp-08', 'nonkgp-09'}
+LEGACY_IDENTITIES = {
+    'lysica-czas-w-las-petla': (28, 'lysica'),
+    'hoverla-mountain-trail': (148, 'hoverla'),
+    'krivan-tri-studnicky-loop': (150, 'krivan'),
+}
+
+
+def legacy_parents():
+    """Bind only three existing routes to their original, unchanged imports."""
+    records = json.loads((ROOT/'docs/catalogue/batch-01/records.json').read_text(encoding='utf-8'))
+    lysica = next(r['body'] for r in records if r['kind'] == 'trail' and r['body']['slug'] == 'lysica-czas-w-las-petla')
+    changes = json.loads((ROOT/'docs/catalogue/foreign-gpx-01/changes.json').read_text(encoding='utf-8'))
+    trails = {lysica['slug']: lysica}
+    pages = {lysica['slug']: lysica['source_url']}
+    policies = {lysica['slug']: 'none'}
+    semantic = {}
+    for change in changes:
+        slug = change['slug']
+        if slug not in LEGACY_IDENTITIES or (change['peak_id'], change['peak_slug']) != LEGACY_IDENTITIES[slug]:
+            raise ValueError('Unreviewed legacy trail identity')
+        trails[slug] = {**change['before']['row'], **change['after'], 'peak_slug': change['peak_slug']}
+        pages[slug], policies[slug] = change['source']['page_url'], change['source']['time_policy']
+        semantic[slug] = change['source']['semantic_sha256']
+        if trails[slug]['gpx_url'] != change['source']['gpx_url'] or trails[slug]['geometry_source_url'] != pages[slug]:
+            raise ValueError('Legacy canonical source changed')
+    sources = json.loads((ROOT/'docs/catalogue/elevation-profiles/legacy-01/sources.json').read_text(encoding='utf-8'))
+    if len(sources) != 3 or {s['trail_slug'] for s in sources} != set(LEGACY_IDENTITIES) or set(trails) != set(LEGACY_IDENTITIES):
+        raise ValueError('Unexpected legacy review set')
+    peaks, source_reviews = {}, {}
+    for source in sources:
+        slug = source['trail_slug']
+        peak_id, peak_slug = LEGACY_IDENTITIES[slug]
+        trail = trails[slug]
+        if (source['peak_id'], source['peak_slug']) != (peak_id, peak_slug) or trail['peak_slug'] != peak_slug:
+            raise ValueError('Legacy peak identity changed')
+        if source['source_gpx'] != trail['gpx_url'] or source['source_url'] != pages[slug] or source['adaptation'] != 'none' or source['time_policy'] != policies[slug]:
+            raise ValueError('Legacy source binding changed')
+        fingerprint = source['source_semantic_sha256']
+        if len(fingerprint) != 64 or any(c not in '0123456789abcdef' for c in fingerprint) or (slug in semantic and fingerprint != semantic[slug]):
+            raise ValueError('Legacy source fingerprint changed')
+        peaks[peak_slug] = {'id': peak_id, 'slug': peak_slug}
+        source_reviews[peak_slug] = source
+    return trails, source_reviews, peaks
 
 
 def samples_hash(segments):
@@ -86,14 +129,17 @@ def generate():
     files, index, parents = {}, {}, {}
     for row in rows:
         batch = row.get('catalogue_batch')
-        if batch not in CATALOGUE_BATCHES:
+        if batch not in CATALOGUE_BATCHES and batch != 'legacy-01':
             raise ValueError('Unreviewed catalogue batch')
         parent = ROOT / 'docs/catalogue' / batch
         if batch not in parents:
-            trails = {r['body']['slug']: r['body'] for r in json.loads((parent/'records.json').read_text(encoding='utf-8')) if r['kind'] == 'trail'}
-            source_reviews = {r['peak_slug']: r for r in json.loads((parent/'geometry-review.json').read_text(encoding='utf-8'))}
-            peaks = {r['slug']: r for r in json.loads((parent/'peaks.json').read_text(encoding='utf-8'))}
-            parents[batch] = trails, source_reviews, peaks
+            if batch == 'legacy-01':
+                parents[batch] = legacy_parents()
+            else:
+                trails = {r['body']['slug']: r['body'] for r in json.loads((parent/'records.json').read_text(encoding='utf-8')) if r['kind'] == 'trail'}
+                source_reviews = {r['peak_slug']: r for r in json.loads((parent/'geometry-review.json').read_text(encoding='utf-8'))}
+                peaks = {r['slug']: r for r in json.loads((parent/'peaks.json').read_text(encoding='utf-8'))}
+                parents[batch] = trails, source_reviews, peaks
         trails, source_reviews, peaks = parents[batch]
         slug, samples = row['trail_slug'], row['segments']
         if slug in index or slug not in trails or row['peak_slug'] not in source_reviews or row['peak_slug'] not in peaks:
@@ -101,6 +147,8 @@ def generate():
         trail, source = trails[slug], source_reviews[row['peak_slug']]
         if samples_hash(samples) != row['samples_sha256']:
             raise ValueError('Elevation samples changed; review required')
+        if batch == 'legacy-01' and row['samples_sha256'] != source['samples_sha256']:
+            raise ValueError('Legacy elevations changed; source review required')
         peak_id = peaks[row['peak_slug']]['id']
         if peak_id != row['peak_id'] or source.get('peak_id', peak_id) != row['peak_id'] or trail['peak_slug'] != row['peak_slug']:
             raise ValueError('Peak identity changed')
