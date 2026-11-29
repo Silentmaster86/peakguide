@@ -8,6 +8,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 from build_foreign_gpx_01 import semantic_gpx_hash
+import kgp_elevation_sources as kgp
 
 ROOT = Path(__file__).resolve().parents[1]
 REVIEW = ROOT / 'docs/catalogue/elevation-profiles/review.json'
@@ -129,11 +130,13 @@ def generate():
     files, index, parents = {}, {}, {}
     for row in rows:
         batch = row.get('catalogue_batch')
-        if batch not in CATALOGUE_BATCHES and batch != 'legacy-01':
+        if batch not in CATALOGUE_BATCHES and batch not in {'legacy-01', 'kgp-legacy'}:
             raise ValueError('Unreviewed catalogue batch')
         parent = ROOT / 'docs/catalogue' / batch
         if batch not in parents:
-            if batch == 'legacy-01':
+            if batch == 'kgp-legacy':
+                parents[batch] = kgp.parents(ROOT)
+            elif batch == 'legacy-01':
                 parents[batch] = legacy_parents()
             else:
                 trails = {r['body']['slug']: r['body'] for r in json.loads((parent/'records.json').read_text(encoding='utf-8')) if r['kind'] == 'trail'}
@@ -147,7 +150,7 @@ def generate():
         trail, source = trails[slug], source_reviews[row['peak_slug']]
         if samples_hash(samples) != row['samples_sha256']:
             raise ValueError('Elevation samples changed; review required')
-        if batch == 'legacy-01' and row['samples_sha256'] != source['samples_sha256']:
+        if batch in {'legacy-01', 'kgp-legacy'} and row['samples_sha256'] != source['samples_sha256']:
             raise ValueError('Legacy elevations changed; source review required')
         peak_id = peaks[row['peak_slug']]['id']
         if peak_id != row['peak_id'] or source.get('peak_id', peak_id) != row['peak_id'] or trail['peak_slug'] != row['peak_slug']:
@@ -160,7 +163,9 @@ def generate():
         for key in ['source_gpx', 'source_semantic_sha256', 'time_policy', 'adaptation']:
             if source[key] != row[key]:
                 raise ValueError('Source review changed: ' + key)
-        if [[p[:2] for p in s] for s in samples] != trail['route_geometry']['coordinates']:
+        geometry = trail['route_geometry']
+        coordinates = [geometry['coordinates']] if geometry['type'] == 'LineString' else geometry['coordinates']
+        if [[p[:2] for p in s] for s in samples] != coordinates:
             raise ValueError('Source geometry changed')
         if row['peak_slug'] == 'lysina':
             local = (parent/'routes/lysina-pcim-kudlacze-wejscie.gpx').read_bytes()
@@ -188,7 +193,26 @@ def main():
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(content, encoding='utf-8')
     if args.check_sources:
+        cache = {}
+        kgp_sources = kgp.parents(ROOT)[1]
         for row in json.loads(REVIEW.read_text(encoding='utf-8')):
+            if row['catalogue_batch'] == 'kgp-legacy':
+                source = kgp_sources[row['peak_slug']]
+                parsed = {}
+                for file in source['files']:
+                    url = file['url']
+                    if url not in cache:
+                        request = urllib.request.Request(url, headers={'User-Agent': 'PeakGuide/1.0 GPX review'})
+                        with urllib.request.urlopen(request, timeout=30) as response:
+                            cache[url] = response.read(2_000_001)
+                    raw = cache[url]
+                    if kgp.source_fingerprint(raw, file['time_policy']) != file['semantic_sha256']:
+                        raise SystemExit('Provider changed: '+row['trail_slug'])
+                    parsed[url] = source_samples(raw, 'none')
+                if kgp.select_segments(parsed, source['steps']) != row['segments']:
+                    raise SystemExit('Source slices changed: '+row['trail_slug'])
+                print('Source matches coordinates and elevations: '+row['trail_slug'])
+                continue
             request = urllib.request.Request(row['source_gpx'], headers={'User-Agent':'PeakGuide/1.0 GPX review'})
             with urllib.request.urlopen(request, timeout=30) as response:
                 raw = response.read(2_000_001)

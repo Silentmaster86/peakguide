@@ -1,0 +1,2306 @@
+[
+  {
+    "trail_slug": "sniezka-bialy-jar-czarny-wejscie",
+    "peak_slug": "sniezka",
+    "peak_id": 1,
+    "source_url": "https://dolnoslaskie.szlaki.pttk.pl/629-dolnoslaskie-sniezka-karpacz-bialy-jar",
+    "source_gpx": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/629",
+    "source_semantic_sha256": "600c001f6ccce26d537018e9bb529ec73bb048e3d034d9170e4afe172cc83988",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.020948+00:00",
+    "review_file": "docs/catalogue/batch-02/geometry-review.json",
+    "review_sha256": "3e7e937653d577464ae9d6e1c1663b6bcc0ba42a800409996cf783c8c46bf8bb",
+    "documented_adaptation": "PTTK descent GPX reversed. The source gives 4:15 h in reverse; its 1196 m descent becomes ascent. Zakosy is an uphill route; check current KPN rules and closures: https://kpn.gov.pl/komunikat-turystyczny",
+    "original_sources": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/629",
+        "original_sha256": "aa3a09b10a16abda0130f1c4df487429dc83058969e536205383edc6c0b3131d"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/629",
+        "raw_sha256": "aa3a09b10a16abda0130f1c4df487429dc83058969e536205383edc6c0b3131d",
+        "semantic_sha256": "600c001f6ccce26d537018e9bb529ec73bb048e3d034d9170e4afe172cc83988",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/629",
+        "source_segment": 8,
+        "first_point": 4,
+        "last_point": 0,
+        "direction": -1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/629",
+        "source_segment": 7,
+        "first_point": 14,
+        "last_point": 0,
+        "direction": -1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/629",
+        "source_segment": 6,
+        "first_point": 12,
+        "last_point": 0,
+        "direction": -1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/629",
+        "source_segment": 5,
+        "first_point": 6,
+        "last_point": 0,
+        "direction": -1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/629",
+        "source_segment": 4,
+        "first_point": 42,
+        "last_point": 0,
+        "direction": -1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/629",
+        "source_segment": 3,
+        "first_point": 32,
+        "last_point": 0,
+        "direction": -1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/629",
+        "source_segment": 2,
+        "first_point": 4,
+        "last_point": 0,
+        "direction": -1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/629",
+        "source_segment": 1,
+        "first_point": 3,
+        "last_point": 0,
+        "direction": -1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/629",
+        "source_segment": 0,
+        "first_point": 24,
+        "last_point": 0,
+        "direction": -1
+      }
+    ],
+    "samples_sha256": "a52999cf8d37e49456ddef6b353a7a28714888a7c0261230cb942f6f8baf8057",
+    "point_count": 150,
+    "height_count": 150,
+    "min_m": 712.4,
+    "max_m": 1585.8,
+    "has_discontinuities": false
+  },
+  {
+    "trail_slug": "wielka-sowa-sokola-czarny-walimska",
+    "peak_slug": "wielka-sowa",
+    "peak_id": 6,
+    "source_url": "https://dolnoslaskie.szlaki.pttk.pl/796-dolnoslaskie-przelecz-sokola-wielka-sowa",
+    "source_gpx": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/796",
+    "source_semantic_sha256": "e97ddbf2417e08e23ad222940189210377f1eb1ea124d1d9647545b776815bb4",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.030690+00:00",
+    "review_file": "docs/catalogue/batch-02/geometry-review.json",
+    "review_sha256": "1aa17eecae6ef1357b4d7e4ece094916d37d34621c79b7bd3e946934b0482e0e",
+    "documented_adaptation": "PTTK metrics cover the entire one-way black route. All GPX segments are preserved. Plan the return and check current conditions separately.",
+    "original_sources": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/796",
+        "original_sha256": "6093e1983701e8df3c8dba88a3e8cd1f9b06c44031a786190f7076431bdbe351"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/796",
+        "raw_sha256": "6093e1983701e8df3c8dba88a3e8cd1f9b06c44031a786190f7076431bdbe351",
+        "semantic_sha256": "e97ddbf2417e08e23ad222940189210377f1eb1ea124d1d9647545b776815bb4",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/796",
+        "source_segment": 0,
+        "first_point": 0,
+        "last_point": 6,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/796",
+        "source_segment": 1,
+        "first_point": 0,
+        "last_point": 33,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/796",
+        "source_segment": 2,
+        "first_point": 0,
+        "last_point": 14,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/796",
+        "source_segment": 3,
+        "first_point": 0,
+        "last_point": 38,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/796",
+        "source_segment": 4,
+        "first_point": 0,
+        "last_point": 3,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/796",
+        "source_segment": 5,
+        "first_point": 0,
+        "last_point": 16,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/796",
+        "source_segment": 6,
+        "first_point": 0,
+        "last_point": 17,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/796",
+        "source_segment": 7,
+        "first_point": 0,
+        "last_point": 23,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/796",
+        "source_segment": 8,
+        "first_point": 0,
+        "last_point": 31,
+        "direction": 1
+      }
+    ],
+    "samples_sha256": "765ea44f2552fea48aa8a1efd65fa4bbad67189529e21701bd1647c14aae92f1",
+    "point_count": 190,
+    "height_count": 190,
+    "min_m": 653.3,
+    "max_m": 1010.6,
+    "has_discontinuities": false
+  },
+  {
+    "trail_slug": "szczeliniec-letnia-trasa-edukacyjna",
+    "peak_slug": "szczeliniec-wielki",
+    "peak_id": 11,
+    "source_url": "https://dolnoslaskie.szlaki.pttk.pl/515-dolnoslaskie-przelecz-pod-szczelincem-szczeliniec-poczatek-schodow",
+    "source_gpx": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/515",
+    "source_semantic_sha256": "d91364dfbad5b9a830f2764909bc85fc7bb45dbc39ecbd4eb856918d0053db22",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.035160+00:00",
+    "review_file": "docs/catalogue/batch-02/geometry-review.json",
+    "review_sha256": "b8b12cd000ada5b5effb6c99c4b18f418da3ff8de679cb74278c1cd0a2aa9be2",
+    "documented_adaptation": "Metrics describe this PTTK variant. The labyrinth is seasonal and one-way; winter access follows a different itinerary. Check PNGS before departure: https://pngs.gov.pl/komunikat-turystyczny",
+    "original_sources": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/515",
+        "original_sha256": "c0f957d5514ad6da2d980f54aeb0323dd098f4dfb9a023baea9a27a8524b955c"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/515",
+        "raw_sha256": "c0f957d5514ad6da2d980f54aeb0323dd098f4dfb9a023baea9a27a8524b955c",
+        "semantic_sha256": "d91364dfbad5b9a830f2764909bc85fc7bb45dbc39ecbd4eb856918d0053db22",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/515",
+        "source_segment": 0,
+        "first_point": 0,
+        "last_point": 103,
+        "direction": 1
+      }
+    ],
+    "samples_sha256": "eb46af75b3f7df824a2b89f8023ace3a4daa41a511a4e57d587c873f22ff2149",
+    "point_count": 104,
+    "height_count": 104,
+    "min_m": 772.6,
+    "max_m": 906.8,
+    "has_discontinuities": false
+  },
+  {
+    "trail_slug": "snieznik-schronisko-zielony-szczyt",
+    "peak_slug": "snieznik",
+    "peak_id": 2,
+    "source_url": "https://dolnoslaskie.szlaki.pttk.pl/675-dolnoslaskie-zloty-stok-rynek-schronisko-pttk-na-sniezniku",
+    "source_gpx": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/675",
+    "source_semantic_sha256": "b1eec7305da4538ace1ea10a0719a06d12af5e5b284ab25d6a19ad6c63c67056",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.068477+00:00",
+    "review_file": "docs/catalogue/batch-02/geometry-review.json",
+    "review_sha256": "a3f9822b929d56c22bdba398f4972caedc4ab9894ccf9c5448edcea2aff4b77d",
+    "documented_adaptation": "Only the last segment of the 55.1 km PTTK GPX was selected and reversed. Separate metrics for this short section are unverified and left blank. The download contains this section only.",
+    "original_sources": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/675",
+        "original_sha256": "c52dc3554637922f3f9eacd9ea18743178cb49fa9b74075f88a936d7f51f5f83"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/675",
+        "raw_sha256": "c52dc3554637922f3f9eacd9ea18743178cb49fa9b74075f88a936d7f51f5f83",
+        "semantic_sha256": "b1eec7305da4538ace1ea10a0719a06d12af5e5b284ab25d6a19ad6c63c67056",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/675",
+        "source_segment": 27,
+        "first_point": 18,
+        "last_point": 0,
+        "direction": -1
+      }
+    ],
+    "samples_sha256": "5ead2447f8994138975314979b850b6c52863d11c38d288eb2011bbd787a0737",
+    "point_count": 19,
+    "height_count": 19,
+    "min_m": 1210.7,
+    "max_m": 1422.9,
+    "has_discontinuities": false
+  },
+  {
+    "trail_slug": "skalnik-czarnow-czartak-niebieski",
+    "peak_slug": "skalnik",
+    "peak_id": 8,
+    "source_url": "https://dolnoslaskie.szlaki.pttk.pl/967-dolnoslaskie-przelecz-karpnicka-mianka",
+    "source_gpx": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/967",
+    "source_semantic_sha256": "19198bdf2aec86f23e1f70e1cc4d841f4c317cef508eb9bcdca00a6f7bd265d2",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.090256+00:00",
+    "review_file": "docs/catalogue/batch-02/geometry-review.json",
+    "review_sha256": "9bae3ba72348f6f19d9b8c1f5e85c259f50b48d0f7f73d73064a0a42be8b930f",
+    "documented_adaptation": "The section was cut from the 31 km PTTK track and reversed, retaining three original pieces without added connectors. Whole-trail metrics do not describe this ascent and are left blank.",
+    "original_sources": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/967",
+        "original_sha256": "e712afa07e04acffbe51bf29751955b331fb003ef095a79dee66e88e4ef885d3"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/967",
+        "raw_sha256": "e712afa07e04acffbe51bf29751955b331fb003ef095a79dee66e88e4ef885d3",
+        "semantic_sha256": "19198bdf2aec86f23e1f70e1cc4d841f4c317cef508eb9bcdca00a6f7bd265d2",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/967",
+        "source_segment": 13,
+        "first_point": 6,
+        "last_point": 0,
+        "direction": -1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/967",
+        "source_segment": 12,
+        "first_point": 30,
+        "last_point": 0,
+        "direction": -1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/967",
+        "source_segment": 11,
+        "first_point": 39,
+        "last_point": 26,
+        "direction": -1
+      }
+    ],
+    "samples_sha256": "76b16ab1cdb6f9a5ad75189fecd610797fff6ff8404edaffbc3d33bececb0838",
+    "point_count": 52,
+    "height_count": 52,
+    "min_m": 721.9,
+    "max_m": 941.3,
+    "has_discontinuities": false
+  },
+  {
+    "trail_slug": "rudawiec-katalog-03",
+    "peak_slug": "rudawiec",
+    "peak_id": 4,
+    "source_url": "https://dolnoslaskie.szlaki.pttk.pl/675-dolnoslaskie-zloty-stok-rynek-schronisko-pttk-na-sniezniku",
+    "source_gpx": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/675",
+    "source_semantic_sha256": "b1eec7305da4538ace1ea10a0719a06d12af5e5b284ab25d6a19ad6c63c67056",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.118596+00:00",
+    "review_file": "docs/catalogue/batch-03/geometry-review.json",
+    "review_sha256": "c0e13afa63f7e35af8ec60bb43081792bd4f6541e5c0fc389857ebc59b8d76f3",
+    "documented_adaptation": "reverse24",
+    "original_sources": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/675",
+        "original_sha256": "c52dc3554637922f3f9eacd9ea18743178cb49fa9b74075f88a936d7f51f5f83"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/675",
+        "raw_sha256": "c52dc3554637922f3f9eacd9ea18743178cb49fa9b74075f88a936d7f51f5f83",
+        "semantic_sha256": "b1eec7305da4538ace1ea10a0719a06d12af5e5b284ab25d6a19ad6c63c67056",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/675",
+        "source_segment": 24,
+        "first_point": 100,
+        "last_point": 0,
+        "direction": -1
+      }
+    ],
+    "samples_sha256": "bb09d23466df0f36c6591dfee5d434a631ae35ad1c0643579a5e170a75486847",
+    "point_count": 101,
+    "height_count": 101,
+    "min_m": 819.3,
+    "max_m": 1105.0,
+    "has_discontinuities": false
+  },
+  {
+    "trail_slug": "orlica-katalog-03",
+    "peak_slug": "orlica",
+    "peak_id": 5,
+    "source_url": "https://dolnoslaskie.szlaki.pttk.pl/935-dolnoslaskie-torfowisko-pod-zielencem-parking-lasek-miejski",
+    "source_gpx": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935",
+    "source_semantic_sha256": "37abac07664fa5257d9ade7e4a5c55ef4057969d75153092596ea1b79e92ae97",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.126327+00:00",
+    "review_file": "docs/catalogue/batch-03/geometry-review.json",
+    "review_sha256": "6dcaae2a520d7ee14a12c80c11bb775734b94398a2f5616cdd3eac9b9306b620",
+    "documented_adaptation": "all",
+    "original_sources": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935",
+        "original_sha256": "59f81d9693ce45edc431ed8e526f697141dec6f718c2b61a96a8b3d967192e64"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935",
+        "raw_sha256": "59f81d9693ce45edc431ed8e526f697141dec6f718c2b61a96a8b3d967192e64",
+        "semantic_sha256": "37abac07664fa5257d9ade7e4a5c55ef4057969d75153092596ea1b79e92ae97",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935",
+        "source_segment": 0,
+        "first_point": 0,
+        "last_point": 6,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935",
+        "source_segment": 1,
+        "first_point": 0,
+        "last_point": 4,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935",
+        "source_segment": 2,
+        "first_point": 0,
+        "last_point": 22,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935",
+        "source_segment": 3,
+        "first_point": 0,
+        "last_point": 2,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935",
+        "source_segment": 4,
+        "first_point": 0,
+        "last_point": 11,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935",
+        "source_segment": 5,
+        "first_point": 0,
+        "last_point": 16,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935",
+        "source_segment": 6,
+        "first_point": 0,
+        "last_point": 9,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935",
+        "source_segment": 7,
+        "first_point": 0,
+        "last_point": 21,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935",
+        "source_segment": 8,
+        "first_point": 0,
+        "last_point": 3,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935",
+        "source_segment": 9,
+        "first_point": 0,
+        "last_point": 1,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935",
+        "source_segment": 10,
+        "first_point": 0,
+        "last_point": 2,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935",
+        "source_segment": 11,
+        "first_point": 0,
+        "last_point": 1,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935",
+        "source_segment": 12,
+        "first_point": 0,
+        "last_point": 4,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935",
+        "source_segment": 13,
+        "first_point": 0,
+        "last_point": 33,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935",
+        "source_segment": 14,
+        "first_point": 0,
+        "last_point": 15,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935",
+        "source_segment": 15,
+        "first_point": 0,
+        "last_point": 1,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935",
+        "source_segment": 16,
+        "first_point": 0,
+        "last_point": 15,
+        "direction": 1
+      }
+    ],
+    "samples_sha256": "c2a70ed48e6d04f8b6be50714a9dc67fd5d7167fea28d6e90b4dbe746d50f347",
+    "point_count": 183,
+    "height_count": 183,
+    "min_m": 469.0,
+    "max_m": 1063.4,
+    "has_discontinuities": false
+  },
+  {
+    "trail_slug": "jagodna-katalog-03",
+    "peak_slug": "jagodna",
+    "peak_id": 7,
+    "source_url": "https://dolnoslaskie.szlaki.pttk.pl/500-dolnoslaskie-spalona-schr-pttk-jagodna-rozanka",
+    "source_gpx": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/500",
+    "source_semantic_sha256": "e460edca07b7b2e0325fcb5f1a434567e474022f30b17f125c0fc1fe9db8745b",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.136941+00:00",
+    "review_file": "docs/catalogue/batch-03/geometry-review.json",
+    "review_sha256": "1ac888a87959ac046d1471f02a2bec829d0101904703e5e735347f00f7e5880d",
+    "documented_adaptation": "all",
+    "original_sources": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/500",
+        "original_sha256": "1282bbc1bc7f4cf783260336b0bd35fc56b6465826a0e2f88018f6f81d58af87"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/500",
+        "raw_sha256": "1282bbc1bc7f4cf783260336b0bd35fc56b6465826a0e2f88018f6f81d58af87",
+        "semantic_sha256": "e460edca07b7b2e0325fcb5f1a434567e474022f30b17f125c0fc1fe9db8745b",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/500",
+        "source_segment": 0,
+        "first_point": 0,
+        "last_point": 1,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/500",
+        "source_segment": 1,
+        "first_point": 0,
+        "last_point": 43,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/500",
+        "source_segment": 2,
+        "first_point": 0,
+        "last_point": 1,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/500",
+        "source_segment": 3,
+        "first_point": 0,
+        "last_point": 25,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/500",
+        "source_segment": 4,
+        "first_point": 0,
+        "last_point": 15,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/500",
+        "source_segment": 5,
+        "first_point": 0,
+        "last_point": 2,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/500",
+        "source_segment": 6,
+        "first_point": 0,
+        "last_point": 8,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/500",
+        "source_segment": 7,
+        "first_point": 0,
+        "last_point": 17,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/500",
+        "source_segment": 8,
+        "first_point": 0,
+        "last_point": 3,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/500",
+        "source_segment": 9,
+        "first_point": 0,
+        "last_point": 18,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/500",
+        "source_segment": 10,
+        "first_point": 0,
+        "last_point": 19,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/500",
+        "source_segment": 11,
+        "first_point": 0,
+        "last_point": 9,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/500",
+        "source_segment": 12,
+        "first_point": 0,
+        "last_point": 37,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/500",
+        "source_segment": 13,
+        "first_point": 0,
+        "last_point": 40,
+        "direction": 1
+      }
+    ],
+    "samples_sha256": "a394412035d660fa742555ae8014e21966126e3f46d89826bbecf28ae62f74a7",
+    "point_count": 252,
+    "height_count": 252,
+    "min_m": 451.1,
+    "max_m": 972.6,
+    "has_discontinuities": true
+  },
+  {
+    "trail_slug": "kowadlo-katalog-03",
+    "peak_slug": "kowadlo",
+    "peak_id": 9,
+    "source_url": "https://dolnoslaskie.szlaki.pttk.pl/675-dolnoslaskie-zloty-stok-rynek-schronisko-pttk-na-sniezniku",
+    "source_gpx": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/675",
+    "source_semantic_sha256": "b1eec7305da4538ace1ea10a0719a06d12af5e5b284ab25d6a19ad6c63c67056",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.165735+00:00",
+    "review_file": "docs/catalogue/batch-03/geometry-review.json",
+    "review_sha256": "dba0be7c7c8b04bf689576f8a6abd0b320448ec6d0494b56c095eee7d5626d2a",
+    "documented_adaptation": "reverse18",
+    "original_sources": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/675",
+        "original_sha256": "c52dc3554637922f3f9eacd9ea18743178cb49fa9b74075f88a936d7f51f5f83"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/675",
+        "raw_sha256": "c52dc3554637922f3f9eacd9ea18743178cb49fa9b74075f88a936d7f51f5f83",
+        "semantic_sha256": "b1eec7305da4538ace1ea10a0719a06d12af5e5b284ab25d6a19ad6c63c67056",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/675",
+        "source_segment": 18,
+        "first_point": 29,
+        "last_point": 0,
+        "direction": -1
+      }
+    ],
+    "samples_sha256": "12284290ac0b7485874d83d02f3057030867a54cc8b9f27e52c3a0301304138d",
+    "point_count": 30,
+    "height_count": 30,
+    "min_m": 736.7,
+    "max_m": 980.7,
+    "has_discontinuities": false
+  },
+  {
+    "trail_slug": "klodzka-gora-katalog-03",
+    "peak_slug": "klodzka-gora",
+    "peak_id": 13,
+    "source_url": "https://dolnoslaskie.szlaki.pttk.pl/893-dolnoslaskie-szlak-im-wladyslawa-biskupa",
+    "source_gpx": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+    "source_semantic_sha256": "5e028910bf510b63f144bafb308f23db719d2a7fd27208e816f955eef46922c0",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.174403+00:00",
+    "review_file": "docs/catalogue/batch-03/geometry-review.json",
+    "review_sha256": "4d2ee8e87bbd374aad00f93a74739370f44b67f17e447e10ddb2e886f2f884a2",
+    "documented_adaptation": "all",
+    "original_sources": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+        "original_sha256": "bcacdbf26d677496ceb7608286c34da927fff099e490066bb45dcde13f75a719"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+        "raw_sha256": "bcacdbf26d677496ceb7608286c34da927fff099e490066bb45dcde13f75a719",
+        "semantic_sha256": "5e028910bf510b63f144bafb308f23db719d2a7fd27208e816f955eef46922c0",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+        "source_segment": 0,
+        "first_point": 0,
+        "last_point": 6,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+        "source_segment": 1,
+        "first_point": 0,
+        "last_point": 1,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+        "source_segment": 2,
+        "first_point": 0,
+        "last_point": 12,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+        "source_segment": 3,
+        "first_point": 0,
+        "last_point": 10,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+        "source_segment": 4,
+        "first_point": 0,
+        "last_point": 10,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+        "source_segment": 5,
+        "first_point": 0,
+        "last_point": 10,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+        "source_segment": 6,
+        "first_point": 0,
+        "last_point": 19,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+        "source_segment": 7,
+        "first_point": 0,
+        "last_point": 2,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+        "source_segment": 8,
+        "first_point": 0,
+        "last_point": 9,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+        "source_segment": 9,
+        "first_point": 0,
+        "last_point": 13,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+        "source_segment": 10,
+        "first_point": 0,
+        "last_point": 8,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+        "source_segment": 11,
+        "first_point": 0,
+        "last_point": 3,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+        "source_segment": 12,
+        "first_point": 0,
+        "last_point": 10,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+        "source_segment": 13,
+        "first_point": 0,
+        "last_point": 11,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+        "source_segment": 14,
+        "first_point": 0,
+        "last_point": 19,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+        "source_segment": 15,
+        "first_point": 0,
+        "last_point": 5,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+        "source_segment": 16,
+        "first_point": 0,
+        "last_point": 20,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+        "source_segment": 17,
+        "first_point": 0,
+        "last_point": 4,
+        "direction": 1
+      }
+    ],
+    "samples_sha256": "c809dacfedd12102fe41d346741b1f40293b44c663400c293e3babcce3ba294b",
+    "point_count": 190,
+    "height_count": 190,
+    "min_m": 287.9,
+    "max_m": 750.4,
+    "has_discontinuities": true
+  },
+  {
+    "trail_slug": "biskupia-kopa-katalog-03",
+    "peak_slug": "biskupia-kopa",
+    "peak_id": 15,
+    "source_url": "https://slaskie-opolskie.szlaki.pttk.pl/304-slaskie-opolskie-sciezka-dolina-bystrego-potoku-na-biskupia-kope",
+    "source_gpx": "https://slaskie-opolskie.szlaki.pttk.pl/item/gpx/304",
+    "source_semantic_sha256": "2fd762eb04f7cdf9b2c82e61cd702983e65afe961ac8f29088a59f990e225c51",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.179098+00:00",
+    "review_file": "docs/catalogue/batch-03/geometry-review.json",
+    "review_sha256": "454dea89dd5ba57fda5ff1dcf2ce07d9eca0dec58aa3fc869bfc004a773ab4f0",
+    "documented_adaptation": "all",
+    "original_sources": [
+      {
+        "url": "https://slaskie-opolskie.szlaki.pttk.pl/item/gpx/304",
+        "original_sha256": "f305d10c20ad0efaca29a7f07adef9519db3a6436220ac3eaecbf59f69ee78fc"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://slaskie-opolskie.szlaki.pttk.pl/item/gpx/304",
+        "raw_sha256": "f305d10c20ad0efaca29a7f07adef9519db3a6436220ac3eaecbf59f69ee78fc",
+        "semantic_sha256": "2fd762eb04f7cdf9b2c82e61cd702983e65afe961ac8f29088a59f990e225c51",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://slaskie-opolskie.szlaki.pttk.pl/item/gpx/304",
+        "source_segment": 0,
+        "first_point": 0,
+        "last_point": 3,
+        "direction": 1
+      },
+      {
+        "source_url": "https://slaskie-opolskie.szlaki.pttk.pl/item/gpx/304",
+        "source_segment": 1,
+        "first_point": 0,
+        "last_point": 6,
+        "direction": 1
+      },
+      {
+        "source_url": "https://slaskie-opolskie.szlaki.pttk.pl/item/gpx/304",
+        "source_segment": 2,
+        "first_point": 0,
+        "last_point": 3,
+        "direction": 1
+      },
+      {
+        "source_url": "https://slaskie-opolskie.szlaki.pttk.pl/item/gpx/304",
+        "source_segment": 3,
+        "first_point": 0,
+        "last_point": 1,
+        "direction": 1
+      },
+      {
+        "source_url": "https://slaskie-opolskie.szlaki.pttk.pl/item/gpx/304",
+        "source_segment": 4,
+        "first_point": 0,
+        "last_point": 17,
+        "direction": 1
+      },
+      {
+        "source_url": "https://slaskie-opolskie.szlaki.pttk.pl/item/gpx/304",
+        "source_segment": 5,
+        "first_point": 0,
+        "last_point": 19,
+        "direction": 1
+      },
+      {
+        "source_url": "https://slaskie-opolskie.szlaki.pttk.pl/item/gpx/304",
+        "source_segment": 6,
+        "first_point": 0,
+        "last_point": 16,
+        "direction": 1
+      },
+      {
+        "source_url": "https://slaskie-opolskie.szlaki.pttk.pl/item/gpx/304",
+        "source_segment": 7,
+        "first_point": 0,
+        "last_point": 6,
+        "direction": 1
+      },
+      {
+        "source_url": "https://slaskie-opolskie.szlaki.pttk.pl/item/gpx/304",
+        "source_segment": 8,
+        "first_point": 0,
+        "last_point": 7,
+        "direction": 1
+      },
+      {
+        "source_url": "https://slaskie-opolskie.szlaki.pttk.pl/item/gpx/304",
+        "source_segment": 9,
+        "first_point": 0,
+        "last_point": 13,
+        "direction": 1
+      },
+      {
+        "source_url": "https://slaskie-opolskie.szlaki.pttk.pl/item/gpx/304",
+        "source_segment": 10,
+        "first_point": 0,
+        "last_point": 6,
+        "direction": 1
+      },
+      {
+        "source_url": "https://slaskie-opolskie.szlaki.pttk.pl/item/gpx/304",
+        "source_segment": 11,
+        "first_point": 0,
+        "last_point": 14,
+        "direction": 1
+      },
+      {
+        "source_url": "https://slaskie-opolskie.szlaki.pttk.pl/item/gpx/304",
+        "source_segment": 12,
+        "first_point": 0,
+        "last_point": 2,
+        "direction": 1
+      },
+      {
+        "source_url": "https://slaskie-opolskie.szlaki.pttk.pl/item/gpx/304",
+        "source_segment": 13,
+        "first_point": 0,
+        "last_point": 3,
+        "direction": 1
+      },
+      {
+        "source_url": "https://slaskie-opolskie.szlaki.pttk.pl/item/gpx/304",
+        "source_segment": 14,
+        "first_point": 0,
+        "last_point": 12,
+        "direction": 1
+      }
+    ],
+    "samples_sha256": "0b78f6c1fc9faaea272f6ad0e0466fecfc17612afe3f98245579ab7a6bc0f582",
+    "point_count": 143,
+    "height_count": 143,
+    "min_m": 349.7,
+    "max_m": 880.9,
+    "has_discontinuities": true
+  },
+  {
+    "trail_slug": "babia-gora-katalog-03",
+    "peak_slug": "babia-gora",
+    "peak_id": 17,
+    "source_url": "https://malopolska.szlaki.pttk.pl/320-pttk-malopolska-glowny-szlak-beskidzki",
+    "source_gpx": "https://malopolska.szlaki.pttk.pl/item/gpx/320",
+    "source_semantic_sha256": "a771752d841461619c4f6acddfe69905a36a67eeb4e680f0b6604fa53163f9ce",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.183776+00:00",
+    "review_file": "docs/catalogue/batch-03/geometry-review.json",
+    "review_sha256": "ba637a918a3dd1fceae411c2988219fa2d0d580416e8c5732234b64044ac9453",
+    "documented_adaptation": "all",
+    "original_sources": [
+      {
+        "url": "https://malopolska.szlaki.pttk.pl/item/gpx/320",
+        "original_sha256": "aeef13d7566fa2536ed60d3cab38bb42d0c7df87f914e78dcdb8787afb943945"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://malopolska.szlaki.pttk.pl/item/gpx/320",
+        "raw_sha256": "aeef13d7566fa2536ed60d3cab38bb42d0c7df87f914e78dcdb8787afb943945",
+        "semantic_sha256": "a771752d841461619c4f6acddfe69905a36a67eeb4e680f0b6604fa53163f9ce",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/320",
+        "source_segment": 0,
+        "first_point": 0,
+        "last_point": 36,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/320",
+        "source_segment": 1,
+        "first_point": 0,
+        "last_point": 42,
+        "direction": 1
+      }
+    ],
+    "samples_sha256": "4f77035a7b3351848d650edf356e16bc9bf58e582399ae931a242e398a7e303e",
+    "point_count": 80,
+    "height_count": 80,
+    "min_m": 1198.5,
+    "max_m": 1719.2,
+    "has_discontinuities": false
+  },
+  {
+    "trail_slug": "tarnica-katalog-03",
+    "peak_slug": "tarnica",
+    "peak_id": 18,
+    "source_url": "https://bdpn.gov.pl/szlaki-turystyczne/sciezka-przyrodniczo-historyczna-wolosate-tarnica",
+    "source_gpx": "https://bdpn.gov.pl/uploads/files/657acebcb28fa809508472.gpx",
+    "source_semantic_sha256": "3651fbc8c6ec33d611fb27616e3213e84cdeae80014c9e93efd7a37811a18f69",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.197892+00:00",
+    "review_file": "docs/catalogue/batch-03/geometry-review.json",
+    "review_sha256": "c2b902bc3ba4574f1028ed9e45342f4c2c4872b109cd0ef8598c13c982f64c91",
+    "documented_adaptation": "all",
+    "original_sources": [
+      {
+        "url": "https://bdpn.gov.pl/uploads/files/657acebcb28fa809508472.gpx",
+        "original_sha256": "157462c2beae6eeb61f89ec96f95aec65086e185e98efedcae413a333da431d1"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://bdpn.gov.pl/uploads/files/657acebcb28fa809508472.gpx",
+        "raw_sha256": "157462c2beae6eeb61f89ec96f95aec65086e185e98efedcae413a333da431d1",
+        "semantic_sha256": "3651fbc8c6ec33d611fb27616e3213e84cdeae80014c9e93efd7a37811a18f69",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://bdpn.gov.pl/uploads/files/657acebcb28fa809508472.gpx",
+        "source_segment": 0,
+        "first_point": 0,
+        "last_point": 221,
+        "direction": 1
+      }
+    ],
+    "samples_sha256": "3281c723f3c8de17f089bfcc5520c1389689e1fa2902a08fb0011d4987e70cac",
+    "point_count": 222,
+    "height_count": 222,
+    "min_m": 737.0,
+    "max_m": 1346.0,
+    "has_discontinuities": false
+  },
+  {
+    "trail_slug": "turbacz-katalog-03",
+    "peak_slug": "turbacz",
+    "peak_id": 19,
+    "source_url": "https://malopolska.szlaki.pttk.pl/33-pttk-malopolska-koninki-wejscie-do-gpn-schronisko-pttk-na-turbaczu",
+    "source_gpx": "https://malopolska.szlaki.pttk.pl/item/gpx/33",
+    "source_semantic_sha256": "9efbca92f9bc25f20ad879e45a40e908b1fd304517328f83d0a1391d01e1d46a",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.206942+00:00",
+    "review_file": "docs/catalogue/batch-03/geometry-review.json",
+    "review_sha256": "2e6eb6cd1634790c2ca7c7f2367b095c387a18e1195ba6cad6644c90b5e36b5c",
+    "documented_adaptation": "all",
+    "original_sources": [
+      {
+        "url": "https://malopolska.szlaki.pttk.pl/item/gpx/33",
+        "original_sha256": "2e469f2bc9e7b43953cfd89016bffec30b6426683d46ebe39c8a1c6ac7458e93"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://malopolska.szlaki.pttk.pl/item/gpx/33",
+        "raw_sha256": "2e469f2bc9e7b43953cfd89016bffec30b6426683d46ebe39c8a1c6ac7458e93",
+        "semantic_sha256": "9efbca92f9bc25f20ad879e45a40e908b1fd304517328f83d0a1391d01e1d46a",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/33",
+        "source_segment": 0,
+        "first_point": 0,
+        "last_point": 11,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/33",
+        "source_segment": 1,
+        "first_point": 0,
+        "last_point": 5,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/33",
+        "source_segment": 2,
+        "first_point": 0,
+        "last_point": 3,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/33",
+        "source_segment": 3,
+        "first_point": 0,
+        "last_point": 4,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/33",
+        "source_segment": 4,
+        "first_point": 0,
+        "last_point": 19,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/33",
+        "source_segment": 5,
+        "first_point": 0,
+        "last_point": 12,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/33",
+        "source_segment": 6,
+        "first_point": 0,
+        "last_point": 85,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/33",
+        "source_segment": 7,
+        "first_point": 0,
+        "last_point": 25,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/33",
+        "source_segment": 8,
+        "first_point": 0,
+        "last_point": 10,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/33",
+        "source_segment": 9,
+        "first_point": 0,
+        "last_point": 15,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/33",
+        "source_segment": 10,
+        "first_point": 0,
+        "last_point": 2,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/33",
+        "source_segment": 11,
+        "first_point": 0,
+        "last_point": 2,
+        "direction": 1
+      }
+    ],
+    "samples_sha256": "941f2ed22765a775d01388fbc5ebd6bffd6c7bf2a5aec42ab78d6eb31b4242f2",
+    "point_count": 205,
+    "height_count": 205,
+    "min_m": 632.5,
+    "max_m": 1279.8,
+    "has_discontinuities": false
+  },
+  {
+    "trail_slug": "radziejowa-katalog-03",
+    "peak_slug": "radziejowa",
+    "peak_id": 20,
+    "source_url": "https://malopolska.szlaki.pttk.pl/17-pttk-malopolska-glowny-szlak-beskidzki",
+    "source_gpx": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+    "source_semantic_sha256": "d3fca9b6cf46e284cb8180032cd42055a836bd8e5c0bfdb1717f04a5c57ffe56",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.224597+00:00",
+    "review_file": "docs/catalogue/batch-03/geometry-review.json",
+    "review_sha256": "ba93de4e1cca903d9c8a6b39f42e537bfbc187637e1c166425d88772a4e08ecd",
+    "documented_adaptation": "all",
+    "original_sources": [
+      {
+        "url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "original_sha256": "0aa9a511d40d50f6a2e68ffc98b3bcd0b0e477823f165b5686789d665aedd762"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "raw_sha256": "0aa9a511d40d50f6a2e68ffc98b3bcd0b0e477823f165b5686789d665aedd762",
+        "semantic_sha256": "d3fca9b6cf46e284cb8180032cd42055a836bd8e5c0bfdb1717f04a5c57ffe56",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "source_segment": 0,
+        "first_point": 0,
+        "last_point": 1,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "source_segment": 1,
+        "first_point": 0,
+        "last_point": 3,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "source_segment": 2,
+        "first_point": 0,
+        "last_point": 2,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "source_segment": 3,
+        "first_point": 0,
+        "last_point": 92,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "source_segment": 4,
+        "first_point": 0,
+        "last_point": 7,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "source_segment": 5,
+        "first_point": 0,
+        "last_point": 11,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "source_segment": 6,
+        "first_point": 0,
+        "last_point": 10,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "source_segment": 7,
+        "first_point": 0,
+        "last_point": 9,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "source_segment": 8,
+        "first_point": 0,
+        "last_point": 13,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "source_segment": 9,
+        "first_point": 0,
+        "last_point": 6,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "source_segment": 10,
+        "first_point": 0,
+        "last_point": 18,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "source_segment": 11,
+        "first_point": 0,
+        "last_point": 17,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "source_segment": 12,
+        "first_point": 0,
+        "last_point": 73,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "source_segment": 13,
+        "first_point": 0,
+        "last_point": 5,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "source_segment": 14,
+        "first_point": 0,
+        "last_point": 3,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "source_segment": 15,
+        "first_point": 0,
+        "last_point": 7,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "source_segment": 16,
+        "first_point": 0,
+        "last_point": 9,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "source_segment": 17,
+        "first_point": 0,
+        "last_point": 44,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "source_segment": 18,
+        "first_point": 0,
+        "last_point": 29,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "source_segment": 19,
+        "first_point": 0,
+        "last_point": 2,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+        "source_segment": 20,
+        "first_point": 0,
+        "last_point": 10,
+        "direction": 1
+      }
+    ],
+    "samples_sha256": "31646a5732278f9d13b32629c5a5ed48c57a34a50e9b36c73a27e8fc75bc8446",
+    "point_count": 392,
+    "height_count": 392,
+    "min_m": 418.1,
+    "max_m": 1259.7,
+    "has_discontinuities": false
+  },
+  {
+    "trail_slug": "lubomir-katalog-03",
+    "peak_slug": "lubomir",
+    "peak_id": 21,
+    "source_url": "https://malopolska.szlaki.pttk.pl/164-pttk-malopolska-weglowka-szczyrzyc-cmentarz",
+    "source_gpx": "https://malopolska.szlaki.pttk.pl/item/gpx/164",
+    "source_semantic_sha256": "a0b26dbb1dd5a74a168da532bccb2c08903afe195b1ad9bf7c754c0fccfc6c8a",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.241937+00:00",
+    "review_file": "docs/catalogue/batch-03/geometry-review.json",
+    "review_sha256": "9e49529b0da2a8cbe4d6bd32abc289bb712543bcdb085180a3777f8bdd7a62c7",
+    "documented_adaptation": "prefix",
+    "original_sources": [
+      {
+        "url": "https://malopolska.szlaki.pttk.pl/item/gpx/164",
+        "original_sha256": "dacad7ed05320ccbf0d5f86ce1b24e26ce47a86cf36f976afffcc3bf9dd9702b"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://malopolska.szlaki.pttk.pl/item/gpx/164",
+        "raw_sha256": "dacad7ed05320ccbf0d5f86ce1b24e26ce47a86cf36f976afffcc3bf9dd9702b",
+        "semantic_sha256": "a0b26dbb1dd5a74a168da532bccb2c08903afe195b1ad9bf7c754c0fccfc6c8a",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/164",
+        "source_segment": 0,
+        "first_point": 0,
+        "last_point": 43,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/164",
+        "source_segment": 1,
+        "first_point": 0,
+        "last_point": 9,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/164",
+        "source_segment": 2,
+        "first_point": 0,
+        "last_point": 30,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/164",
+        "source_segment": 3,
+        "first_point": 0,
+        "last_point": 15,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/164",
+        "source_segment": 4,
+        "first_point": 0,
+        "last_point": 1,
+        "direction": 1
+      }
+    ],
+    "samples_sha256": "cbf46c9c8686bd3dc0ad7d1b51f5781dce86a30d9c0aafae391e4090fdf88d45",
+    "point_count": 103,
+    "height_count": 103,
+    "min_m": 486.6,
+    "max_m": 896.9,
+    "has_discontinuities": true
+  },
+  {
+    "trail_slug": "mogielica-katalog-03",
+    "peak_slug": "mogielica",
+    "peak_id": 22,
+    "source_url": "https://malopolska.szlaki.pttk.pl/157-pttk-malopolska-tymbark-pkp-mogielica",
+    "source_gpx": "https://malopolska.szlaki.pttk.pl/item/gpx/157",
+    "source_semantic_sha256": "a939b09f9879e960e0dafe37cbaeb250150e4f2f73a2a3f3e7e15ffb47176370",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.254809+00:00",
+    "review_file": "docs/catalogue/batch-03/geometry-review.json",
+    "review_sha256": "71926f4146d1cc8f2046be9e210aaba0b799cc076ab2988756c4ca395c58adf8",
+    "documented_adaptation": "all",
+    "original_sources": [
+      {
+        "url": "https://malopolska.szlaki.pttk.pl/item/gpx/157",
+        "original_sha256": "823f8811986fd5b2c16a7cc42004b0c86a34441f9d78ec0fa84ea5a04ad5c9d7"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://malopolska.szlaki.pttk.pl/item/gpx/157",
+        "raw_sha256": "823f8811986fd5b2c16a7cc42004b0c86a34441f9d78ec0fa84ea5a04ad5c9d7",
+        "semantic_sha256": "a939b09f9879e960e0dafe37cbaeb250150e4f2f73a2a3f3e7e15ffb47176370",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/157",
+        "source_segment": 0,
+        "first_point": 0,
+        "last_point": 2,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/157",
+        "source_segment": 1,
+        "first_point": 0,
+        "last_point": 2,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/157",
+        "source_segment": 2,
+        "first_point": 0,
+        "last_point": 29,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/157",
+        "source_segment": 3,
+        "first_point": 0,
+        "last_point": 21,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/157",
+        "source_segment": 4,
+        "first_point": 0,
+        "last_point": 16,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/157",
+        "source_segment": 5,
+        "first_point": 0,
+        "last_point": 29,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/157",
+        "source_segment": 6,
+        "first_point": 0,
+        "last_point": 29,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/157",
+        "source_segment": 7,
+        "first_point": 0,
+        "last_point": 72,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/157",
+        "source_segment": 8,
+        "first_point": 0,
+        "last_point": 1,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/157",
+        "source_segment": 9,
+        "first_point": 0,
+        "last_point": 7,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/157",
+        "source_segment": 10,
+        "first_point": 0,
+        "last_point": 3,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/157",
+        "source_segment": 11,
+        "first_point": 0,
+        "last_point": 26,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/157",
+        "source_segment": 12,
+        "first_point": 0,
+        "last_point": 15,
+        "direction": 1
+      }
+    ],
+    "samples_sha256": "b3a5243624d36ecd6666b218f094eea8a035a929573eae23d42eb324ef3095f5",
+    "point_count": 265,
+    "height_count": 265,
+    "min_m": 391.9,
+    "max_m": 1165.4,
+    "has_discontinuities": false
+  },
+  {
+    "trail_slug": "czupel-katalog-03",
+    "peak_slug": "czupel",
+    "peak_id": 24,
+    "source_url": "https://www.beskidy.slaskie.travel/route/1019739",
+    "source_gpx": "https://www.beskidy.slaskie.travel/download/route/gpx/1019739",
+    "source_semantic_sha256": "45f49cb204671e52fd77f8bfbdb7ede0a0ac4d48e156d23c1229e02733a65900",
+    "time_policy": "slaskie_export_times",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.306713+00:00",
+    "review_file": "docs/catalogue/batch-03/geometry-review.json",
+    "review_sha256": "58785b073d950522010d4d4e5800431209a2eef116fbe3881d11bad32bde61b8",
+    "documented_adaptation": "all",
+    "original_sources": [
+      {
+        "url": "https://www.beskidy.slaskie.travel/download/route/gpx/1019739",
+        "original_sha256": "83dcda0162e2f1821159a35e472342398167b25268b1d96cdc9b71129ecc848e"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://www.beskidy.slaskie.travel/download/route/gpx/1019739",
+        "raw_sha256": "cc98ba7ac2c6a85121f69822ba9af8add5781a80ac06b3b234ce301f61d0762c",
+        "semantic_sha256": "45f49cb204671e52fd77f8bfbdb7ede0a0ac4d48e156d23c1229e02733a65900",
+        "time_policy": "slaskie_export_times",
+        "matches_original_raw": false,
+        "version_review": "Fresh elevation version reviewed 2026-11-29. Every selected coordinate matches the canonical route; no claim that the historic file differed only in timestamps."
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://www.beskidy.slaskie.travel/download/route/gpx/1019739",
+        "source_segment": 0,
+        "first_point": 0,
+        "last_point": 562,
+        "direction": 1
+      }
+    ],
+    "samples_sha256": "1afc3bd2681c2e915c08697cfcd0a3c58e5784d2c7b37689e1aa9c8c2930f287",
+    "point_count": 563,
+    "height_count": 563,
+    "min_m": 322.0,
+    "max_m": 937.0,
+    "has_discontinuities": false
+  },
+  {
+    "trail_slug": "skrzyczne-katalog-03",
+    "peak_slug": "skrzyczne",
+    "peak_id": 25,
+    "source_url": "https://slaskie.travel/route/1020144",
+    "source_gpx": "https://slaskie.travel/download/route/gpx/1020144",
+    "source_semantic_sha256": "74ef5ed93f3574cf7a6a6c6fdffe35eb24318c9e7fcc70e60d113c0e3e8dd07d",
+    "time_policy": "slaskie_export_times",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.347267+00:00",
+    "review_file": "docs/catalogue/batch-03/geometry-review.json",
+    "review_sha256": "5573ebb14b86fe1d643e464197fdaace28d926f578c813660f9e55fb21622f83",
+    "documented_adaptation": "all",
+    "original_sources": [
+      {
+        "url": "https://slaskie.travel/download/route/gpx/1020144",
+        "original_sha256": "386fa320753ce82ea15e2b7e6aae68c83bb6b8933ac8d361270fb13804d381a9"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://slaskie.travel/download/route/gpx/1020144",
+        "raw_sha256": "cf1c6d69ad675603dab44cfa8e41203fa53e7c2fef3b61275713b7f0f290564e",
+        "semantic_sha256": "74ef5ed93f3574cf7a6a6c6fdffe35eb24318c9e7fcc70e60d113c0e3e8dd07d",
+        "time_policy": "slaskie_export_times",
+        "matches_original_raw": false,
+        "version_review": "Fresh elevation version reviewed 2026-11-29. Every selected coordinate matches the canonical route; no claim that the historic file differed only in timestamps."
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://slaskie.travel/download/route/gpx/1020144",
+        "source_segment": 0,
+        "first_point": 0,
+        "last_point": 480,
+        "direction": 1
+      }
+    ],
+    "samples_sha256": "1bdda6389e913633181a8d2b960834de5ad5748854dd75c6ab3d81069f6e1d77",
+    "point_count": 481,
+    "height_count": 481,
+    "min_m": 529.0,
+    "max_m": 1257.0,
+    "has_discontinuities": false
+  },
+  {
+    "trail_slug": "wysoka-pieniny-katalog-03",
+    "peak_slug": "wysoka-pieniny",
+    "peak_id": 26,
+    "source_url": "https://malopolska.szlaki.pttk.pl/144-pttk-malopolska-jaworki-wysoka",
+    "source_gpx": "https://malopolska.szlaki.pttk.pl/item/gpx/144",
+    "source_semantic_sha256": "95021ab0edaeed54967e462d6d0fa25ad34ac822b04fa6ff31e69410d312deb3",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.353015+00:00",
+    "review_file": "docs/catalogue/batch-03/geometry-review.json",
+    "review_sha256": "3bf513b2c171a151e8ae70f74e36cc845b08188534b4c0147d997059196e21a8",
+    "documented_adaptation": "all",
+    "original_sources": [
+      {
+        "url": "https://malopolska.szlaki.pttk.pl/item/gpx/144",
+        "original_sha256": "11b4a5f1ef4d57d287e7cbcf329add9630e8bef29278a8d1794887c1cf100336"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://malopolska.szlaki.pttk.pl/item/gpx/144",
+        "raw_sha256": "11b4a5f1ef4d57d287e7cbcf329add9630e8bef29278a8d1794887c1cf100336",
+        "semantic_sha256": "95021ab0edaeed54967e462d6d0fa25ad34ac822b04fa6ff31e69410d312deb3",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/144",
+        "source_segment": 0,
+        "first_point": 0,
+        "last_point": 8,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/144",
+        "source_segment": 1,
+        "first_point": 0,
+        "last_point": 49,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/144",
+        "source_segment": 2,
+        "first_point": 0,
+        "last_point": 17,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/144",
+        "source_segment": 3,
+        "first_point": 0,
+        "last_point": 29,
+        "direction": 1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/144",
+        "source_segment": 4,
+        "first_point": 0,
+        "last_point": 13,
+        "direction": 1
+      }
+    ],
+    "samples_sha256": "561069050eb72ff8cf928515723731fcd6989cb8f0528b587b9f561d476b0691",
+    "point_count": 121,
+    "height_count": 121,
+    "min_m": 557.7,
+    "max_m": 945.6,
+    "has_discontinuities": true
+  },
+  {
+    "trail_slug": "rysy-palenica-czerwony-wejscie",
+    "peak_slug": "rysy",
+    "peak_id": 16,
+    "source_url": "https://malopolska.szlaki.pttk.pl/461-pttk-malopolska-rysy-polana-palenica",
+    "source_gpx": "https://malopolska.szlaki.pttk.pl/item/gpx/461",
+    "source_semantic_sha256": "ea5441497cd12774fd56712607099ed970bdbdb7e7df6b33604626d14469ca5d",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.369974+00:00",
+    "review_file": "docs/catalogue/batch-04/geometry-review.json",
+    "review_sha256": "fba796c2313ad9c5d40cd0312db7420455b1273741d70a98e9c317f671aabcb4",
+    "documented_adaptation": "reverse_all",
+    "original_sources": [
+      {
+        "url": "https://malopolska.szlaki.pttk.pl/item/gpx/461",
+        "original_sha256": "a3a21b1f355eeb32e8229ceb0f6ebc5ec35063d8cf76fe0c2c2c443cb8cf7d73"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://malopolska.szlaki.pttk.pl/item/gpx/461",
+        "raw_sha256": "a3a21b1f355eeb32e8229ceb0f6ebc5ec35063d8cf76fe0c2c2c443cb8cf7d73",
+        "semantic_sha256": "ea5441497cd12774fd56712607099ed970bdbdb7e7df6b33604626d14469ca5d",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/461",
+        "source_segment": 7,
+        "first_point": 28,
+        "last_point": 0,
+        "direction": -1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/461",
+        "source_segment": 6,
+        "first_point": 14,
+        "last_point": 0,
+        "direction": -1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/461",
+        "source_segment": 5,
+        "first_point": 87,
+        "last_point": 0,
+        "direction": -1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/461",
+        "source_segment": 4,
+        "first_point": 9,
+        "last_point": 0,
+        "direction": -1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/461",
+        "source_segment": 3,
+        "first_point": 4,
+        "last_point": 0,
+        "direction": -1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/461",
+        "source_segment": 2,
+        "first_point": 46,
+        "last_point": 0,
+        "direction": -1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/461",
+        "source_segment": 1,
+        "first_point": 33,
+        "last_point": 0,
+        "direction": -1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/461",
+        "source_segment": 0,
+        "first_point": 164,
+        "last_point": 0,
+        "direction": -1
+      }
+    ],
+    "samples_sha256": "fde502a54cf9509202ba1d8ead80b8c9836c0246e6821b8484c04485de088183",
+    "point_count": 393,
+    "height_count": 393,
+    "min_m": 984.0,
+    "max_m": 2483.4,
+    "has_discontinuities": false
+  },
+  {
+    "trail_slug": "lackowa-izby-zolty-wejscie",
+    "peak_slug": "lackowa",
+    "peak_id": 23,
+    "source_url": "https://malopolska.szlaki.pttk.pl/3865-pttk-malopolska-lackowa-izby",
+    "source_gpx": "https://malopolska.szlaki.pttk.pl/item/gpx/3865",
+    "source_semantic_sha256": "11dad800dadc7ef6a2556da99b90cc1118e03ce8c51d2d5fffe36b4ae582c31d",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.371712+00:00",
+    "review_file": "docs/catalogue/batch-04/geometry-review.json",
+    "review_sha256": "6fa5e9db2662f4f6047d000a037f3fbee1c50500b94dd113806a76d84e7d213b",
+    "documented_adaptation": "reverse_all",
+    "original_sources": [
+      {
+        "url": "https://malopolska.szlaki.pttk.pl/item/gpx/3865",
+        "original_sha256": "3565596b9965bb4b8e8e88f490f58933bb4b7fcbf96a6c2171924560bce30409"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://malopolska.szlaki.pttk.pl/item/gpx/3865",
+        "raw_sha256": "3565596b9965bb4b8e8e88f490f58933bb4b7fcbf96a6c2171924560bce30409",
+        "semantic_sha256": "11dad800dadc7ef6a2556da99b90cc1118e03ce8c51d2d5fffe36b4ae582c31d",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/3865",
+        "source_segment": 4,
+        "first_point": 6,
+        "last_point": 0,
+        "direction": -1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/3865",
+        "source_segment": 3,
+        "first_point": 8,
+        "last_point": 0,
+        "direction": -1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/3865",
+        "source_segment": 2,
+        "first_point": 11,
+        "last_point": 0,
+        "direction": -1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/3865",
+        "source_segment": 1,
+        "first_point": 28,
+        "last_point": 0,
+        "direction": -1
+      },
+      {
+        "source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/3865",
+        "source_segment": 0,
+        "first_point": 2,
+        "last_point": 0,
+        "direction": -1
+      }
+    ],
+    "samples_sha256": "6fc946a9a6c338011dbf65b4d911d93e94fb9d18151e19970a47d1c434034a12",
+    "point_count": 60,
+    "height_count": 60,
+    "min_m": 586.3,
+    "max_m": 992.0,
+    "has_discontinuities": true
+  },
+  {
+    "trail_slug": "wysoka-kopa-sine-skalki-czerwony-odcinek",
+    "peak_slug": "wysoka-kopa",
+    "peak_id": 3,
+    "source_url": "https://dolnoslaskie.szlaki.pttk.pl/693-dolnoslaskie-glowny-szlak-sudecki-im-mieczyslawa-orlowicza",
+    "source_gpx": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/693",
+    "source_semantic_sha256": "f13522a21c0c6ab1e07a8c6071afa06728441464a4cee4906a2a9e45e8519ab1",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.427420+00:00",
+    "review_file": "docs/catalogue/batch-04/geometry-review.json",
+    "review_sha256": "328fb4fe5b21b9a9d8c80d167faf52efdec01008b4816c0f7664aa11318fd030",
+    "documented_adaptation": "segment_69_points_0_to_70",
+    "original_sources": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/693",
+        "original_sha256": "3f7f7408e285a3bf9f1d5b750e13512e3c5b92ef57e79a55d3ba8d3bca25834d"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/693",
+        "raw_sha256": "3f7f7408e285a3bf9f1d5b750e13512e3c5b92ef57e79a55d3ba8d3bca25834d",
+        "semantic_sha256": "f13522a21c0c6ab1e07a8c6071afa06728441464a4cee4906a2a9e45e8519ab1",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/693",
+        "source_segment": 69,
+        "first_point": 0,
+        "last_point": 70,
+        "direction": 1
+      }
+    ],
+    "samples_sha256": "cd234d3e655f46912e37b9b10e5aaf1eda6baa18732597de195f167d5521e9bf",
+    "point_count": 71,
+    "height_count": 71,
+    "min_m": 985.3,
+    "max_m": 1117.5,
+    "has_discontinuities": false
+  },
+  {
+    "trail_slug": "waligora-andrzejowka-zolty",
+    "peak_slug": "waligora",
+    "peak_id": 10,
+    "source_url": "https://e-gory.com/gory-kamienne/waligora-andrzejowka/",
+    "source_gpx": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/539",
+    "source_semantic_sha256": "3d029a338c09d53dcf9928143a41a4267f9f2f54cbd5217c0806b93462c130d4",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.451284+00:00",
+    "review_file": "docs/catalogue/gpx-completion/geometry-review.json",
+    "review_sha256": "7b9438571cee903dca6dbdfd3e0312b706d728077c01dcc0db9beeba3d2e6e89",
+    "documented_adaptation": "segments 11–13 (zero-based)",
+    "original_sources": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/539",
+        "original_sha256": "c928d756134cb1be2ffc21a8bdaae0282a8e23bbc684fb843e57ae2cfd83ce3d"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/539",
+        "raw_sha256": "c928d756134cb1be2ffc21a8bdaae0282a8e23bbc684fb843e57ae2cfd83ce3d",
+        "semantic_sha256": "3d029a338c09d53dcf9928143a41a4267f9f2f54cbd5217c0806b93462c130d4",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/539",
+        "source_segment": 11,
+        "first_point": 0,
+        "last_point": 2,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/539",
+        "source_segment": 12,
+        "first_point": 0,
+        "last_point": 14,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/539",
+        "source_segment": 13,
+        "first_point": 0,
+        "last_point": 1,
+        "direction": 1
+      }
+    ],
+    "samples_sha256": "8b3283736ab155fcd1d30d235671101c8aefcf3ad3a52f4e00eb0472e0ff7171",
+    "point_count": 20,
+    "height_count": 20,
+    "min_m": 792.9,
+    "max_m": 921.7,
+    "has_discontinuities": false
+  },
+  {
+    "trail_slug": "sleza-tapadla-dom-turysty",
+    "peak_slug": "sleza",
+    "peak_id": 27,
+    "source_url": "https://dolnoslaskie.szlaki.pttk.pl/829-dolnoslaskie-zolty-przelecz-tapala-sleza",
+    "source_gpx": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/829",
+    "source_semantic_sha256": "8c83757d4e1a3a65902e3c190234ac41747dcac2f00fa7a47e8eee3e75122de8",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.457357+00:00",
+    "review_file": "docs/catalogue/gpx-completion/geometry-review.json",
+    "review_sha256": "08f29660353aea776054d9184376c1febff4edb7c61ad55b1508be91750926ce",
+    "documented_adaptation": "all segments, original direction",
+    "original_sources": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/829",
+        "original_sha256": "57af48284a954449fdfc2905cd9528e9b078910cc6be2625a1716f81a8e2d22d"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/829",
+        "raw_sha256": "57af48284a954449fdfc2905cd9528e9b078910cc6be2625a1716f81a8e2d22d",
+        "semantic_sha256": "8c83757d4e1a3a65902e3c190234ac41747dcac2f00fa7a47e8eee3e75122de8",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/829",
+        "source_segment": 0,
+        "first_point": 0,
+        "last_point": 2,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/829",
+        "source_segment": 1,
+        "first_point": 0,
+        "last_point": 1,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/829",
+        "source_segment": 2,
+        "first_point": 0,
+        "last_point": 23,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/829",
+        "source_segment": 3,
+        "first_point": 0,
+        "last_point": 39,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/829",
+        "source_segment": 4,
+        "first_point": 0,
+        "last_point": 5,
+        "direction": 1
+      }
+    ],
+    "samples_sha256": "e8e88116f6ab15178b45af342567b6be3cee091011801be23270a8f3921dd677",
+    "point_count": 75,
+    "height_count": 75,
+    "min_m": 383.6,
+    "max_m": 702.0,
+    "has_discontinuities": false
+  },
+  {
+    "trail_slug": "skopiec-rozdroze-komarnicka",
+    "peak_slug": "skopiec",
+    "peak_id": 14,
+    "source_url": "https://mapa-turystyczna.pl/route/2965",
+    "source_gpx": "https://mapa-turystyczna.pl/route/2965.gpx",
+    "source_semantic_sha256": "127849836bbb4b7686559f23d5e9cb19533ebf1fef145c9b8c6dbdc6291d9e74",
+    "time_policy": "mapa_relative_export_times",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.460689+00:00",
+    "review_file": "docs/catalogue/gpx-completion/geometry-review.json",
+    "review_sha256": "5084cd77c42540f36fc5ae2368af25b8bc0a12535931f3a4d4e4a3cf17a31a51",
+    "documented_adaptation": "all segments, original direction",
+    "original_sources": [
+      {
+        "url": "https://mapa-turystyczna.pl/route/2965.gpx",
+        "original_sha256": "24724f67534b595dee5dedfc6c987199a0892c7bd0d35348d52f4b4228051f41"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://mapa-turystyczna.pl/route/2965.gpx",
+        "raw_sha256": "f3dc362908c400eb3ea7e56ba0f0a7fb931c5ac7c4dbf30b23f19979392f346b",
+        "semantic_sha256": "127849836bbb4b7686559f23d5e9cb19533ebf1fef145c9b8c6dbdc6291d9e74",
+        "time_policy": "mapa_relative_export_times",
+        "matches_original_raw": false,
+        "version_review": "Fresh elevation version reviewed 2026-11-29. Every selected coordinate matches the canonical route; no claim that the historic file differed only in timestamps."
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://mapa-turystyczna.pl/route/2965.gpx",
+        "source_segment": 0,
+        "first_point": 0,
+        "last_point": 58,
+        "direction": 1
+      }
+    ],
+    "samples_sha256": "b3998b0423c32b2061ca3b0585a9c744466b37019a42283598e499005c9e3f19",
+    "point_count": 59,
+    "height_count": 59,
+    "min_m": 629.0,
+    "max_m": 719.0,
+    "has_discontinuities": false
+  },
+  {
+    "trail_slug": "chelmiec-boguszow-rosochatka",
+    "peak_slug": "chelmiec",
+    "peak_id": 12,
+    "source_url": "https://wycieczkoteka.pl/zwiedzaj-polske/gorki-i-pagorki/chelmiec-najkrotszy-szlak-na-szczyt",
+    "source_gpx": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/904",
+    "source_semantic_sha256": "1a5a2b4193e2a865bd7bc59fe03c1bd4ea3e3b0a2736229684823a75a154453f",
+    "time_policy": "none",
+    "adaptation": "reviewed_segments",
+    "reviewed_at": "2026-11-29",
+    "checked_at": "2026-11-29T17:56:34.510897+00:00",
+    "review_file": "docs/catalogue/gpx-completion/geometry-review.json",
+    "review_sha256": "a6f88cec11999f66e839796fad48317d37d5d5605623f1d03cb960fc463a3815",
+    "documented_adaptation": "904 segment 32 points 16–52; then 802 segments 17–19",
+    "original_sources": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/904",
+        "original_sha256": "4e8ef1c269c26ee9a652f8fba42a972e2d89bfc80c1c36ffc4fbf8b7612768b8"
+      },
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/802",
+        "original_sha256": "7e526575ddcdee4d9cd4be8e1a9e45a9ea7ac0976635020d39ecfd6e3d13060a"
+      }
+    ],
+    "files": [
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/904",
+        "raw_sha256": "4e8ef1c269c26ee9a652f8fba42a972e2d89bfc80c1c36ffc4fbf8b7612768b8",
+        "semantic_sha256": "1a5a2b4193e2a865bd7bc59fe03c1bd4ea3e3b0a2736229684823a75a154453f",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      },
+      {
+        "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/802",
+        "raw_sha256": "7e526575ddcdee4d9cd4be8e1a9e45a9ea7ac0976635020d39ecfd6e3d13060a",
+        "semantic_sha256": "cca80e607cdd922b37d39223cf4899367834a2b13fc2cb554763308e4bdfffce",
+        "time_policy": "none",
+        "matches_original_raw": true,
+        "version_review": "Original raw file unchanged"
+      }
+    ],
+    "steps": [
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/904",
+        "source_segment": 32,
+        "first_point": 16,
+        "last_point": 52,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/802",
+        "source_segment": 17,
+        "first_point": 0,
+        "last_point": 23,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/802",
+        "source_segment": 18,
+        "first_point": 0,
+        "last_point": 2,
+        "direction": 1
+      },
+      {
+        "source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/802",
+        "source_segment": 19,
+        "first_point": 0,
+        "last_point": 6,
+        "direction": 1
+      }
+    ],
+    "samples_sha256": "480efba59986acf2bdaa164a226e62b6a1c9aff630f205a526c019feb76abc07",
+    "point_count": 71,
+    "height_count": 71,
+    "min_m": 622.1,
+    "max_m": 852.2,
+    "has_discontinuities": false
+  }
+]

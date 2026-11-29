@@ -58,11 +58,11 @@ class ElevationProfilesTest(unittest.TestCase):
 
     def test_reviewed_assets_match_offline_generator(self):
         generated = profiles.generate()
-        self.assertEqual(len(generated), 34)
+        self.assertEqual(len(generated), 61)
         for name, content in generated.items():
             self.assertEqual((profiles.OUTPUT/name).read_text(encoding='utf-8'), content)
         rows = [json.loads(content) for name, content in generated.items() if name != 'index.json']
-        self.assertEqual(sum(r['height_count'] for r in rows), 6849)
+        self.assertEqual(sum(r['height_count'] for r in rows), 11444)
         self.assertTrue(all(r['point_count'] == r['height_count'] for r in rows))
 
     def test_source_or_geometry_edits_need_review(self):
@@ -152,3 +152,77 @@ class ElevationProfilesTest(unittest.TestCase):
             path.write_text(json.dumps(rows), encoding='utf-8')
             with patch.object(profiles, 'REVIEW', path), self.assertRaisesRegex(ValueError, 'Legacy elevations changed'):
                 profiles.generate()
+
+    def test_kgp_public_binding_preserves_every_coordinate_and_both_geometry_types(self):
+        public = json.loads((profiles.ROOT/profiles.kgp.FOLDER/'public-binding.json').read_text(encoding='utf-8'))
+        self.assertEqual(len(public['trails']), 27)
+        self.assertEqual({t['route_geometry']['type'] for t in public['trails']}, {'LineString', 'MultiLineString'})
+        generated = profiles.generate()
+        for trail in public['trails']:
+            data = json.loads(generated[trail['slug']+'.json'])
+            geometry = trail['route_geometry']
+            coordinates = [geometry['coordinates']] if geometry['type'] == 'LineString' else geometry['coordinates']
+            self.assertEqual([[p[:2] for p in s] for s in data['segments']], coordinates)
+            self.assertEqual((data['peak_id'], data['gpx_url'], data['geometry_source_url']), (trail['peak_id'], trail['gpx_url'], trail['geometry_source_url']))
+        self.assertEqual(sum(json.loads(generated[t['slug']+'.json'])['height_count'] for t in public['trails']), 4595)
+
+    def test_kgp_rehashed_height_or_identity_changes_do_not_bypass_source_review(self):
+        original = json.loads(profiles.REVIEW.read_text(encoding='utf-8'))
+        for change in ['height', 'identity', 'source', 'family']:
+            rows = copy.deepcopy(original)
+            row = next(r for r in rows if r['catalogue_batch'] == 'kgp-legacy')
+            if change == 'height':
+                row['segments'][0][0][2] += 1
+                row['samples_sha256'] = profiles.samples_hash(row['segments'])
+            elif change == 'identity': row['peak_id'] = 28
+            elif change == 'source': row['source_gpx'] = 'https://example.com/other.gpx'
+            else: row['catalogue_batch'] = 'legacy-01'
+            with self.subTest(change=change), tempfile.TemporaryDirectory() as folder:
+                path = Path(folder)/'review.json'
+                path.write_text(json.dumps(rows), encoding='utf-8')
+                with patch.object(profiles, 'REVIEW', path), self.assertRaises(ValueError):
+                    profiles.generate()
+
+    def test_kgp_slices_preserve_reverse_pieces_and_multiple_sources(self):
+        a = [[1, 2, 10], [2, 3, 20], [3, 4, 30], [4, 5, 40]]
+        b = [[50, 60, 70], [51, 61, 71]]
+        steps = [dict(source_url='a', source_segment=0, first_point=3, last_point=1, direction=-1), dict(source_url='b', source_segment=0, first_point=0, last_point=1, direction=1)]
+        self.assertEqual(profiles.kgp.select_segments({'a': [a], 'b': [b]}, steps), [[a[3], a[2], a[1]], b])
+        for key, value in [('source_url', 'unknown'), ('source_segment', -1), ('source_segment', True), ('source_segment', 1), ('first_point', 4), ('last_point', -1), ('direction', 1), ('direction', 0)]:
+            changed = copy.deepcopy(steps)
+            changed[0][key] = value
+            with self.subTest(key=key, value=value), self.assertRaises(ValueError):
+                profiles.kgp.select_segments({'a': [a], 'b': [b]}, changed)
+
+    def test_slaskie_export_policy_keeps_elevations_attribution_and_real_point_times(self):
+        raw = b'<gpx xmlns="http://www.topografix.com/GPX/1/1" creator="phpGPX/1.0RC5"><metadata><time>2026-11-29T10:00:00+00:00</time><desc>Credit</desc></metadata><trk><trkseg><trkpt lon="1" lat="2"><ele>100</ele><time>2026-11-29T10:00:00+00:00</time></trkpt></trkseg></trk></gpx>'
+        fingerprint = profiles.kgp.source_fingerprint(raw, 'slaskie_export_times')
+        shifted = raw.replace(b'10:00:00', b'11:00:00')
+        self.assertEqual(fingerprint, profiles.kgp.source_fingerprint(shifted, 'slaskie_export_times'))
+        for before, after in [(b'<ele>100', b'<ele>101'), (b'Credit', b'Other credit'), (b'lon="1"', b'lon="1.1"')]:
+            self.assertNotEqual(fingerprint, profiles.kgp.source_fingerprint(raw.replace(before, after), 'slaskie_export_times'))
+        for value in [raw.replace(b'10:00:00', b'10:00:01', 1), raw.replace(b'phpGPX/1.0RC5', b'other')]:
+            with self.assertRaises(ValueError):
+                profiles.kgp.source_fingerprint(value, 'slaskie_export_times')
+
+    def test_kgp_manifest_cannot_override_original_review_sources_or_policies(self):
+        kgp = profiles.kgp
+        canonical = kgp.canonical(profiles.ROOT)
+        path = profiles.ROOT/kgp.FOLDER/'sources.json'
+        originals = json.loads(path.read_text(encoding='utf-8'))
+        read_text = Path.read_text
+        for change in ['id', 'original_review', 'gpx', 'secondary_source', 'slice_source', 'policy', 'missing', 'duplicate']:
+            sources = copy.deepcopy(originals)
+            row = sources[0]
+            if change == 'id': row['peak_id'] = 999
+            elif change == 'original_review': row['review_sha256'] = 'a'*64
+            elif change == 'gpx': row['source_gpx'] = 'https://example.com/other.gpx'
+            elif change == 'secondary_source': sources[-1]['files'][-1]['url'] = 'https://example.com/other.gpx'
+            elif change == 'slice_source': row['steps'][0]['source_url'] = 'https://example.com/other.gpx'
+            elif change == 'policy': row['files'][0]['time_policy'] = 'slaskie_export_times'
+            elif change == 'missing': sources.pop()
+            else: sources.append(copy.deepcopy(row))
+            def read(file, *args, **kwargs):
+                return json.dumps(sources) if file == path else read_text(file, *args, **kwargs)
+            with self.subTest(change=change), patch.object(kgp, 'canonical', return_value=canonical), patch.object(Path, 'read_text', read), self.assertRaises(ValueError):
+                kgp.parents(profiles.ROOT)

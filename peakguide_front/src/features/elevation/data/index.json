@@ -163,5 +163,140 @@
     "peak_id": 150,
     "gpx_url": "https://mapa-turystyczna.pl/route/31p2a.gpx",
     "geometry_source_url": "https://mapa-turystyczna.pl/route/31p2a"
+  },
+  "sniezka-bialy-jar-czarny-wejscie": {
+    "peak_id": 1,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-02/routes/sniezka-bialy-jar-czarny-wejscie.gpx",
+    "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/629"
+  },
+  "wielka-sowa-sokola-czarny-walimska": {
+    "peak_id": 6,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-02/routes/wielka-sowa-sokola-czarny-walimska.gpx",
+    "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/796"
+  },
+  "szczeliniec-letnia-trasa-edukacyjna": {
+    "peak_id": 11,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-02/routes/szczeliniec-letnia-trasa-edukacyjna.gpx",
+    "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/515"
+  },
+  "snieznik-schronisko-zielony-szczyt": {
+    "peak_id": 2,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-02/routes/snieznik-schronisko-zielony-szczyt.gpx",
+    "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/675"
+  },
+  "skalnik-czarnow-czartak-niebieski": {
+    "peak_id": 8,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-02/routes/skalnik-czarnow-czartak-niebieski.gpx",
+    "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/967"
+  },
+  "rudawiec-katalog-03": {
+    "peak_id": 4,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/rudawiec-katalog-03.gpx",
+    "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/675"
+  },
+  "orlica-katalog-03": {
+    "peak_id": 5,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/orlica-katalog-03.gpx",
+    "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935"
+  },
+  "jagodna-katalog-03": {
+    "peak_id": 7,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/jagodna-katalog-03.gpx",
+    "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/500"
+  },
+  "kowadlo-katalog-03": {
+    "peak_id": 9,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/kowadlo-katalog-03.gpx",
+    "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/675"
+  },
+  "klodzka-gora-katalog-03": {
+    "peak_id": 13,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/klodzka-gora-katalog-03.gpx",
+    "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893"
+  },
+  "biskupia-kopa-katalog-03": {
+    "peak_id": 15,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/biskupia-kopa-katalog-03.gpx",
+    "geometry_source_url": "https://slaskie-opolskie.szlaki.pttk.pl/item/gpx/304"
+  },
+  "babia-gora-katalog-03": {
+    "peak_id": 17,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/babia-gora-katalog-03.gpx",
+    "geometry_source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/320"
+  },
+  "tarnica-katalog-03": {
+    "peak_id": 18,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/tarnica-katalog-03.gpx",
+    "geometry_source_url": "https://bdpn.gov.pl/uploads/files/657acebcb28fa809508472.gpx"
+  },
+  "turbacz-katalog-03": {
+    "peak_id": 19,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/turbacz-katalog-03.gpx",
+    "geometry_source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/33"
+  },
+  "radziejowa-katalog-03": {
+    "peak_id": 20,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/radziejowa-katalog-03.gpx",
+    "geometry_source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17"
+  },
+  "lubomir-katalog-03": {
+    "peak_id": 21,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/lubomir-katalog-03.gpx",
+    "geometry_source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/164"
+  },
+  "mogielica-katalog-03": {
+    "peak_id": 22,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/mogielica-katalog-03.gpx",
+    "geometry_source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/157"
+  },
+  "czupel-katalog-03": {
+    "peak_id": 24,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/czupel-katalog-03.gpx",
+    "geometry_source_url": "https://www.beskidy.slaskie.travel/download/route/gpx/1019739"
+  },
+  "skrzyczne-katalog-03": {
+    "peak_id": 25,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/skrzyczne-katalog-03.gpx",
+    "geometry_source_url": "https://slaskie.travel/download/route/gpx/1020144"
+  },
+  "wysoka-pieniny-katalog-03": {
+    "peak_id": 26,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/wysoka-pieniny-katalog-03.gpx",
+    "geometry_source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/144"
+  },
+  "rysy-palenica-czerwony-wejscie": {
+    "peak_id": 16,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-04/routes/rysy-palenica-czerwony-wejscie.gpx",
+    "geometry_source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/461"
+  },
+  "lackowa-izby-zolty-wejscie": {
+    "peak_id": 23,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-04/routes/lackowa-izby-zolty-wejscie.gpx",
+    "geometry_source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/3865"
+  },
+  "wysoka-kopa-sine-skalki-czerwony-odcinek": {
+    "peak_id": 3,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-04/routes/wysoka-kopa-sine-skalki-czerwony-odcinek.gpx",
+    "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/693"
+  },
+  "waligora-andrzejowka-zolty": {
+    "peak_id": 10,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/gpx-completion/routes/waligora-andrzejowka-zolty.gpx",
+    "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/539"
+  },
+  "sleza-tapadla-dom-turysty": {
+    "peak_id": 27,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/gpx-completion/routes/sleza-tapadla-dom-turysty.gpx",
+    "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/829"
+  },
+  "skopiec-rozdroze-komarnicka": {
+    "peak_id": 14,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/gpx-completion/routes/skopiec-rozdroze-komarnicka.gpx",
+    "geometry_source_url": "https://mapa-turystyczna.pl/route/2965.gpx"
+  },
+  "chelmiec-boguszow-rosochatka": {
+    "peak_id": 12,
+    "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/gpx-completion/routes/chelmiec-boguszow-rosochatka.gpx",
+    "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/904-dolnoslaskie-walbrzych-pkp-marciszow-skrzyzowanie"
   }
 }
