@@ -303,5 +303,10 @@
     "peak_id": 56,
     "gpx_url": "https://mapa-turystyczna.pl/route/h4wf.gpx",
     "geometry_source_url": "https://mapa-turystyczna.pl/route/h4wf"
+  },
+  "sokolica-przeprawa-dunajec-wejscie": {
+    "peak_id": 80,
+    "gpx_url": "https://mapa-turystyczna.pl/route/mcs5.gpx",
+    "geometry_source_url": "https://mapa-turystyczna.pl/route/mcs5"
   }
 }

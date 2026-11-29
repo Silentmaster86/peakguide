@@ -1,0 +1,13 @@
+[
+  {
+    "id": 80,
+    "slug": "sokolica",
+    "latitude": 49.417741,
+    "longitude": 20.440292,
+    "elevation_m": 747,
+    "active": true,
+    "is_korona": false,
+    "range_id": 26,
+    "geom": "0101000020E6100000C0B0FCF9B670344063997E8978B54840"
+  }
+]

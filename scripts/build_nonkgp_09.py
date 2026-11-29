@@ -108,8 +108,8 @@ def generate():
     return render_package(payload(), KEY, 'Added two trails and two POIs in four languages; preserved all peak fields')
 
 
-def render_package(data, key, applied_notice):
-    if key not in {'nonkgp-09', 'nonkgp-10'}:
+def render_package(data, key, applied_notice, *, before_parent_check='', after_removal=''):
+    if key not in {'nonkgp-09', 'nonkgp-10', 'nonkgp-11'}:
         raise ValueError('Unknown catalogue package')
     quoted_key = "'" + key + "'"
     receipt_check = CHECK_RECEIPT.replace('{record_count}', str(len(data['records'])))
@@ -136,7 +136,7 @@ begin
  if to_regprocedure('public.admin_save_trail(bigint,jsonb,timestamptz)') is null then raise exception 'Apply catalogue migration 014 first'; end if;
  select snapshot into receipt from peakguide_private.catalogue_batch_receipts where batch_key='''+quoted_key+''' for update;
 '''
-    apply=header+CHECK_PARENTS+" if receipt is not null then\n"+receipt_check+" raise notice 'Non-KGP package already applied; unchanged'; return; end if;\n"
+    apply=header+before_parent_check+CHECK_PARENTS+" if receipt is not null then\n"+receipt_check+" raise notice 'Non-KGP package already applied; unchanged'; return; end if;\n"
     apply+='''
  for identity in select value from jsonb_array_elements(manifest->'peaks') loop
   if exists(select from public.trails where peak_id=(identity->>'id')::bigint)
@@ -180,7 +180,7 @@ commit;
  for entry in select value from jsonb_array_elements(receipt->'records') loop
   if entry->>'kind'='trail' then delete from public.trails_i18n where trail_id=(entry->>'id')::bigint; delete from public.trails where id=(entry->>'id')::bigint; end if;
  end loop;
- delete from peakguide_private.catalogue_batch_receipts where batch_key='''+quoted_key+''';
+'''+after_removal+''' delete from peakguide_private.catalogue_batch_receipts where batch_key='''+quoted_key+''';
  raise notice 'Removed only '''+key+''' records';
 end $batch$;
 commit;

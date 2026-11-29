@@ -1,0 +1,49 @@
+{
+  "before": {
+    "id": 80,
+    "slug": "sokolica",
+    "latitude": 49.58434,
+    "longitude": 19.56425,
+    "elevation_m": 1367,
+    "active": true,
+    "is_korona": false,
+    "range_id": 26,
+    "geom": "0101000020E61000009CC420B07290334050DF32A7CBCA4840"
+  },
+  "texts": [
+    {
+      "lang": "en",
+      "name": "Sokolica",
+      "tips": null,
+      "peak_id": 80,
+      "description": "Sokolica is a popular Pieniny viewpoint, famous for its panorama over the Dunajec Gorge. The hike is short but can be steep in places, so good-grip footwear helps. Visit in the morning or outside weekends to avoid crowds.",
+      "short_description": null
+    },
+    {
+      "lang": "pl",
+      "name": "Sokolica",
+      "tips": null,
+      "peak_id": 80,
+      "description": "Sokolica to popularny punkt widokowy w Pieninach, słynący z panoramy na przełom Dunajca. Wejście jest krótkie, ale miejscami strome, dlatego przydadzą się buty z dobrą przyczepnością. Najlepiej wybrać poranek lub dzień poza weekendem, by uniknąć tłoku.",
+      "short_description": null
+    },
+    {
+      "lang": "ua",
+      "name": "Sokolica",
+      "tips": null,
+      "peak_id": 80,
+      "description": "Соколица — популярний оглядовий пункт у Пієнинах, відомий панорамою на Дунаєцьку ущелину. Підйом короткий, але місцями крутий, тож стане в пригоді взуття з хорошим зчепленням. Найкраще йти зранку або поза вихідними, щоб уникнути натовпу.",
+      "short_description": null
+    },
+    {
+      "lang": "zh",
+      "name": "Sokolica",
+      "tips": null,
+      "peak_id": 80,
+      "description": "索科利察峰（Sokolica）是皮耶尼内山脉著名观景点，可俯瞰杜瑙耶茨河峡谷。路线不长，但部分路段较陡，建议穿防滑抓地好的鞋。尽量选择清晨或避开周末，以减少拥挤。",
+      "short_description": null
+    }
+  ],
+  "photo_url": null,
+  "reviewed_at": "2026-11-29T23:45:10.284Z"
+}

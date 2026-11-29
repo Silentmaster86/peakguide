@@ -1,0 +1,14 @@
+[
+  {
+    "peak_slug": "sokolica",
+    "source_page": "https://mapa-turystyczna.pl/route/mcs5",
+    "source_gpx": "https://mapa-turystyczna.pl/route/mcs5.gpx",
+    "time_policy": "mapa_relative_export_times",
+    "adaptation": "none",
+    "source_semantic_sha256": "e1522cd2a36062ce46c64c85af6d496cd920a1989f4feb431fe82d43cac76c90",
+    "source_sha256": "3cbac17997a15cca647b213974cfb44243fe1b426b2a274ae6d3291ef5c841ca",
+    "samples_sha256": "252c5cef1e85ef91603cd23e05461bd7b451acea9d6677a0b72908c3e76a84c9",
+    "coordinates_sha256": "5a45c3cc0aff55e8865286450d7a7e6e25e374cbc961d9eb080ed909bdc228b6",
+    "points": 96
+  }
+]

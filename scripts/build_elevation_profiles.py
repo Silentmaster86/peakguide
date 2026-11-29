@@ -13,7 +13,7 @@ import kgp_elevation_sources as kgp
 ROOT = Path(__file__).resolve().parents[1]
 REVIEW = ROOT / 'docs/catalogue/elevation-profiles/review.json'
 OUTPUT = ROOT / 'peakguide_front/src/features/elevation/data'
-CATALOGUE_BATCHES = {'nonkgp-01', 'nonkgp-02', 'nonkgp-03', 'nonkgp-04', 'nonkgp-05', 'nonkgp-06', 'nonkgp-07', 'nonkgp-08', 'nonkgp-09', 'nonkgp-10'}
+CATALOGUE_BATCHES = {'nonkgp-01', 'nonkgp-02', 'nonkgp-03', 'nonkgp-04', 'nonkgp-05', 'nonkgp-06', 'nonkgp-07', 'nonkgp-08', 'nonkgp-09', 'nonkgp-10', 'nonkgp-11'}
 LEGACY_IDENTITIES = {
     'lysica-czas-w-las-petla': (28, 'lysica'),
     'hoverla-mountain-trail': (148, 'hoverla'),
@@ -150,7 +150,7 @@ def generate():
         trail, source = trails[slug], source_reviews[row['peak_slug']]
         if samples_hash(samples) != row['samples_sha256']:
             raise ValueError('Elevation samples changed; review required')
-        if batch in {'legacy-01', 'kgp-legacy', 'nonkgp-10'} and row['samples_sha256'] != source['samples_sha256']:
+        if batch in {'legacy-01', 'kgp-legacy', 'nonkgp-10', 'nonkgp-11'} and row['samples_sha256'] != source['samples_sha256']:
             raise ValueError('Legacy elevations changed; source review required')
         peak_id = peaks[row['peak_slug']]['id']
         if peak_id != row['peak_id'] or source.get('peak_id', peak_id) != row['peak_id'] or trail['peak_slug'] != row['peak_slug']:
