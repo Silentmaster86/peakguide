@@ -1,0 +1,200 @@
+{
+  "checked_at": "2026-11-29T17:59:41.979012+00:00",
+  "production_writes": false,
+  "method": "Fresh fetch; complete semantic GPX fingerprints and explicit ordered 3D source slices compared with approved review. Export time policies preserve all coordinates, elevations and attribution.",
+  "all_profile_source_checks": 60,
+  "new_profile_source_checks": 27,
+  "new_distinct_upstream_files": 26,
+  "new_height_samples": 4595,
+  "trails": [
+    {
+      "trail_slug": "sniezka-bialy-jar-czarny-wejscie",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 150,
+      "has_discontinuities": false
+    },
+    {
+      "trail_slug": "wielka-sowa-sokola-czarny-walimska",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 190,
+      "has_discontinuities": false
+    },
+    {
+      "trail_slug": "szczeliniec-letnia-trasa-edukacyjna",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 104,
+      "has_discontinuities": false
+    },
+    {
+      "trail_slug": "snieznik-schronisko-zielony-szczyt",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 19,
+      "has_discontinuities": false
+    },
+    {
+      "trail_slug": "skalnik-czarnow-czartak-niebieski",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 52,
+      "has_discontinuities": false
+    },
+    {
+      "trail_slug": "rudawiec-katalog-03",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 101,
+      "has_discontinuities": false
+    },
+    {
+      "trail_slug": "orlica-katalog-03",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 183,
+      "has_discontinuities": false
+    },
+    {
+      "trail_slug": "jagodna-katalog-03",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 252,
+      "has_discontinuities": true
+    },
+    {
+      "trail_slug": "kowadlo-katalog-03",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 30,
+      "has_discontinuities": false
+    },
+    {
+      "trail_slug": "klodzka-gora-katalog-03",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 190,
+      "has_discontinuities": true
+    },
+    {
+      "trail_slug": "biskupia-kopa-katalog-03",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 143,
+      "has_discontinuities": true
+    },
+    {
+      "trail_slug": "babia-gora-katalog-03",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 80,
+      "has_discontinuities": false
+    },
+    {
+      "trail_slug": "tarnica-katalog-03",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 222,
+      "has_discontinuities": false
+    },
+    {
+      "trail_slug": "turbacz-katalog-03",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 205,
+      "has_discontinuities": false
+    },
+    {
+      "trail_slug": "radziejowa-katalog-03",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 392,
+      "has_discontinuities": false
+    },
+    {
+      "trail_slug": "lubomir-katalog-03",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 103,
+      "has_discontinuities": true
+    },
+    {
+      "trail_slug": "mogielica-katalog-03",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 265,
+      "has_discontinuities": false
+    },
+    {
+      "trail_slug": "czupel-katalog-03",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 563,
+      "has_discontinuities": false
+    },
+    {
+      "trail_slug": "skrzyczne-katalog-03",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 481,
+      "has_discontinuities": false
+    },
+    {
+      "trail_slug": "wysoka-pieniny-katalog-03",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 121,
+      "has_discontinuities": true
+    },
+    {
+      "trail_slug": "rysy-palenica-czerwony-wejscie",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 393,
+      "has_discontinuities": false
+    },
+    {
+      "trail_slug": "lackowa-izby-zolty-wejscie",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 60,
+      "has_discontinuities": true
+    },
+    {
+      "trail_slug": "wysoka-kopa-sine-skalki-czerwony-odcinek",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 71,
+      "has_discontinuities": false
+    },
+    {
+      "trail_slug": "waligora-andrzejowka-zolty",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 20,
+      "has_discontinuities": false
+    },
+    {
+      "trail_slug": "sleza-tapadla-dom-turysty",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 75,
+      "has_discontinuities": false
+    },
+    {
+      "trail_slug": "skopiec-rozdroze-komarnicka",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 59,
+      "has_discontinuities": false
+    },
+    {
+      "trail_slug": "chelmiec-boguszow-rosochatka",
+      "source_matches": true,
+      "public_geometry_matches": true,
+      "height_count": 71,
+      "has_discontinuities": false
+    }
+  ]
+}

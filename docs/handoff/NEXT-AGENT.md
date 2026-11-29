@@ -4,21 +4,21 @@ Stan: 29 listopada 2026. Repo: Silentmaster86/peakguide.
 Produkcja: https://peak-guide.netlify.app/. React/Vite w `peakguide_front`, Supabase.
 Języki UI/danych: pl/en/ua/zh; poczta: pl/en/uk/zh. Chiński uproszczony.
 
-## Kolejny etap — trzy profile bez SQL
+## Kolejny etap — pozostałe 27 profili KGP, bez SQL
 
-#55 scalony (`365140a`, 29 listopada 14:47 UTC), potwierdzenie właściciela i GitHub.
-Dokumentacja zamkniętego importu 07–09 jest na main. Nie ponawiać SQL ani merge.
+#56 scalony (`3203676`, 29 listopada 17:49 UTC). Produkcja sprawdzona:
+24 scenariusze (3 trasy × 4 języki × 2 motywy), źródła/daty, koniec suwaka,
+przerwy Łysicy i niezmienione ostrzeżenie Krywania, Axe bez naruszeń.
+[Raport](../catalogue/elevation-profiles/production-rollout-56.json).
+Aktualnie **33 profile / 6849 próbek**.
 
-Przygotowano profile Łysicy, Howerli i Krywania: 1369 rzeczywistych wysokości
-z dokładnie zgodnych istniejących GPX. Na produkcji pozostaje **30 / 5480**;
-po merge i kontroli tego etapu będzie **33 / 6849**. Właściciel tylko scala PR,
-bez SQL i konfiguracji. Źródła, wiązania i ograniczenia:
-[legacy-01](../catalogue/elevation-profiles/legacy-01/README.md).
-Ostrzeżenie sezonowego zamknięcia Krywania jest zachowane. Pętla Łysicy ma
-13 segmentów i przerwy; nie dodawać łączników ani sztucznych wysokości.
-Generator akceptuje dodatkowo tylko trzy jawne tożsamości `legacy-01`,
-sprawdzane względem oryginalnych `batch-01` i `foreign-gpx-01` oraz osobnego
-przeglądu źródłowego. Przed wdrożeniem nie doliczać tych trzech do produkcji.
+Przygotowane pozostałe 27 istniejących tras KGP: **4595 próbek**, jawne
+wycinki/odwrócenia z 26 źródeł, zgodność pełnych geometrii produkcyjnych.
+Po merge i sprawdzeniu będzie **60 profili / 11444 próbek** oraz co najmniej
+jeden profil przy wszystkich 28 szczytach KGP. Przed wdrożeniem nie doliczać.
+[Przegląd i ograniczenia](../catalogue/elevation-profiles/kgp-legacy/README.md).
+Dotychczasowe 33 zasoby są identyczne bajtowo. Właściciel tylko scala PR;
+żadnego SQL, konfiguracji ani ponawiania zakończonych importów.
 
 ## Bieżące przekazanie — #54 i SQL 07–09 zakończone
 
@@ -51,15 +51,9 @@ ani usług. Dawne liczby 32/35 oraz 9 lub 22 profili są stanami historycznymi.
 utrzymania, nie listą zaległych zadań. Nie prosić o ponowny merge #50–#54.
 #53 i komunikat Sokolika pozostają wdrożone.
 
-Kolejna praca: profile Łysicy, Howerli i Krywania z istniejących GPX oraz
-odzyskanie wysokości z przejrzanych pierwotnych źródeł 27 tras. Publiczne pliki
-GPX tych 27 zawierają same współrzędne, lecz 22 oryginalne źródła mają wysokości.
-Wymagane dokładne odtworzenie pierwotnych odwróceń/wycinków/segmentów i nowy
-przegląd, bez dopasowywania niejednoznacznych wysokości samą współrzędną.
-Eksport Mapa Turystyczna `2965.gpx` ma inny odcisk surowego pliku i wymaga
-przeglądu; nie zakładać zmiany samych dat. Przegląd źródeł jest rozpoznaniem,
-nie zatwierdzeniem kolejnych profili ani potwierdzeniem dostępności szlaków.
-[Źródła następnego etapu](../catalogue/elevation-profiles/backlog-2026-11-28.json).
+Bieżący pakiet profili opisano u góry. Dawna liczba 22 źródeł była częściowym
+rozpoznaniem; pełny pakiet korzysta z 26 różnych źródeł. Czupel, Skrzyczne i
+Skopiec otrzymały nowy przegląd wersji wysokości, bez zmiany bazy.
 Cztery zagraniczne trasy nadal nie mają publicznego GPX; kolejne partie danych
 wymagają osobnych przejrzanych źródeł i nowego okna, nie powtarzania obecnych SQL.
 
