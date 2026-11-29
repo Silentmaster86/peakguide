@@ -1,0 +1,916 @@
+{
+  "checked_at": "2026-11-29T23:01:47.089Z",
+  "method": "Anonymous read-only production REST responses via browser. Receipt flags are owner-provided, not queried by the agent.",
+  "production_writes": false,
+  "counts": {
+    "active_peaks": 88,
+    "active_trails": 64,
+    "active_pois": 61,
+    "outside_kgp": 60,
+    "outside_kgp_without_trails": 24,
+    "outside_kgp_without_pois": 27,
+    "active_reviewed_profiles": 60,
+    "source_elevation_samples": 11444
+  },
+  "profile_bindings": [
+    {
+      "trail_slug": "lysina-pcim-kudlacze-wejscie",
+      "peak_slug": "lysina",
+      "peak_id": 70,
+      "public_route_id": 39,
+      "point_count": 208,
+      "height_count": 208,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "snieznica-gruszowiec-wejscie",
+      "peak_slug": "snieznica",
+      "peak_id": 69,
+      "public_route_id": 40,
+      "point_count": 100,
+      "height_count": 100,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "zar-za-roztoki-czarny-wejscie",
+      "peak_slug": "gora-zar",
+      "peak_id": 76,
+      "public_route_id": 41,
+      "point_count": 121,
+      "height_count": 121,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "leskowiec-rzyki-mydlarze-wejscie",
+      "peak_slug": "leskowiec",
+      "peak_id": 75,
+      "public_route_id": 42,
+      "point_count": 101,
+      "height_count": 101,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "stog-izerski-swieradow-czerwony-wejscie",
+      "peak_slug": "stog-izerski",
+      "peak_id": 33,
+      "public_route_id": 56,
+      "point_count": 186,
+      "height_count": 186,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "wysoki-kamien-szklarska-gorna-czerwony-wejscie",
+      "peak_slug": "wysoki-kamien",
+      "peak_id": 34,
+      "public_route_id": 57,
+      "point_count": 159,
+      "height_count": 159,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "czarna-gora-miedzygorze-lesieniec-wejscie",
+      "peak_slug": "czarna-gora",
+      "peak_id": 31,
+      "public_route_id": 58,
+      "point_count": 264,
+      "height_count": 264,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "kalenica-jugowska-zimna-polanka-wejscie",
+      "peak_slug": "kalenica",
+      "peak_id": 39,
+      "public_route_id": 59,
+      "point_count": 113,
+      "height_count": 113,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "wiezyca-dom-turysty-zolty-wejscie",
+      "peak_slug": "wiezyca",
+      "peak_id": 82,
+      "public_route_id": 60,
+      "point_count": 26,
+      "height_count": 26,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "suchawa-andrzejowka-niebieski-wejscie",
+      "peak_slug": "suchawa",
+      "peak_id": 48,
+      "public_route_id": 61,
+      "point_count": 88,
+      "height_count": 88,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "lesista-wielka-mieroszow-zolty-wejscie",
+      "peak_slug": "lesista-wielka",
+      "peak_id": 47,
+      "public_route_id": 62,
+      "point_count": 159,
+      "height_count": 159,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "wolek-redzinska-zolty-niebieski-wejscie",
+      "peak_slug": "wolek",
+      "peak_id": 43,
+      "public_route_id": 63,
+      "point_count": 166,
+      "height_count": 166,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "trzy-korony-sromowce-szopka-wejscie",
+      "peak_slug": "trzy-korony",
+      "peak_id": 79,
+      "public_route_id": 64,
+      "point_count": 188,
+      "height_count": 188,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "zamkowa-gora-pokrzywna-czerwony-wejscie",
+      "peak_slug": "zamkowa-gora",
+      "peak_id": 142,
+      "public_route_id": 65,
+      "point_count": 171,
+      "height_count": 171,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "srebrna-kopa-pokrzywna-zamkowa-wejscie",
+      "peak_slug": "srebrna-kopa",
+      "peak_id": 57,
+      "public_route_id": 66,
+      "point_count": 317,
+      "height_count": 317,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "trojak-ladek-niebieski-wejscie",
+      "peak_slug": "trojak-zlote",
+      "peak_id": 45,
+      "public_route_id": 67,
+      "point_count": 160,
+      "height_count": 160,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "ptasia-kopa-harcowka-zielony",
+      "peak_slug": "ptasia-kopa",
+      "peak_id": 51,
+      "public_route_id": 68,
+      "point_count": 110,
+      "height_count": 110,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "rotunda-regietow-czerwony-wejscie",
+      "peak_slug": "rotunda",
+      "peak_id": 74,
+      "public_route_id": 43,
+      "point_count": 89,
+      "height_count": 89,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "niemcowa-piwniczna-pkp-zolty-wejscie",
+      "peak_slug": "niemcowa",
+      "peak_id": 68,
+      "public_route_id": 44,
+      "point_count": 150,
+      "height_count": 150,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "barania-gora-wisla-czarne-niebieski-wejscie",
+      "peak_slug": "barania-gora",
+      "peak_id": 77,
+      "public_route_id": 45,
+      "point_count": 295,
+      "height_count": 295,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "klimczok-szczyrk-niebieski-czarny-wejscie",
+      "peak_slug": "klimczok",
+      "peak_id": 78,
+      "public_route_id": 46,
+      "point_count": 271,
+      "height_count": 271,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "cwilin-gruszowiec-niebieski-wejscie",
+      "peak_slug": "cwilin",
+      "peak_id": 72,
+      "public_route_id": 47,
+      "point_count": 136,
+      "height_count": 136,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "lyzka-przyszowa-czarny-wejscie",
+      "peak_slug": "lakowa-wyspowy",
+      "peak_id": 71,
+      "public_route_id": 48,
+      "point_count": 175,
+      "height_count": 175,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "mala-babia-markowe-brona-wejscie",
+      "peak_slug": "maly-babia-gora",
+      "peak_id": 61,
+      "public_route_id": 49,
+      "point_count": 149,
+      "height_count": 149,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "polica-krowiarki-czerwony-wejscie",
+      "peak_slug": "polica",
+      "peak_id": 62,
+      "public_route_id": 50,
+      "point_count": 225,
+      "height_count": 225,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "halicz-wolosate-bukowska-rozsypaniec-wejscie",
+      "peak_slug": "halicz",
+      "peak_id": 64,
+      "public_route_id": 51,
+      "point_count": 518,
+      "height_count": 518,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "krzemien-wolosate-szlak-pod-wierzcholkiem",
+      "peak_slug": "krzemien",
+      "peak_id": 63,
+      "public_route_id": 52,
+      "point_count": 339,
+      "height_count": 339,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "jaworzyna-kamienicka-turbacz-polana-przejscie",
+      "peak_slug": "jaworzyna-kamienicka",
+      "peak_id": 66,
+      "public_route_id": 53,
+      "point_count": 161,
+      "height_count": 161,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "kudlon-przyslop-podskaly-wejscie",
+      "peak_slug": "kudlon",
+      "peak_id": 65,
+      "public_route_id": 54,
+      "point_count": 242,
+      "height_count": 242,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "jelenia-kopa-przelecz-klodzka-niebieski",
+      "peak_slug": "jelenia-kopa",
+      "peak_id": 141,
+      "public_route_id": 55,
+      "point_count": 93,
+      "height_count": 93,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "lysica-czas-w-las-petla",
+      "peak_slug": "lysica",
+      "peak_id": 28,
+      "public_route_id": 13,
+      "point_count": 178,
+      "height_count": 178,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "hoverla-mountain-trail",
+      "peak_slug": "hoverla",
+      "peak_id": 148,
+      "public_route_id": 8,
+      "point_count": 252,
+      "height_count": 252,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "krivan-tri-studnicky-loop",
+      "peak_slug": "krivan",
+      "peak_id": 150,
+      "public_route_id": 10,
+      "point_count": 939,
+      "height_count": 939,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "sniezka-bialy-jar-czarny-wejscie",
+      "peak_slug": "sniezka",
+      "peak_id": 1,
+      "public_route_id": 16,
+      "point_count": 150,
+      "height_count": 150,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "wielka-sowa-sokola-czarny-walimska",
+      "peak_slug": "wielka-sowa",
+      "peak_id": 6,
+      "public_route_id": 17,
+      "point_count": 190,
+      "height_count": 190,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "szczeliniec-letnia-trasa-edukacyjna",
+      "peak_slug": "szczeliniec-wielki",
+      "peak_id": 11,
+      "public_route_id": 18,
+      "point_count": 104,
+      "height_count": 104,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "snieznik-schronisko-zielony-szczyt",
+      "peak_slug": "snieznik",
+      "peak_id": 2,
+      "public_route_id": 19,
+      "point_count": 19,
+      "height_count": 19,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "skalnik-czarnow-czartak-niebieski",
+      "peak_slug": "skalnik",
+      "peak_id": 8,
+      "public_route_id": 20,
+      "point_count": 52,
+      "height_count": 52,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "rudawiec-katalog-03",
+      "peak_slug": "rudawiec",
+      "peak_id": 4,
+      "public_route_id": 21,
+      "point_count": 101,
+      "height_count": 101,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "orlica-katalog-03",
+      "peak_slug": "orlica",
+      "peak_id": 5,
+      "public_route_id": 22,
+      "point_count": 183,
+      "height_count": 183,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "jagodna-katalog-03",
+      "peak_slug": "jagodna",
+      "peak_id": 7,
+      "public_route_id": 23,
+      "point_count": 252,
+      "height_count": 252,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "kowadlo-katalog-03",
+      "peak_slug": "kowadlo",
+      "peak_id": 9,
+      "public_route_id": 24,
+      "point_count": 30,
+      "height_count": 30,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "klodzka-gora-katalog-03",
+      "peak_slug": "klodzka-gora",
+      "peak_id": 13,
+      "public_route_id": 25,
+      "point_count": 190,
+      "height_count": 190,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "biskupia-kopa-katalog-03",
+      "peak_slug": "biskupia-kopa",
+      "peak_id": 15,
+      "public_route_id": 26,
+      "point_count": 143,
+      "height_count": 143,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "babia-gora-katalog-03",
+      "peak_slug": "babia-gora",
+      "peak_id": 17,
+      "public_route_id": 27,
+      "point_count": 80,
+      "height_count": 80,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "tarnica-katalog-03",
+      "peak_slug": "tarnica",
+      "peak_id": 18,
+      "public_route_id": 28,
+      "point_count": 222,
+      "height_count": 222,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "turbacz-katalog-03",
+      "peak_slug": "turbacz",
+      "peak_id": 19,
+      "public_route_id": 29,
+      "point_count": 205,
+      "height_count": 205,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "radziejowa-katalog-03",
+      "peak_slug": "radziejowa",
+      "peak_id": 20,
+      "public_route_id": 30,
+      "point_count": 392,
+      "height_count": 392,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "lubomir-katalog-03",
+      "peak_slug": "lubomir",
+      "peak_id": 21,
+      "public_route_id": 31,
+      "point_count": 103,
+      "height_count": 103,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "mogielica-katalog-03",
+      "peak_slug": "mogielica",
+      "peak_id": 22,
+      "public_route_id": 32,
+      "point_count": 265,
+      "height_count": 265,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "czupel-katalog-03",
+      "peak_slug": "czupel",
+      "peak_id": 24,
+      "public_route_id": 33,
+      "point_count": 563,
+      "height_count": 563,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "skrzyczne-katalog-03",
+      "peak_slug": "skrzyczne",
+      "peak_id": 25,
+      "public_route_id": 34,
+      "point_count": 481,
+      "height_count": 481,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "wysoka-pieniny-katalog-03",
+      "peak_slug": "wysoka-pieniny",
+      "peak_id": 26,
+      "public_route_id": 35,
+      "point_count": 121,
+      "height_count": 121,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "rysy-palenica-czerwony-wejscie",
+      "peak_slug": "rysy",
+      "peak_id": 16,
+      "public_route_id": 36,
+      "point_count": 393,
+      "height_count": 393,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "lackowa-izby-zolty-wejscie",
+      "peak_slug": "lackowa",
+      "peak_id": 23,
+      "public_route_id": 37,
+      "point_count": 60,
+      "height_count": 60,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "wysoka-kopa-sine-skalki-czerwony-odcinek",
+      "peak_slug": "wysoka-kopa",
+      "peak_id": 3,
+      "public_route_id": 38,
+      "point_count": 71,
+      "height_count": 71,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "waligora-andrzejowka-zolty",
+      "peak_slug": "waligora",
+      "peak_id": 10,
+      "public_route_id": 11,
+      "point_count": 20,
+      "height_count": 20,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "sleza-tapadla-dom-turysty",
+      "peak_slug": "sleza",
+      "peak_id": 27,
+      "public_route_id": 12,
+      "point_count": 75,
+      "height_count": 75,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "skopiec-rozdroze-komarnicka",
+      "peak_slug": "skopiec",
+      "peak_id": 14,
+      "public_route_id": 14,
+      "point_count": 59,
+      "height_count": 59,
+      "review_matches": true
+    },
+    {
+      "trail_slug": "chelmiec-boguszow-rosochatka",
+      "peak_slug": "chelmiec",
+      "peak_id": 12,
+      "public_route_id": 15,
+      "point_count": 71,
+      "height_count": 71,
+      "review_matches": true
+    }
+  ],
+  "ui": {
+    "checked_at": "2026-11-29T23:01:49.959Z",
+    "base": "https://peak-guide.netlify.app",
+    "data_mode": "Production UI and public catalogue; no mocked responses or SQL changes",
+    "production_writes": false,
+    "checks": [
+      {
+        "peak_slug": "sniezka",
+        "lang": "pl",
+        "theme": "light",
+        "width": 390,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "kowadlo",
+        "lang": "pl",
+        "theme": "light",
+        "width": 390,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "babia-gora",
+        "lang": "pl",
+        "theme": "light",
+        "width": 390,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "skrzyczne",
+        "lang": "pl",
+        "theme": "light",
+        "width": 390,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "orlica",
+        "lang": "pl",
+        "theme": "dark",
+        "width": 1440,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "klodzka-gora",
+        "lang": "pl",
+        "theme": "dark",
+        "width": 1440,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "lubomir",
+        "lang": "pl",
+        "theme": "dark",
+        "width": 1440,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "snieznik",
+        "lang": "en",
+        "theme": "light",
+        "width": 390,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "waligora",
+        "lang": "en",
+        "theme": "light",
+        "width": 390,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "tarnica",
+        "lang": "en",
+        "theme": "light",
+        "width": 390,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "wysoka-pieniny",
+        "lang": "en",
+        "theme": "light",
+        "width": 390,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "wielka-sowa",
+        "lang": "en",
+        "theme": "dark",
+        "width": 1440,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "skopiec",
+        "lang": "en",
+        "theme": "dark",
+        "width": 1440,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "mogielica",
+        "lang": "en",
+        "theme": "dark",
+        "width": 1440,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "wysoka-kopa",
+        "lang": "ua",
+        "theme": "light",
+        "width": 320,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "szczeliniec-wielki",
+        "lang": "ua",
+        "theme": "light",
+        "width": 320,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "turbacz",
+        "lang": "ua",
+        "theme": "light",
+        "width": 320,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "sleza",
+        "lang": "ua",
+        "theme": "light",
+        "width": 320,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "jagodna",
+        "lang": "ua",
+        "theme": "dark",
+        "width": 1440,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "biskupia-kopa",
+        "lang": "ua",
+        "theme": "dark",
+        "width": 1440,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "lackowa",
+        "lang": "ua",
+        "theme": "dark",
+        "width": 1440,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "rudawiec",
+        "lang": "zh",
+        "theme": "light",
+        "width": 390,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "chelmiec",
+        "lang": "zh",
+        "theme": "light",
+        "width": 390,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "radziejowa",
+        "lang": "zh",
+        "theme": "light",
+        "width": 390,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "skalnik",
+        "lang": "zh",
+        "theme": "dark",
+        "width": 1440,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "rysy",
+        "lang": "zh",
+        "theme": "dark",
+        "width": 1440,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      },
+      {
+        "peak_slug": "czupel",
+        "lang": "zh",
+        "theme": "dark",
+        "width": 1440,
+        "source_date": true,
+        "source_link": true,
+        "exact_end_value": true,
+        "segment_count": true,
+        "gap_note_correct": true,
+        "axe_violations": 0,
+        "no_overflow": true
+      }
+    ]
+  }
+}

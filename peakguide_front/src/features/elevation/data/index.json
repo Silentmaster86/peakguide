@@ -298,5 +298,10 @@
     "peak_id": 12,
     "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/gpx-completion/routes/chelmiec-boguszow-rosochatka.gpx",
     "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/904-dolnoslaskie-walbrzych-pkp-marciszow-skrzyzowanie"
+  },
+  "ostrzyca-rozdroze-wejscie": {
+    "peak_id": 56,
+    "gpx_url": "https://mapa-turystyczna.pl/route/h4wf.gpx",
+    "geometry_source_url": "https://mapa-turystyczna.pl/route/h4wf"
   }
 }

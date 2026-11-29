@@ -4,21 +4,11 @@ Stan: 29 listopada 2026. Repo: Silentmaster86/peakguide.
 Produkcja: https://peak-guide.netlify.app/. React/Vite w `peakguide_front`, Supabase.
 Języki UI/danych: pl/en/ua/zh; poczta: pl/en/uk/zh. Chiński uproszczony.
 
-## Kolejny etap — pozostałe 27 profili KGP, bez SQL
+## Po wdrożeniu #57
 
-#56 scalony (`3203676`, 29 listopada 17:49 UTC). Produkcja sprawdzona:
-24 scenariusze (3 trasy × 4 języki × 2 motywy), źródła/daty, koniec suwaka,
-przerwy Łysicy i niezmienione ostrzeżenie Krywania, Axe bez naruszeń.
-[Raport](../catalogue/elevation-profiles/production-rollout-56.json).
-Aktualnie **33 profile / 6849 próbek**.
+Na produkcji potwierdzono 60 profili, 11 444 próbki i co najmniej jeden profil przy każdym z 28 szczytów KGP. Sprawdzono geometrie wszystkich 60 tras oraz otwarcie i obsługę klawiaturą 27 nowych wykresów. [Raport produkcyjny](../catalogue/elevation-profiles/production-rollout-57.json)
 
-Przygotowane pozostałe 27 istniejących tras KGP: **4595 próbek**, jawne
-wycinki/odwrócenia z 26 źródeł, zgodność pełnych geometrii produkcyjnych.
-Po merge i sprawdzeniu będzie **60 profili / 11444 próbek** oraz co najmniej
-jeden profil przy wszystkich 28 szczytach KGP. Przed wdrożeniem nie doliczać.
-[Przegląd i ograniczenia](../catalogue/elevation-profiles/kgp-legacy/README.md).
-Dotychczasowe 33 zasoby są identyczne bajtowo. Właściciel tylko scala PR;
-żadnego SQL, konfiguracji ani ponawiania zakończonych importów.
+Poza KGP 24 szczyty czekają na pierwszą trasę, a 27 na pierwszy POI. Ostrzyca ma przygotowany pakiet do przyszłego wspólnego okna SQL. Po imporcie rozstrzygający będzie wynik verify.sql. W tym samym dokumencie opisano konflikt tożsamości Sokolicy i potrzebę sprawdzenia przebiegu przy Raduni. [Pakiet i kolejność SQL](../catalogue/nonkgp-10/README.md)
 
 ## Bieżące przekazanie — #54 i SQL 07–09 zakończone
 

@@ -1,0 +1,435 @@
+[
+  {
+    "kind": "trail",
+    "body": {
+      "peak_slug": "ostrzyca",
+      "slug": "ostrzyca-rozdroze-wejscie",
+      "start_point_name": "Podejście od strony Proboszczowa",
+      "end_point_name": "Ostrzyca",
+      "distance_km": 1.4,
+      "elevation_gain_m": 185,
+      "time_min": 38,
+      "difficulty": null,
+      "route_type": "point-to-point",
+      "active": true,
+      "source_url": "https://www.gorykaczawskie.pl/ostrzyca/",
+      "last_verified_at": "2026-11-29T00:00:00Z",
+      "map_url": "https://mapa-turystyczna.pl/route/h4wf",
+      "gpx_url": "https://mapa-turystyczna.pl/route/h4wf.gpx",
+      "route_geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              15.775198,
+              51.061145
+            ],
+            [
+              15.77517,
+              51.061129
+            ],
+            [
+              15.775286,
+              51.061036
+            ],
+            [
+              15.775301,
+              51.061028
+            ],
+            [
+              15.775363,
+              51.060969
+            ],
+            [
+              15.775234,
+              51.060925
+            ],
+            [
+              15.774827,
+              51.060784
+            ],
+            [
+              15.773885,
+              51.060456
+            ],
+            [
+              15.773717,
+              51.060392
+            ],
+            [
+              15.77355,
+              51.06033
+            ],
+            [
+              15.773476,
+              51.060302
+            ],
+            [
+              15.773088,
+              51.060096
+            ],
+            [
+              15.772911,
+              51.060003
+            ],
+            [
+              15.772654,
+              51.059746
+            ],
+            [
+              15.772452,
+              51.059498
+            ],
+            [
+              15.772309,
+              51.059374
+            ],
+            [
+              15.772104,
+              51.05928
+            ],
+            [
+              15.77168,
+              51.059126
+            ],
+            [
+              15.771618,
+              51.059104
+            ],
+            [
+              15.771046,
+              51.058949
+            ],
+            [
+              15.77102,
+              51.058942
+            ],
+            [
+              15.770443,
+              51.058823
+            ],
+            [
+              15.769359,
+              51.058564
+            ],
+            [
+              15.768824,
+              51.058455
+            ],
+            [
+              15.768465,
+              51.058406
+            ],
+            [
+              15.768292,
+              51.05837
+            ],
+            [
+              15.767719,
+              51.05821
+            ],
+            [
+              15.767515,
+              51.05815
+            ],
+            [
+              15.767221,
+              51.058041
+            ],
+            [
+              15.766535,
+              51.057811
+            ],
+            [
+              15.766358,
+              51.057776
+            ],
+            [
+              15.766225,
+              51.057761
+            ],
+            [
+              15.766038,
+              51.057752
+            ],
+            [
+              15.765777,
+              51.057736
+            ],
+            [
+              15.765496,
+              51.057698
+            ],
+            [
+              15.765237,
+              51.057694
+            ],
+            [
+              15.764854,
+              51.057694
+            ],
+            [
+              15.764535,
+              51.05772
+            ],
+            [
+              15.764054,
+              51.05775
+            ],
+            [
+              15.763531,
+              51.057773
+            ],
+            [
+              15.763316,
+              51.05776
+            ],
+            [
+              15.763083,
+              51.057708
+            ],
+            [
+              15.762694,
+              51.057573
+            ],
+            [
+              15.76263,
+              51.057558
+            ],
+            [
+              15.76237,
+              51.057498
+            ],
+            [
+              15.761934,
+              51.057376
+            ],
+            [
+              15.762042,
+              51.057281
+            ],
+            [
+              15.762071,
+              51.057237
+            ],
+            [
+              15.762086,
+              51.057085
+            ],
+            [
+              15.762107,
+              51.056978
+            ],
+            [
+              15.762122,
+              51.056926
+            ],
+            [
+              15.762145,
+              51.056884
+            ],
+            [
+              15.762121,
+              51.056842
+            ],
+            [
+              15.762062,
+              51.056789
+            ],
+            [
+              15.762028,
+              51.056739
+            ],
+            [
+              15.761993,
+              51.056652
+            ],
+            [
+              15.761991,
+              51.056543
+            ],
+            [
+              15.761985,
+              51.056369
+            ],
+            [
+              15.761958,
+              51.056284
+            ],
+            [
+              15.761972,
+              51.056244
+            ],
+            [
+              15.761949,
+              51.056192
+            ],
+            [
+              15.761937,
+              51.056181
+            ],
+            [
+              15.761936,
+              51.056158
+            ],
+            [
+              15.761965,
+              51.05613
+            ],
+            [
+              15.762055,
+              51.056106
+            ],
+            [
+              15.76214,
+              51.05607
+            ],
+            [
+              15.762187,
+              51.056062
+            ],
+            [
+              15.762249,
+              51.056072
+            ],
+            [
+              15.762329,
+              51.056116
+            ],
+            [
+              15.76242,
+              51.056161
+            ],
+            [
+              15.762567,
+              51.056218
+            ],
+            [
+              15.76266,
+              51.056242
+            ],
+            [
+              15.762774,
+              51.056257
+            ],
+            [
+              15.762827,
+              51.056266
+            ],
+            [
+              15.762879,
+              51.056265
+            ],
+            [
+              15.762899,
+              51.056245
+            ],
+            [
+              15.762906,
+              51.056211
+            ],
+            [
+              15.762897,
+              51.05615
+            ],
+            [
+              15.762886,
+              51.056135
+            ],
+            [
+              15.762884,
+              51.056101
+            ],
+            [
+              15.762904,
+              51.056081
+            ],
+            [
+              15.763027,
+              51.056072
+            ],
+            [
+              15.763123,
+              51.056059
+            ],
+            [
+              15.763185,
+              51.056053
+            ],
+            [
+              15.763237,
+              51.05601
+            ]
+          ]
+        ]
+      },
+      "geometry_source_url": "https://mapa-turystyczna.pl/route/h4wf",
+      "geometry_verified_at": "2026-11-29T00:00:00Z",
+      "distance_source_url": "https://mapa-turystyczna.pl/route/h4wf",
+      "distance_verified_at": "2026-11-29T00:00:00Z",
+      "elevation_gain_source_url": "https://mapa-turystyczna.pl/route/h4wf",
+      "elevation_gain_verified_at": "2026-11-29T00:00:00Z",
+      "time_source_url": "https://mapa-turystyczna.pl/route/h4wf",
+      "time_verified_at": "2026-11-29T00:00:00Z",
+      "i18n": {
+        "pl": {
+          "name": "Na Ostrzycę przez Rozdroże pod Ostrzycą",
+          "description": "Od strony Proboszczowa szlak prowadzi do Rozdroża pod Ostrzycą. Ostatni odcinek wiedzie kamiennymi schodami na wierzchołek.",
+          "notes": "Podane parametry obejmują wejście. Powrót prowadzi tą samą drogą."
+        },
+        "en": {
+          "name": "Ostrzyca via Rozdroże pod Ostrzycą",
+          "description": "Approach from the Proboszczów side to the junction below Ostrzyca. Stone steps lead up the final section to the summit.",
+          "notes": "The figures cover the ascent. Return along the same path."
+        },
+        "ua": {
+          "name": "На Остшицю через роздоріжжя під вершиною",
+          "description": "З боку Пробощува стежка веде до роздоріжжя Rozdroże pod Ostrzycą. Остання ділянка підйому проходить кам’яними сходами.",
+          "notes": "Відстань і час вказано для підйому. Повертайтеся тією самою стежкою."
+        },
+        "zh": {
+          "name": "经山脚岔路登 Ostrzyca 山",
+          "description": "从 Proboszczów 方向走到 Rozdroże pod Ostrzycą 岔路口，再沿石阶登顶。",
+          "notes": "里程和时间仅计上山，返程沿原路下山。"
+        }
+      }
+    }
+  },
+  {
+    "kind": "poi",
+    "body": {
+      "peak_slug": "ostrzyca",
+      "trail_id": null,
+      "type_slug": "viewpoint",
+      "latitude": 51.056056,
+      "longitude": 15.763444,
+      "active": true,
+      "source_url": "https://www.gorykaczawskie.pl/ostrzyca/",
+      "last_verified_at": "2026-11-29T00:00:00Z",
+      "website_url": null,
+      "google_maps_url": null,
+      "i18n": {
+        "pl": {
+          "name": "Bazaltowy wierzchołek Ostrzycy",
+          "description": "Ze skalistego wierzchołka widać Pogórze Kaczawskie. W szczytowej części rezerwatu odsłania się bazalt dawnego komina wulkanicznego.",
+          "tips": "Do punktu widokowego prowadzą kamienne schody."
+        },
+        "en": {
+          "name": "Ostrzyca basalt summit",
+          "description": "The rocky summit overlooks the Kaczawa Foothills. Basalt from an ancient volcanic conduit is exposed in the summit reserve.",
+          "tips": "Follow the stone steps to the viewpoint."
+        },
+        "ua": {
+          "name": "Базальтова вершина Остшиці",
+          "description": "Зі скелястої вершини видно Качавське передгір’я. У заповіднику оголюється базальт давнього вулканічного каналу.",
+          "tips": "До оглядового майданчика ведуть кам’яні сходи."
+        },
+        "zh": {
+          "name": "Ostrzyca 玄武岩峰顶",
+          "description": "从岩石山顶可眺望卡恰瓦山麓。峰顶保护区内出露着古火山通道中的玄武岩。",
+          "tips": "沿石阶前往观景点。"
+        }
+      }
+    }
+  }
+]

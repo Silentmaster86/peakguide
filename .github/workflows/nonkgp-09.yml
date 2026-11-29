@@ -1,4 +1,4 @@
-name: Non-KGP batch 09 and grouped 07-09
+name: Non-KGP batches 09, 10 and grouped 07-09
 on:
   pull_request:
     paths: &reviewed_paths
@@ -7,6 +7,9 @@ on:
       - 'docs/catalogue/nonkgp-09/**'
       - 'docs/catalogue/nonkgp-07-08/**'
       - 'docs/catalogue/nonkgp-07-09/**'
+      - 'docs/catalogue/nonkgp-10/**'
+      - 'scripts/build_nonkgp_10.py'
+      - 'supabase/tests/nonkgp_10_test.sql'
       - 'scripts/build_nonkgp_09.py'
       - 'scripts/build_nonkgp_07_09.py'
       - 'scripts/test_nonkgp_09.py'
@@ -41,3 +44,6 @@ jobs:
       - run: python -m unittest discover -s scripts -p 'test_*.py'
       - run: createdb -U postgres nonkgp_09_test
       - run: python supabase/tests/nonkgp_09_test.py
+      - run: python scripts/build_nonkgp_10.py --check
+      - run: createdb -U postgres nonkgp_10_test
+      - run: psql -U postgres -d nonkgp_10_test -f supabase/tests/nonkgp_10_test.sql

@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-11-29T23:02:24.324Z",
+  "active_trails": 0,
+  "active_pois": 0,
+  "range": {
+    "slug": "gory-kaczawskie"
+  },
+  "peak": {
+    "id": 56,
+    "slug": "ostrzyca",
+    "latitude": 51.0565,
+    "longitude": 15.7654,
+    "elevation_m": 501,
+    "active": true,
+    "is_korona": false,
+    "range_id": 14
+  }
+}

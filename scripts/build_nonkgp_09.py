@@ -71,9 +71,9 @@ CHECK_PARENTS = '''
 '''
 CHECK_RECEIPT = '''
  if receipt->>'manifest_sha256' is distinct from manifest_hash or receipt->>'version' is distinct from '1'
-    or jsonb_typeof(receipt->'records') is distinct from 'array' or jsonb_array_length(receipt->'records')<>4
-    or (select count(distinct (e->>'kind',e->>'id')) from jsonb_array_elements(receipt->'records') e)<>4
-    or (select count(distinct (e->>'kind',e->>'peak_id')) from jsonb_array_elements(receipt->'records') e)<>4
+    or jsonb_typeof(receipt->'records') is distinct from 'array' or jsonb_array_length(receipt->'records')<>{record_count}
+    or (select count(distinct (e->>'kind',e->>'id')) from jsonb_array_elements(receipt->'records') e)<>{record_count}
+    or (select count(distinct (e->>'kind',e->>'peak_id')) from jsonb_array_elements(receipt->'records') e)<>{record_count}
  then raise exception 'Incomplete or different non-KGP receipt'; end if;
  for entry in select value from jsonb_array_elements(receipt->'records') loop
   if entry->>'kind' is null or entry->>'kind' not in ('trail','poi') or not exists(select from jsonb_array_elements(manifest->'peaks') p where p->>'id'=entry->>'peak_id') then raise exception 'Unexpected receipt identity'; end if;
@@ -105,7 +105,14 @@ DEPENDENCIES = '''
 
 
 def generate():
-    data=payload()
+    return render_package(payload(), KEY, 'Added two trails and two POIs in four languages; preserved all peak fields')
+
+
+def render_package(data, key, applied_notice):
+    if key not in {'nonkgp-09', 'nonkgp-10'}:
+        raise ValueError('Unknown catalogue package')
+    quoted_key = "'" + key + "'"
+    receipt_check = CHECK_RECEIPT.replace('{record_count}', str(len(data['records'])))
     serialized=json.dumps(data,ensure_ascii=True,separators=(',',':'))
     assert '$manifest$' not in serialized and '$batch$' not in serialized
     digest=hashlib.sha256(serialized.encode()).hexdigest()
@@ -127,9 +134,9 @@ declare manifest jsonb=$manifest$'''+serialized+'''$manifest$::jsonb;
 begin
  perform pg_advisory_xact_lock(251122,4);
  if to_regprocedure('public.admin_save_trail(bigint,jsonb,timestamptz)') is null then raise exception 'Apply catalogue migration 014 first'; end if;
- select snapshot into receipt from peakguide_private.catalogue_batch_receipts where batch_key='nonkgp-09' for update;
+ select snapshot into receipt from peakguide_private.catalogue_batch_receipts where batch_key='''+quoted_key+''' for update;
 '''
-    apply=header+CHECK_PARENTS+" if receipt is not null then\n"+CHECK_RECEIPT+" raise notice 'Non-KGP package already applied; unchanged'; return; end if;\n"
+    apply=header+CHECK_PARENTS+" if receipt is not null then\n"+receipt_check+" raise notice 'Non-KGP package already applied; unchanged'; return; end if;\n"
     apply+='''
  for identity in select value from jsonb_array_elements(manifest->'peaks') loop
   if exists(select from public.trails where peak_id=(identity->>'id')::bigint)
@@ -161,20 +168,20 @@ begin
 ''' + READ + '''
   records=records||jsonb_build_array(jsonb_build_object('kind',entry->>'kind','id',saved_id,'peak_id',peak,'snapshot',actual));
  end loop;
- insert into peakguide_private.catalogue_batch_receipts(batch_key,snapshot)values('nonkgp-09',jsonb_build_object('version',1,'manifest_sha256',manifest_hash,'records',records));
- raise notice 'Added two trails and two POIs in four languages; preserved all peak fields';
+ insert into peakguide_private.catalogue_batch_receipts(batch_key,snapshot)values('''+"'"+key+"',"+'''jsonb_build_object('version',1,'manifest_sha256',manifest_hash,'records',records));
+ raise notice '''+"'"+applied_notice+"';"+'''
 end $batch$;
 commit;
 '''
-    rollback=header+" if receipt is null then raise notice 'Non-KGP package not applied'; return; end if;\n"+CHECK_PARENTS+CHECK_RECEIPT+DEPENDENCIES+'''
+    rollback=header+" if receipt is null then raise notice 'Non-KGP package not applied'; return; end if;\n"+CHECK_PARENTS+receipt_check+DEPENDENCIES+'''
  for entry in select value from jsonb_array_elements(receipt->'records') loop
   if entry->>'kind'='poi' then delete from public.pois_i18n where poi_id=(entry->>'id')::bigint; delete from public.pois where id=(entry->>'id')::bigint; end if;
  end loop;
  for entry in select value from jsonb_array_elements(receipt->'records') loop
   if entry->>'kind'='trail' then delete from public.trails_i18n where trail_id=(entry->>'id')::bigint; delete from public.trails where id=(entry->>'id')::bigint; end if;
  end loop;
- delete from peakguide_private.catalogue_batch_receipts where batch_key='nonkgp-09';
- raise notice 'Removed only nonkgp-09 records';
+ delete from peakguide_private.catalogue_batch_receipts where batch_key='''+quoted_key+''';
+ raise notice 'Removed only '''+key+''' records';
 end $batch$;
 commit;
 '''
@@ -198,7 +205,7 @@ select e.p->>'slug' peak_slug, mr.slug range_slug,
  and not exists(select from unnest('''+poi_fields+''') k where to_jsonb(poi)->k is distinct from to_jsonb(jsonb_populate_record(null::public.pois,e.pb||jsonb_build_object('peak_id',p.id,'type_id',ty.id)))->k)
  and (select jsonb_object_agg(lang,jsonb_build_object('name',name,'description',description,'notes',notes)) from public.trails_i18n where trail_id=t.id)=e.tb->'i18n'
  and (select jsonb_object_agg(lang,jsonb_build_object('name',name,'description',description,'tips',tips)) from public.pois_i18n where poi_id=poi.id)=e.pb->'i18n',false) review_matches,
- exists(select from peakguide_private.catalogue_batch_receipts where batch_key='nonkgp-09' and snapshot->>'manifest_sha256'='''+"'"+digest+"'"+''' and snapshot->>'version'='1') package_applied
+ exists(select from peakguide_private.catalogue_batch_receipts where batch_key='''+quoted_key+''' and snapshot->>'manifest_sha256'='''+"'"+digest+"'"+''' and snapshot->>'version'='1') package_applied
 from expected e left join public.peaks p on p.id=(e.p->>'id')::bigint and p.slug=e.p->>'slug'
 left join public.mountain_ranges mr on mr.id=p.range_id
 left join public.trails t on t.peak_id=p.id and t.slug=e.tb->>'slug'

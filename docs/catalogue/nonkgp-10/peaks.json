@@ -1,0 +1,12 @@
+[
+  {
+    "id": 56,
+    "slug": "ostrzyca",
+    "latitude": 51.0565,
+    "longitude": 15.7654,
+    "elevation_m": 501,
+    "active": true,
+    "is_korona": false,
+    "range_id": 14
+  }
+]
