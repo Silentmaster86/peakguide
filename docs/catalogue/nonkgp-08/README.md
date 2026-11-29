@@ -1,6 +1,8 @@
 # Poza KGP — partia 08: cztery szczyty
 
-Przegląd: 28 listopada 2026. **Dane przygotowane, nie wgrane do produkcji.**
+Przegląd źródeł: 28 listopada 2026. **Wdrożenie w pakiecie 07–09 potwierdzone 29 listopada.**
+Właściciel potwierdził komplet 8/8 wierszy, w tym wszystkie cztery z partii 08.
+[Potwierdzenie](../nonkgp-07-09/production-verification.json). Nie ponawiać SQL.
 4 trasy, 4 POI, 32 teksty PL/EN/UA/ZH, 842 rzeczywiste punkty GPX i 4 profile.
 Nie zmieniamy rekordów szczytów, ich pinezek, wysokości, pasm ani uprawnień.
 
@@ -53,27 +55,27 @@ Komunikat PPN w dniu przeglądu podawał otwarcie szlaków pieszych. To obserwac
 historyczna, nie gwarancja dostępności. Teksty kierują do bieżącego komunikatu;
 nie utrwalają starszego październikowego zamknięcia ani statusu „otwarte”.
 
-## Stan i późniejszy import
+## Stan wdrożenia — zakończony
 
-Publiczny odczyt [public-baseline.json](public-baseline.json) nie znalazł aktywnych
+Historyczny odczyt [public-baseline.json](public-baseline.json) nie znalazł aktywnych
 tras/POI dla tych czterech szczytów. Nie widzi szkiców; SQL osobno odmawia importu,
 jeśli istnieje jakakolwiek aktywna lub ukryta treść. Chroni też pełną tożsamość
 szczytu i pasma, tłumaczenia oraz późniejsze edycje i zależności FK.
 
-**Preferowany wspólny import partii 07 i 08:**
-[instrukcja i jeden plik apply](../nonkgp-07-08/README.md). Na razie wystarczy merge.
-Partia 07 z #50 też czeka na SQL. Nie ponawiać ukończonych #37/#38/#40.
+**Wykonany wspólny import partii 07–09:**
+[wynik i instrukcja](../nonkgp-07-09/README.md). Nie jest potrzebny kolejny merge lub SQL.
+Partie 07/08/09 są już wdrożone. Nie ponawiać ich ani ukończonych #37/#38/#40.
 
 Osobne [apply.sql](apply.sql), [verify.sql](verify.sql), [rollback.sql](rollback.sql)
-służą alternatywnemu wdrożeniu tylko tej partii. Po takim imporcie oczekujemy
+pozostają narzędziami utrzymania; nie są kolejnym importem. Potwierdzono
 4 wierszy z trasą/POI/geometrią, czterema językami i obiema flagami `true`.
 Rollback odmawia usuwania zmienionych lub powiązanych rekordów. Pliki SQL są
 ASCII-only z Unicode zapisanym wewnątrz JSON; nie uruchamiają sieci ani poczty.
 
 ## Profile i testy
 
-Po merge kod będzie przygotowany na 15 profili / 2367 próbek. **Na produkcji
-jest 9 / 1278**: dwa z partii 07 i cztery z 08 czekają na import. Wykres wymaga
+W chwili przygotowania #51 kod obejmował 15 profili / 2367 próbek. Po #54
+i imporcie 07–09 publiczne rekordy obsługują **30 / 5480**. Wykres wymaga
 dokładnej zgodności geometrii, sluga, szczytu i obu adresów źródłowych; inaczej
 pozostaje ukryty. Istniejące 11 artefaktów pozostaje bez zmian.
 

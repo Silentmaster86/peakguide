@@ -1,8 +1,13 @@
 # Wspólne okno importu partii 07–09
 
-**Przygotowane, SQL nadal odłożony.** #50 i #51 są scalone; właściciel nie
-potwierdził importu 07/08. Partia 09 jest kolejnym przygotowanym pakietem.
-Na razie tylko merge. Zamkniętych importów #37/#38/#40 nie ponawiamy.
+**Import zakończony. Potwierdzenie właściciela 29 listopada 2026: 8/8 wierszy.**
+Przed apply: zera i obie flagi false. Po apply: po trasie/POI/geometrii,
+cztery języki, review_matches/package_applied=true.
+[Pełne wyniki przed/po](production-verification.json),
+[niezależny publiczny odczyt](public-rollout-read.json).
+Publiczny interfejs: [93/93 scenariusze](../elevation-profiles/production-rollout-54-07-09.json),
+w tym osiem nowych par w czterech językach i wszystkie 30 profili.
+**Nie ponawiać tego importu ani osobnych partii 07/08/09.**
 
 | Partia | Szczyty | Trasy / POI | Tłumaczenia | Wysokości |
 | --- | --- | --- | --- | --- |
@@ -15,7 +20,9 @@ To nowe trasy/POI. Bez edycji szczytów, pinezek, wysokości, pasm, uprawnień,
 kont, poczty ani crona. Źródła i dokładne warianty: [07](../nonkgp-07/README.md),
 [08](../nonkgp-08/README.md), [09](../nonkgp-09/README.md).
 
-## Gdy ustalimy wspólne okno
+## Historyczna procedura — już wykonana
+
+Poniższe kroki opisują zakończone wdrożenie, nie kolejne zadanie właściciela.
 
 1. Wszystkie trzy pakiety muszą być scalone. Na czystym lokalnym main wykonać
    `git pull --ff-only`.
@@ -38,13 +45,14 @@ Get-Content .\docs\catalogue\nonkgp-07-09\verify.sql -Encoding UTF8 -Raw | Set-C
 Get-Content .\docs\catalogue\nonkgp-07-09\apply.sql -Encoding UTF8 -Raw | Set-Clipboard
 ```
 
-To aktualny wspólny pakiet, rozszerzający wcześniejszy 07–08. Nie wykonywać
+To wykonany wspólny pakiet, rozszerzający wcześniejszy 07–08. Nie wykonywać
 równocześnie obu wspólnych okien ani osobnych partii jako nowych zadań.
 Jeśli 07/08 zostały już poprawnie wgrane i pozostają niezmienione, wspólny plik
 je zweryfikuje i dopisze tylko brakujące dane. Błąd lub późniejsze edycje wymagają przeglądu.
 
 SQL jest ASCII-only z Unicode wewnątrz JSON. Nie wykonuje sieci ani wysyłki poczty.
-Kod przygotowuje 17 profili; produkcja ma 9 do wykonania nowego importu.
+Po scaleniu #54 i wykonaniu tego importu publiczne rekordy obsługują
+**30 profili / 5480 próbek**. Aktualny katalog ma 64 trasy i 61 POI.
 
 ## Awaryjne cofanie
 

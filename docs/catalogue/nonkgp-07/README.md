@@ -1,6 +1,9 @@
 # Poza KGP — partia 07: Suchawa i Lesista Wielka
 
-Przygotowane 28 listopada 2026, **jeszcze niewdrożone do bazy**. Dwie trasy,
+Przygotowane 28 listopada 2026, **wdrożone w pakiecie 07–09; potwierdzenie 29 listopada**.
+Właściciel potwierdził komplet 8/8 wierszy, w tym oba z partii 07.
+[Potwierdzenie](../nonkgp-07-09/production-verification.json). Nie ponawiać SQL.
+Dwie trasy,
 dwa POI, 16 tekstów PL/EN/UA/ZH, 247 punktów GPX oraz dwa profile wysokości.
 Nie zmienia szczytów, ich pinezek, wysokości, pasm, uprawnień ani starych importów.
 
@@ -59,16 +62,16 @@ partię 07. Dwa pliki danych są ładowane na żądanie. Wykres pozostaje ukryty
 jeśli slug, peak_id, źródło, GPX lub choć jeden punkt geometrii nie zgadzają się
 z przejrzanym rekordem. Dziewięć wcześniej wdrożonych profili pozostaje bez zmian.
 
-Po merge kod będzie przygotowany na **11 profili / 1525 próbek**, ale nowe dwa
-staną się widoczne dopiero po wykonaniu importu. Zapis produkcyjnego odczytu
-[public-baseline.json](public-baseline.json) potwierdza brak widocznych aktywnych
-tras/POI dla tych dwóch szczytów; nie wyklucza ukrytych szkiców. SQL sprawdza je
-oddzielnie i odmawia dopisania duplikatów.
+W chwili przygotowania #50 kod obejmował 11 profili / 1525 próbek.
+Po #54 i imporcie 07–09 publiczne rekordy obsługują **30 / 5480**.
+[public-baseline.json](public-baseline.json) pozostaje historycznym odczytem
+sprzed importu; aktualny [odczyt produkcji](../nonkgp-07-09/public-rollout-read.json)
+potwierdza obie trasy/POI oraz dokładną zgodność profili.
 
-## Wdrożenie — można odłożyć do większego wspólnego okna
+## Historyczna procedura — już wykonana w pakiecie 07–09
 
-Właściciel scala PR. **Nie ma potrzeby wykonywania SQL od razu.** Nie ponawiać
-zamkniętych #37/#38/#40 ani ich importów. W nowym oknie, z aktualną kopią bazy:
+Import zakończony. Poniższe kroki pozostają dokumentacją utrzymania;
+nie ponawiać ich ani zamkniętych #37/#38/#40:
 
 1. [verify.sql](verify.sql) — odczyt stanu przed importem.
 2. [apply.sql](apply.sql) — jedna transakcja nowej partii 07.

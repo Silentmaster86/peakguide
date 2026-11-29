@@ -1,40 +1,51 @@
 # Kolejne wydania PeakGuide — plan wykonawczy
 
-Stan: 28 listopada 2026. Agent przygotowuje kod, backend, testy, dokumentację i PR-y.
+Stan: 29 listopada 2026. Agent przygotowuje kod, backend, testy, dokumentację i PR-y.
 Właściciel sprawdza i scala PR-y. Produkcyjne SQL/sekrety wymagają właściciela;
 nie wykonywać ich w tle. Brak informacji właściciela nie oznacza zgody na merge.
 
-## Bieżące przekazanie — #53 wdrożony, Supabase bez zmian
+## Bieżące przekazanie — #54 i SQL 07–09 zakończone
 
-#53 scalony (`aa06231`, 28 listopada 21:07 UTC), potwierdzenie właściciela i GitHub.
-Komunikat Sokolika sprawdzono na produkcji w czterech językach:
-[raport](../access-notices/sokolik/production-rollout-53.json). Bez zaległego merge/SQL.
+Właściciel 29 listopada przekazał pełne wyniki verify przed i po apply.sql:
+**8/8 zgodnych wierszy** partii 07/08/09. Po trasie, POI i geometrii, oba
+zestawy języków `[en,pl,ua,zh]`, `review_matches=true`, `package_applied=true`.
+[Wynik właściciela](../catalogue/nonkgp-07-09/production-verification.json).
+Agent nie wykonywał produkcyjnego SQL i nie odczytywał prywatnych rejestrów.
 
-Przygotowano 13 profili już wdrożonych tras nonkgp-02/03/04. 2843 źródłowe
-wysokości, publiczne trasy id 43–55 zgodne
-z pełną geometrią i źródłami. [Zakres i źródła](../catalogue/elevation-profiles/nonkgp-02-04/README.md).
-Tylko merge; **nie powtarzać SQL nonkgp-02/03/04**. Do tego merge i kontroli produkcja
-ma nadal 9 profili / 1278 próbek; po wdrożeniu będzie 22 / 4121. Kod przygotowuje
-30 / 5480, z czego osiem profili nadal czeka na SQL 07–09.
+#54 scalony jako `2a9d1d7` 28 listopada o 21:35 UTC; potwierdzenie właściciela
+oraz GitHub. Nowych 13 profili i osiem profili odblokowanych importem daje
+**30 profili / 5480 próbek**. Publiczny odczyt 29 listopada potwierdził zgodność
+wszystkich 30 pełnych geometrii, szczytów, slugów i adresów GPX/źródeł oraz
+pełnej treści ośmiu nowych par tras/POI i 64 tekstów.
+[Odczyt produkcji](../catalogue/nonkgp-07-09/public-rollout-read.json).
 
-Właściciel potwierdził: „Merged ale Supabase nie ruszałem”. GitHub potwierdza
-#52 scalony 28 listopada (`f9e9ed7`). Partie 07 (#50), 08 (#51) i 09 (#52)
-są scalone w kodzie, ale **żaden SQL 07–09 nie został wykonany**. Nie prosić
-o ponowienie merge #50–#52 ani zakończonych importów #37/#38/#40.
+Publiczna kontrola interfejsu 29 listopada: **93/93 scenariusze**, wszystkie
+30 profili, koniec suwaka klawiaturą, dokładny opis wysokości/dystansu, źródło,
+uwaga o przerwie w danych Ptasiej Kopy, cztery języki nowych 21 wykresów,
+Light/Dark i 320/390/1440 px. Dla ośmiu zaimportowanych par sprawdzono także
+pełne teksty tras i POI w czterech językach. 29 skanów Axe: zero naruszeń.
+[Raport interfejsu](../catalogue/elevation-profiles/production-rollout-54-07-09.json).
 
-Gotowe przyszłe okno: `docs/catalogue/nonkgp-07-09/README.md`, jeden `apply.sql`
-i `verify.sql`, 8 tras, 8 POI, 64 teksty. Pozostaje odłożone. Kod przygotowuje
-30 profili / 5480 próbek; wdrożone dane nadal obsługują 9 / 1278.
-Publiczne braki pozostają 32 bez trasy / 35 bez POI poza KGP; nie odejmować
-od nich przygotowanych pakietów. Przewidywane 24/27 wymaga późniejszego importu.
+Aktualny katalog: **88 aktywnych szczytów, 64 trasy i 61 POI**. Poza KGP nadal
+24 szczyty bez trasy i 27 bez POI; nie oznacza to kompletu wszystkich wariantów
+ani usług. Dawne liczby 32/35 oraz 9 lub 22 profili są stanami historycznymi.
 
-#53 wdrożył datowany komunikat dostępu na stronie Sokolika (id 44,
-slug `sokolik-wielki`), widoczny we wszystkich zakładkach i czterech językach.
-Merge i publiczna kontrola są zakończone; bez zaległego SQL i konfiguracji. Podaje publikację
-źródła 2 listopada 2024 i sprawdzenie 28 listopada 2026 jako osobne daty,
-nie deklaruje statusu na żywo ani otwarcia w planowanym terminie remontu.
-Źródła, zakres i utrzymanie: `docs/access-notices/sokolik/README.md`.
-Nie zmienia pinezki, wysokości, pasma, opisu w bazie ani odłożonego pakietu 07–09.
+**Nie ponawiać SQL 07/08/09, wspólnych 07–08/07–09 ani wcześniejszych importów
+#37/#38/#40 i nonkgp-02/03/04.** Pliki apply/verify/rollback są dokumentacją
+utrzymania, nie listą zaległych zadań. Nie prosić o ponowny merge #50–#54.
+#53 i komunikat Sokolika pozostają wdrożone.
+
+Kolejna praca: profile Łysicy, Howerli i Krywania z istniejących GPX oraz
+odzyskanie wysokości z przejrzanych pierwotnych źródeł 27 tras. Publiczne pliki
+GPX tych 27 zawierają same współrzędne, lecz 22 oryginalne źródła mają wysokości.
+Wymagane dokładne odtworzenie pierwotnych odwróceń/wycinków/segmentów i nowy
+przegląd, bez dopasowywania niejednoznacznych wysokości samą współrzędną.
+Eksport Mapa Turystyczna `2965.gpx` ma inny odcisk surowego pliku i wymaga
+przeglądu; nie zakładać zmiany samych dat. Przegląd źródeł jest rozpoznaniem,
+nie zatwierdzeniem kolejnych profili ani potwierdzeniem dostępności szlaków.
+[Źródła następnego etapu](../catalogue/elevation-profiles/backlog-2026-11-28.json).
+Cztery zagraniczne trasy nadal nie mają publicznego GPX; kolejne partie danych
+wymagają osobnych przejrzanych źródeł i nowego okna, nie powtarzania obecnych SQL.
 
 Playwright pozostaje przypięty do stabilnej 1.64.1 z #51. Wszystkie przeglądarki
 i skany ARIA/Axe pozostają włączone. Nie wracać do błędnej 1.65.x bez sprawdzenia poprawki.

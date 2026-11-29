@@ -1,6 +1,8 @@
 # Poza KGP — partia 09: Trojak i Ptasia Kopa
 
-Przegląd 28 listopada 2026. **Dane przygotowane, jeszcze niewgrane do produkcji.**
+Przegląd źródeł 28 listopada 2026. **Wdrożenie w pakiecie 07–09 potwierdzone 29 listopada.**
+Właściciel potwierdził komplet 8/8 wierszy, w tym oba z partii 09.
+[Potwierdzenie](../nonkgp-07-09/production-verification.json). Nie ponawiać SQL.
 Dwie trasy/POI, 16 tekstów PL/EN/UA/ZH, 270 źródłowych wysokości i dwa profile.
 Nie zmienia szczytów, współrzędnych, wysokości, pasm, uprawnień ani starszych importów.
 
@@ -58,22 +60,23 @@ Planowanego terminu robót nie traktować jako potwierdzenia otwarcia szlaku.
 
 ## Stan wdrożenia
 
-Publiczny odczyt [public-baseline.json](public-baseline.json) potwierdza brak
+Historyczny odczyt [public-baseline.json](public-baseline.json) potwierdzał brak
 widocznych aktywnych tras/POI dla obu szczytów. Nie widzi ukrytych szkiców;
 SQL sprawdza je osobno i odmawia dopisywania duplikatów. Chroni przejrzane
 tożsamości, pełne rekordy, tłumaczenia, późniejsze edycje i zależności FK.
 
-**Preferowane przyszłe okno:** [wspólny pakiet 07–09](../nonkgp-07-09/README.md).
+**Wykonane okno:** [wspólny pakiet 07–09](../nonkgp-07-09/README.md).
 Łącznie osiem par trasa/POI, jeden import i jeden wynik verify. Właściciel
-na razie tylko scala PR. Partie 07 i 08 z #50/#51 też czekają na SQL.
+potwierdził wykonanie SQL partii 07/08/09 wynikiem 8/8 zgodnych wierszy.
 Nie ponawiać ukończonych #37/#38/#40.
 
 Osobne [apply.sql](apply.sql), [verify.sql](verify.sql), [rollback.sql](rollback.sql)
-są alternatywą wdrożenia wyłącznie 09. Po takim imporcie oczekujemy 2 wierszy:
+pozostają narzędziami utrzymania, nie kolejnym importem. Potwierdzono 2 wiersze:
 po trasie/POI/geometrii, cztery języki i obie flagi `true`.
 
-Kod przygotowuje **17 profili / 2637 próbek**; produkcja nadal ma **9 / 1278**.
-Osiem nowych profili czeka na dokładnie zgodne rekordy po SQL. Dotychczasowe
+W chwili przygotowania #52 kod obejmował 17 profili / 2637 próbek. Po #54
+i imporcie 07–09 publiczne rekordy obsługują **30 / 5480**. Osiem nowych
+profili ma dokładnie zgodne rekordy po SQL. Dotychczasowe
 15 artefaktów pozostaje bez zmian. Wykres wymaga zgodności całej geometrii,
 sluga, szczytu i obu adresów źródłowych.
 
