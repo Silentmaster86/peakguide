@@ -1,0 +1,14 @@
+[
+  {
+    "peak_slug": "ostrzyca",
+    "source_page": "https://mapa-turystyczna.pl/route/h4wf",
+    "source_gpx": "https://mapa-turystyczna.pl/route/h4wf.gpx",
+    "time_policy": "mapa_relative_export_times",
+    "adaptation": "none",
+    "source_semantic_sha256": "6e90a71c971bc0006ab44cae9facb56044547e0c5d2230d31a4a13cb9e3dc6f2",
+    "source_sha256": "e77a9d827b3fa4799da3c1659d54dbc3c42ec89b4b278a6971ec18b50b11f0e4",
+    "samples_sha256": "2eb3992f4396b6837d8e67227232ba9ce484410862b1f569b8e6ffa89794eefe",
+    "coordinates_sha256": "0f781dfa0e813219c47fc62cef95311265c9b59f051822d5b67b502f1f89de11",
+    "points": 85
+  }
+]
