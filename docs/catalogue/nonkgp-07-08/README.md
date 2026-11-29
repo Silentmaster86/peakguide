@@ -1,8 +1,9 @@
 # Wspólne okno importu 07 + 08
 
-**Przygotowane, jeszcze niewykonane.** Merge nie importuje danych do Supabase.
-Partia 07 (#50) jest scalona; jej SQL został odłożony zgodnie z decyzją właściciela.
-Nie ma zaległego importu #37/#38/#40. Obecnie właściciel tylko scala PR-y.
+**Starsze okno zastąpione wykonanym pakietem 07–09.** Właściciel potwierdził
+29 listopada 2026 zgodne 8/8 wierszy, obejmujące także wszystkie dane 07/08.
+[Wynik właściciela](../nonkgp-07-09/production-verification.json).
+**Nie uruchamiać tego pliku jako kolejnego importu.**
 
 ## Co obejmuje jedno wklejenie
 
@@ -16,7 +17,7 @@ To wyłącznie nowe trasy i POI. Bez zmian szczytów, ich współrzędnych, pasm
 uprawnień, kont, poczty, crona czy wcześniejszych pakietów.
 Źródła i dokładne warianty: [07](../nonkgp-07/README.md), [08](../nonkgp-08/README.md).
 
-## Gdy ustalimy wspólne okno
+## Historyczna procedura — nie jest zaległym zadaniem
 
 1. Upewnić się, że oba PR-y są scalone; lokalnie `git pull --ff-only` na czystym main.
 2. Utworzyć aktualną kopię bazy według [procedury backupu Windows](../../operations/windows-backup.md).

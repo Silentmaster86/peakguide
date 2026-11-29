@@ -1,0 +1,1135 @@
+{
+  "checked_at": "2026-11-28T21:28:20.658468+00:00",
+  "production_writes": false,
+  "scope": "Discovery for the next profile phase, not approval or a live route-access status. Current PR remains thirteen existing routes.",
+  "active_public_trails": 56,
+  "profile_bindings_after_pr54": 22,
+  "remaining_routes": 34,
+  "summary": {
+    "eligible_for_source_review": 3,
+    "gpx_has_no_heights": 27,
+    "no_gpx": 4,
+    "no_height_gpx_with_upstream_review_reference": 27
+  },
+  "checks": [
+    {
+      "id": 8,
+      "peak_id": 148,
+      "slug": "hoverla-mountain-trail",
+      "gpx_url": "https://karpatskyi-park.in.ua/wp-content/uploads/2021/01/Na-horu-Hoverla-1.gpx",
+      "geometry_source_url": "https://karpatskyi-park.in.ua/en/route/hoverla-mount/",
+      "raw_sha256": "df4daddce6ee584e1b96b318e654a86ce31b2c60171dcdcd4904e91aff80024b",
+      "point_count": 252,
+      "height_count": 252,
+      "segments": 1,
+      "coordinates_match_public_geometry": true,
+      "state": "eligible_for_source_review",
+      "min_m": 906.16,
+      "max_m": 2051.84,
+      "has_discontinuities": false,
+      "import_approved": false
+    },
+    {
+      "id": 10,
+      "peak_id": 150,
+      "slug": "krivan-tri-studnicky-loop",
+      "gpx_url": "https://mapa-turystyczna.pl/route/31p2a.gpx",
+      "geometry_source_url": "https://mapa-turystyczna.pl/route/31p2a",
+      "raw_sha256": "10a8c6aa6fc2157bee6571ee66698db39e6c650c891e1b769d56df43748b5098",
+      "point_count": 939,
+      "height_count": 939,
+      "segments": 1,
+      "coordinates_match_public_geometry": true,
+      "state": "eligible_for_source_review",
+      "min_m": 1140.0,
+      "max_m": 2495.0,
+      "has_discontinuities": false,
+      "import_approved": false
+    },
+    {
+      "id": 11,
+      "peak_id": 10,
+      "slug": "waligora-andrzejowka-zolty",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/gpx-completion/routes/waligora-andrzejowka-zolty.gpx",
+      "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/539",
+      "raw_sha256": "10dd24c293ba3e5ab74e5a66c859401c803f883cd31648b60962ee1867384dff",
+      "point_count": 20,
+      "height_count": 0,
+      "segments": 3,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/gpx-completion/geometry-review.json",
+          "source_urls": [
+            "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/539"
+          ],
+          "adaptation": "segments 11–13 (zero-based)",
+          "original_source_sha256": null,
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 12,
+      "peak_id": 27,
+      "slug": "sleza-tapadla-dom-turysty",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/gpx-completion/routes/sleza-tapadla-dom-turysty.gpx",
+      "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/829",
+      "raw_sha256": "c76c96a4b13b1003c368d0352ee2e91ca8943b4bfab9161fb8d1b8faf368d35f",
+      "point_count": 75,
+      "height_count": 0,
+      "segments": 5,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/gpx-completion/geometry-review.json",
+          "source_urls": [
+            "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/829"
+          ],
+          "adaptation": "all segments, original direction",
+          "original_source_sha256": null,
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 6,
+      "peak_id": 146,
+      "slug": "yr-wyddfa-llanberis-path",
+      "gpx_url": null,
+      "geometry_source_url": null,
+      "state": "no_gpx",
+      "import_approved": false
+    },
+    {
+      "id": 7,
+      "peak_id": 145,
+      "slug": "scafell-pike-hollow-stones",
+      "gpx_url": null,
+      "geometry_source_url": null,
+      "state": "no_gpx",
+      "import_approved": false
+    },
+    {
+      "id": 9,
+      "peak_id": 149,
+      "slug": "huangshan-south-gate-guangming-ding",
+      "gpx_url": null,
+      "geometry_source_url": null,
+      "state": "no_gpx",
+      "import_approved": false
+    },
+    {
+      "id": 5,
+      "peak_id": 147,
+      "slug": "ben-nevis-mountain-track",
+      "gpx_url": null,
+      "geometry_source_url": null,
+      "state": "no_gpx",
+      "import_approved": false
+    },
+    {
+      "id": 14,
+      "peak_id": 14,
+      "slug": "skopiec-rozdroze-komarnicka",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/gpx-completion/routes/skopiec-rozdroze-komarnicka.gpx",
+      "geometry_source_url": "https://mapa-turystyczna.pl/route/2965.gpx",
+      "raw_sha256": "a369694001980da5425fc25b413c05be9282d135e2675908fa98eed3caf4a76c",
+      "point_count": 59,
+      "height_count": 0,
+      "segments": 1,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/gpx-completion/geometry-review.json",
+          "source_urls": [
+            "https://mapa-turystyczna.pl/route/2965.gpx"
+          ],
+          "adaptation": "all segments, original direction",
+          "original_source_sha256": null,
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 15,
+      "peak_id": 12,
+      "slug": "chelmiec-boguszow-rosochatka",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/gpx-completion/routes/chelmiec-boguszow-rosochatka.gpx",
+      "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/904-dolnoslaskie-walbrzych-pkp-marciszow-skrzyzowanie",
+      "raw_sha256": "cc718b45378c83b679325a18bcd8e1461cfc10fa571591675fbcbaa158ee4cb0",
+      "point_count": 71,
+      "height_count": 0,
+      "segments": 4,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/gpx-completion/geometry-review.json",
+          "source_urls": [
+            "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/904",
+            "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/802"
+          ],
+          "adaptation": "904 segment 32 points 16–52; then 802 segments 17–19",
+          "original_source_sha256": null,
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 13,
+      "peak_id": 28,
+      "slug": "lysica-czas-w-las-petla",
+      "gpx_url": "https://swietokrzyskie.szlaki.pttk.pl/item/gpx/1364",
+      "geometry_source_url": "https://swietokrzyskie.szlaki.pttk.pl/item/gpx/1364",
+      "raw_sha256": "42f6254da5026d8e0b6da62bdc8116cb67977ad05b280dbdfcf94081cb4421fe",
+      "point_count": 178,
+      "height_count": 178,
+      "segments": 13,
+      "coordinates_match_public_geometry": true,
+      "state": "eligible_for_source_review",
+      "min_m": 311.0,
+      "max_m": 609.5,
+      "has_discontinuities": true,
+      "import_approved": false
+    },
+    {
+      "id": 30,
+      "peak_id": 20,
+      "slug": "radziejowa-katalog-03",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/radziejowa-katalog-03.gpx",
+      "geometry_source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+      "raw_sha256": "fe568d72d3a4eca64769365d8e10d6fac6566c99a5383c509951d29dcc255195",
+      "point_count": 392,
+      "height_count": 0,
+      "segments": 21,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-03/geometry-review.json",
+          "source_urls": [
+            "https://malopolska.szlaki.pttk.pl/item/gpx/17"
+          ],
+          "adaptation": "all",
+          "original_source_sha256": "0aa9a511d40d50f6a2e68ffc98b3bcd0b0e477823f165b5686789d665aedd762",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 18,
+      "peak_id": 11,
+      "slug": "szczeliniec-letnia-trasa-edukacyjna",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-02/routes/szczeliniec-letnia-trasa-edukacyjna.gpx",
+      "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/515",
+      "raw_sha256": "27ea4dc0494efb8bcb2b34ecb0861fadeee19e54bbf21179ff7c89ad372be93d",
+      "point_count": 104,
+      "height_count": 0,
+      "segments": 1,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-02/geometry-review.json",
+          "source_urls": [
+            "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/515"
+          ],
+          "adaptation": "Metrics describe this PTTK variant. The labyrinth is seasonal and one-way; winter access follows a different itinerary. Check PNGS before departure: https://pngs.gov.pl/komunikat-turystyczny",
+          "original_source_sha256": "c0f957d5514ad6da2d980f54aeb0323dd098f4dfb9a023baea9a27a8524b955c",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 23,
+      "peak_id": 7,
+      "slug": "jagodna-katalog-03",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/jagodna-katalog-03.gpx",
+      "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/500",
+      "raw_sha256": "b72e263372e01796a2867787440976a01c2b2d323adaec52c762f0e3421ae8e7",
+      "point_count": 252,
+      "height_count": 0,
+      "segments": 14,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-03/geometry-review.json",
+          "source_urls": [
+            "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/500"
+          ],
+          "adaptation": "all",
+          "original_source_sha256": "1282bbc1bc7f4cf783260336b0bd35fc56b6465826a0e2f88018f6f81d58af87",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 19,
+      "peak_id": 2,
+      "slug": "snieznik-schronisko-zielony-szczyt",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-02/routes/snieznik-schronisko-zielony-szczyt.gpx",
+      "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/675",
+      "raw_sha256": "6b27130580b4aa5cbdc2935f27ec28e847d8e327511c41aba01ee0f6da5c2591",
+      "point_count": 19,
+      "height_count": 0,
+      "segments": 1,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-02/geometry-review.json",
+          "source_urls": [
+            "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/675"
+          ],
+          "adaptation": "Only the last segment of the 55.1 km PTTK GPX was selected and reversed. Separate metrics for this short section are unverified and left blank. The download contains this section only.",
+          "original_source_sha256": "c52dc3554637922f3f9eacd9ea18743178cb49fa9b74075f88a936d7f51f5f83",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 22,
+      "peak_id": 5,
+      "slug": "orlica-katalog-03",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/orlica-katalog-03.gpx",
+      "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935",
+      "raw_sha256": "187b019296dedfe077c6b49cb68081afb75511e42905cf3382bbb11136669726",
+      "point_count": 183,
+      "height_count": 0,
+      "segments": 17,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-03/geometry-review.json",
+          "source_urls": [
+            "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935"
+          ],
+          "adaptation": "all",
+          "original_source_sha256": "59f81d9693ce45edc431ed8e526f697141dec6f718c2b61a96a8b3d967192e64",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 16,
+      "peak_id": 1,
+      "slug": "sniezka-bialy-jar-czarny-wejscie",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-02/routes/sniezka-bialy-jar-czarny-wejscie.gpx",
+      "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/629",
+      "raw_sha256": "e9f3734a3cdf9c4dd92c7da2dc3fc3323f43421d82f921f8a11f017738ff1f97",
+      "point_count": 150,
+      "height_count": 0,
+      "segments": 9,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-02/geometry-review.json",
+          "source_urls": [
+            "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/629"
+          ],
+          "adaptation": "PTTK descent GPX reversed. The source gives 4:15 h in reverse; its 1196 m descent becomes ascent. Zakosy is an uphill route; check current KPN rules and closures: https://kpn.gov.pl/komunikat-turystyczny",
+          "original_source_sha256": "aa3a09b10a16abda0130f1c4df487429dc83058969e536205383edc6c0b3131d",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 17,
+      "peak_id": 6,
+      "slug": "wielka-sowa-sokola-czarny-walimska",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-02/routes/wielka-sowa-sokola-czarny-walimska.gpx",
+      "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/796",
+      "raw_sha256": "e649991548a7e9c52f87bfc38b8c32c786decc2dfed29f33f6496d09dff01916",
+      "point_count": 190,
+      "height_count": 0,
+      "segments": 9,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-02/geometry-review.json",
+          "source_urls": [
+            "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/796"
+          ],
+          "adaptation": "PTTK metrics cover the entire one-way black route. All GPX segments are preserved. Plan the return and check current conditions separately.",
+          "original_source_sha256": "6093e1983701e8df3c8dba88a3e8cd1f9b06c44031a786190f7076431bdbe351",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 20,
+      "peak_id": 8,
+      "slug": "skalnik-czarnow-czartak-niebieski",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-02/routes/skalnik-czarnow-czartak-niebieski.gpx",
+      "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/967",
+      "raw_sha256": "6418502d8e1d2fa6c20d81e8e3cbb78a56b6c3863e8589e08b220e3aa424afc7",
+      "point_count": 52,
+      "height_count": 0,
+      "segments": 3,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-02/geometry-review.json",
+          "source_urls": [
+            "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/967"
+          ],
+          "adaptation": "The section was cut from the 31 km PTTK track and reversed, retaining three original pieces without added connectors. Whole-trail metrics do not describe this ascent and are left blank.",
+          "original_source_sha256": "e712afa07e04acffbe51bf29751955b331fb003ef095a79dee66e88e4ef885d3",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 34,
+      "peak_id": 25,
+      "slug": "skrzyczne-katalog-03",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/skrzyczne-katalog-03.gpx",
+      "geometry_source_url": "https://slaskie.travel/download/route/gpx/1020144",
+      "raw_sha256": "c3d8369f9107ccc54ce445e99c3793be15637e8ed7586a3ab27240405da43133",
+      "point_count": 481,
+      "height_count": 0,
+      "segments": 1,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-03/geometry-review.json",
+          "source_urls": [
+            "https://slaskie.travel/download/route/gpx/1020144"
+          ],
+          "adaptation": "all",
+          "original_source_sha256": "386fa320753ce82ea15e2b7e6aae68c83bb6b8933ac8d361270fb13804d381a9",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 21,
+      "peak_id": 4,
+      "slug": "rudawiec-katalog-03",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/rudawiec-katalog-03.gpx",
+      "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/675",
+      "raw_sha256": "53858e89bb72723420d02963fcbc79feb0d1e7a1e010a9e218e2f3e9e7afa50e",
+      "point_count": 101,
+      "height_count": 0,
+      "segments": 1,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-03/geometry-review.json",
+          "source_urls": [
+            "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/675"
+          ],
+          "adaptation": "reverse24",
+          "original_source_sha256": "c52dc3554637922f3f9eacd9ea18743178cb49fa9b74075f88a936d7f51f5f83",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 24,
+      "peak_id": 9,
+      "slug": "kowadlo-katalog-03",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/kowadlo-katalog-03.gpx",
+      "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/675",
+      "raw_sha256": "e51d5b383c154d02dfcbff9069ec8810eebed0b1cc720611643b38f138a6fdbd",
+      "point_count": 30,
+      "height_count": 0,
+      "segments": 1,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-03/geometry-review.json",
+          "source_urls": [
+            "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/675"
+          ],
+          "adaptation": "reverse18",
+          "original_source_sha256": "c52dc3554637922f3f9eacd9ea18743178cb49fa9b74075f88a936d7f51f5f83",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 25,
+      "peak_id": 13,
+      "slug": "klodzka-gora-katalog-03",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/klodzka-gora-katalog-03.gpx",
+      "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+      "raw_sha256": "cc7f3e05c103dfc4149c27a03122189fdc51cfb0aab8850700cf112a93b537c5",
+      "point_count": 190,
+      "height_count": 0,
+      "segments": 18,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-03/geometry-review.json",
+          "source_urls": [
+            "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893"
+          ],
+          "adaptation": "all",
+          "original_source_sha256": "bcacdbf26d677496ceb7608286c34da927fff099e490066bb45dcde13f75a719",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 26,
+      "peak_id": 15,
+      "slug": "biskupia-kopa-katalog-03",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/biskupia-kopa-katalog-03.gpx",
+      "geometry_source_url": "https://slaskie-opolskie.szlaki.pttk.pl/item/gpx/304",
+      "raw_sha256": "c886ced7cab695f57070f9ab44459b60804ccb325c58e0bbd32dffbc6aad84f2",
+      "point_count": 143,
+      "height_count": 0,
+      "segments": 15,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-03/geometry-review.json",
+          "source_urls": [
+            "https://slaskie-opolskie.szlaki.pttk.pl/item/gpx/304"
+          ],
+          "adaptation": "all",
+          "original_source_sha256": "f305d10c20ad0efaca29a7f07adef9519db3a6436220ac3eaecbf59f69ee78fc",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 27,
+      "peak_id": 17,
+      "slug": "babia-gora-katalog-03",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/babia-gora-katalog-03.gpx",
+      "geometry_source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/320",
+      "raw_sha256": "8dca01486f550b4bd39a5570cec311a1151c0ff2ed2b1a379d60891b838479ee",
+      "point_count": 80,
+      "height_count": 0,
+      "segments": 2,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-03/geometry-review.json",
+          "source_urls": [
+            "https://malopolska.szlaki.pttk.pl/item/gpx/320"
+          ],
+          "adaptation": "all",
+          "original_source_sha256": "aeef13d7566fa2536ed60d3cab38bb42d0c7df87f914e78dcdb8787afb943945",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 28,
+      "peak_id": 18,
+      "slug": "tarnica-katalog-03",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/tarnica-katalog-03.gpx",
+      "geometry_source_url": "https://bdpn.gov.pl/uploads/files/657acebcb28fa809508472.gpx",
+      "raw_sha256": "66ccf359291415b5ddcee4e05794241b924f80a88752cef420dbfb47f5b162a8",
+      "point_count": 222,
+      "height_count": 0,
+      "segments": 1,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-03/geometry-review.json",
+          "source_urls": [
+            "https://bdpn.gov.pl/uploads/files/657acebcb28fa809508472.gpx"
+          ],
+          "adaptation": "all",
+          "original_source_sha256": "157462c2beae6eeb61f89ec96f95aec65086e185e98efedcae413a333da431d1",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 29,
+      "peak_id": 19,
+      "slug": "turbacz-katalog-03",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/turbacz-katalog-03.gpx",
+      "geometry_source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/33",
+      "raw_sha256": "4273a71b3690e4a7937ed160a9384be7a015dc9c128d80c2b2d8a7e2825db84a",
+      "point_count": 205,
+      "height_count": 0,
+      "segments": 12,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-03/geometry-review.json",
+          "source_urls": [
+            "https://malopolska.szlaki.pttk.pl/item/gpx/33"
+          ],
+          "adaptation": "all",
+          "original_source_sha256": "2e469f2bc9e7b43953cfd89016bffec30b6426683d46ebe39c8a1c6ac7458e93",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 32,
+      "peak_id": 22,
+      "slug": "mogielica-katalog-03",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/mogielica-katalog-03.gpx",
+      "geometry_source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/157",
+      "raw_sha256": "e0325def38e2b9b9970af5e13c33f12f0e4462de7015f67dc04ec1c956b1a683",
+      "point_count": 265,
+      "height_count": 0,
+      "segments": 13,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-03/geometry-review.json",
+          "source_urls": [
+            "https://malopolska.szlaki.pttk.pl/item/gpx/157"
+          ],
+          "adaptation": "all",
+          "original_source_sha256": "823f8811986fd5b2c16a7cc42004b0c86a34441f9d78ec0fa84ea5a04ad5c9d7",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 31,
+      "peak_id": 21,
+      "slug": "lubomir-katalog-03",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/lubomir-katalog-03.gpx",
+      "geometry_source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/164",
+      "raw_sha256": "39dbc278a750040aca8c19d253dbeb7aec4233a378e16edc22925eb1fa32af8b",
+      "point_count": 103,
+      "height_count": 0,
+      "segments": 5,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-03/geometry-review.json",
+          "source_urls": [
+            "https://malopolska.szlaki.pttk.pl/item/gpx/164"
+          ],
+          "adaptation": "prefix",
+          "original_source_sha256": "dacad7ed05320ccbf0d5f86ce1b24e26ce47a86cf36f976afffcc3bf9dd9702b",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 33,
+      "peak_id": 24,
+      "slug": "czupel-katalog-03",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/czupel-katalog-03.gpx",
+      "geometry_source_url": "https://www.beskidy.slaskie.travel/download/route/gpx/1019739",
+      "raw_sha256": "5293f38932db4bff2baeaac125a7ef4c575bcd15484434127ba6ac9d956dd78e",
+      "point_count": 563,
+      "height_count": 0,
+      "segments": 1,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-03/geometry-review.json",
+          "source_urls": [
+            "https://www.beskidy.slaskie.travel/download/route/gpx/1019739"
+          ],
+          "adaptation": "all",
+          "original_source_sha256": "83dcda0162e2f1821159a35e472342398167b25268b1d96cdc9b71129ecc848e",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 35,
+      "peak_id": 26,
+      "slug": "wysoka-pieniny-katalog-03",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-03/routes/wysoka-pieniny-katalog-03.gpx",
+      "geometry_source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/144",
+      "raw_sha256": "483bbd82ee8f424752327e98c8066f576bc4d6822c093f75fc8278f176638b38",
+      "point_count": 121,
+      "height_count": 0,
+      "segments": 5,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-03/geometry-review.json",
+          "source_urls": [
+            "https://malopolska.szlaki.pttk.pl/item/gpx/144"
+          ],
+          "adaptation": "all",
+          "original_source_sha256": "11b4a5f1ef4d57d287e7cbcf329add9630e8bef29278a8d1794887c1cf100336",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 36,
+      "peak_id": 16,
+      "slug": "rysy-palenica-czerwony-wejscie",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-04/routes/rysy-palenica-czerwony-wejscie.gpx",
+      "geometry_source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/461",
+      "raw_sha256": "d92a0681af253e762f27a0114d1d2854d05de147172b32f84ad4767dc8fd935b",
+      "point_count": 393,
+      "height_count": 0,
+      "segments": 8,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-04/geometry-review.json",
+          "source_urls": [
+            "https://malopolska.szlaki.pttk.pl/item/gpx/461"
+          ],
+          "adaptation": "reverse_all",
+          "original_source_sha256": "a3a21b1f355eeb32e8229ceb0f6ebc5ec35063d8cf76fe0c2c2c443cb8cf7d73",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 37,
+      "peak_id": 23,
+      "slug": "lackowa-izby-zolty-wejscie",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-04/routes/lackowa-izby-zolty-wejscie.gpx",
+      "geometry_source_url": "https://malopolska.szlaki.pttk.pl/item/gpx/3865",
+      "raw_sha256": "98db75822318a5befa800ffab189102dfad6065cc5caf673816eac25351744f5",
+      "point_count": 60,
+      "height_count": 0,
+      "segments": 5,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-04/geometry-review.json",
+          "source_urls": [
+            "https://malopolska.szlaki.pttk.pl/item/gpx/3865"
+          ],
+          "adaptation": "reverse_all",
+          "original_source_sha256": "3565596b9965bb4b8e8e88f490f58933bb4b7fcbf96a6c2171924560bce30409",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    },
+    {
+      "id": 38,
+      "peak_id": 3,
+      "slug": "wysoka-kopa-sine-skalki-czerwony-odcinek",
+      "gpx_url": "https://raw.githubusercontent.com/Silentmaster86/peakguide/main/docs/catalogue/batch-04/routes/wysoka-kopa-sine-skalki-czerwony-odcinek.gpx",
+      "geometry_source_url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/693",
+      "raw_sha256": "05b9c9a23d302d723c9e339d116d4e53ed43f9f2103c360f716b68e0e4084e4c",
+      "point_count": 71,
+      "height_count": 0,
+      "segments": 1,
+      "coordinates_match_public_geometry": true,
+      "state": "gpx_has_no_heights",
+      "import_approved": false,
+      "upstream_review_candidates": [
+        {
+          "review_file": "docs/catalogue/batch-04/geometry-review.json",
+          "source_urls": [
+            "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/693"
+          ],
+          "adaptation": "segment_69_points_0_to_70",
+          "original_source_sha256": "3f7f7408e285a3bf9f1d5b750e13512e3c5b92ef57e79a55d3ba8d3bca25834d",
+          "status": "Original review reference only; upstream heights not fetched in this audit"
+        }
+      ],
+      "next_step": "Review exact ordered upstream samples and the documented reversal/slicing/combination. Keep source segment boundaries, duplicates and genuine missing heights; do not match ambiguous heights by coordinate alone or infer them from total ascent."
+    }
+  ],
+  "limits": [
+    "Eligibility is not approval to publish or confirmation of live trail access.",
+    "No heights refers to the currently public GPX download. A separately reviewed original upstream source may still contain exact matching elevation samples.",
+    "The thirteen-profile PR is unchanged; this is a future-work intake only."
+  ],
+  "original_source_inspection": [
+    {
+      "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/539",
+      "checked_at": "2026-11-28T21:31:15.113225+00:00",
+      "profile_approved": false,
+      "raw_sha256": "c928d756134cb1be2ffc21a8bdaae0282a8e23bbc684fb843e57ae2cfd83ce3d",
+      "matches_recorded_raw_hash": true,
+      "full_source_segments": 40,
+      "full_source_points": 677,
+      "full_source_heights": 677,
+      "status": "Source read only; original route adaptation still requires review",
+      "recorded_hashes": [
+        "c928d756134cb1be2ffc21a8bdaae0282a8e23bbc684fb843e57ae2cfd83ce3d"
+      ]
+    },
+    {
+      "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/829",
+      "checked_at": "2026-11-28T21:31:15.114330+00:00",
+      "profile_approved": false,
+      "raw_sha256": "57af48284a954449fdfc2905cd9528e9b078910cc6be2625a1716f81a8e2d22d",
+      "matches_recorded_raw_hash": true,
+      "full_source_segments": 5,
+      "full_source_points": 75,
+      "full_source_heights": 75,
+      "status": "Source read only; original route adaptation still requires review",
+      "recorded_hashes": [
+        "57af48284a954449fdfc2905cd9528e9b078910cc6be2625a1716f81a8e2d22d"
+      ]
+    },
+    {
+      "url": "https://mapa-turystyczna.pl/route/2965.gpx",
+      "checked_at": "2026-11-28T21:31:15.114941+00:00",
+      "profile_approved": false,
+      "raw_sha256": "9602a10f20254a2a12d4ff284beb233e627bd320d208da54b645146e2b370b36",
+      "matches_recorded_raw_hash": false,
+      "full_source_segments": 1,
+      "full_source_points": 59,
+      "full_source_heights": 59,
+      "status": "Source read only; original route adaptation still requires review",
+      "recorded_hashes": [
+        "24724f67534b595dee5dedfc6c987199a0892c7bd0d35348d52f4b4228051f41"
+      ],
+      "next_step": "Recorded raw hash differs. Review the actual export, timestamps and full coordinate/elevation semantics; do not assume a harmless timestamp change or automatically accept the new file."
+    },
+    {
+      "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/904",
+      "checked_at": "2026-11-28T21:31:15.960051+00:00",
+      "profile_approved": false,
+      "raw_sha256": "4e8ef1c269c26ee9a652f8fba42a972e2d89bfc80c1c36ffc4fbf8b7612768b8",
+      "matches_recorded_raw_hash": true,
+      "full_source_segments": 58,
+      "full_source_points": 1027,
+      "full_source_heights": 1027,
+      "status": "Source read only; original route adaptation still requires review",
+      "recorded_hashes": [
+        "4e8ef1c269c26ee9a652f8fba42a972e2d89bfc80c1c36ffc4fbf8b7612768b8"
+      ]
+    },
+    {
+      "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/802",
+      "checked_at": "2026-11-28T21:31:16.411101+00:00",
+      "profile_approved": false,
+      "raw_sha256": "7e526575ddcdee4d9cd4be8e1a9e45a9ea7ac0976635020d39ecfd6e3d13060a",
+      "matches_recorded_raw_hash": true,
+      "full_source_segments": 20,
+      "full_source_points": 323,
+      "full_source_heights": 323,
+      "status": "Source read only; original route adaptation still requires review",
+      "recorded_hashes": [
+        "7e526575ddcdee4d9cd4be8e1a9e45a9ea7ac0976635020d39ecfd6e3d13060a"
+      ]
+    },
+    {
+      "url": "https://malopolska.szlaki.pttk.pl/item/gpx/17",
+      "checked_at": "2026-11-28T21:31:16.821814+00:00",
+      "profile_approved": false,
+      "raw_sha256": "0aa9a511d40d50f6a2e68ffc98b3bcd0b0e477823f165b5686789d665aedd762",
+      "matches_recorded_raw_hash": true,
+      "full_source_segments": 21,
+      "full_source_points": 392,
+      "full_source_heights": 392,
+      "status": "Source read only; original route adaptation still requires review",
+      "recorded_hashes": [
+        "0aa9a511d40d50f6a2e68ffc98b3bcd0b0e477823f165b5686789d665aedd762"
+      ]
+    },
+    {
+      "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/515",
+      "checked_at": "2026-11-28T21:31:17.206406+00:00",
+      "profile_approved": false,
+      "raw_sha256": "c0f957d5514ad6da2d980f54aeb0323dd098f4dfb9a023baea9a27a8524b955c",
+      "matches_recorded_raw_hash": true,
+      "full_source_segments": 1,
+      "full_source_points": 104,
+      "full_source_heights": 104,
+      "status": "Source read only; original route adaptation still requires review",
+      "recorded_hashes": [
+        "c0f957d5514ad6da2d980f54aeb0323dd098f4dfb9a023baea9a27a8524b955c"
+      ]
+    },
+    {
+      "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/500",
+      "checked_at": "2026-11-28T21:31:17.443333+00:00",
+      "profile_approved": false,
+      "raw_sha256": "1282bbc1bc7f4cf783260336b0bd35fc56b6465826a0e2f88018f6f81d58af87",
+      "matches_recorded_raw_hash": true,
+      "full_source_segments": 14,
+      "full_source_points": 252,
+      "full_source_heights": 252,
+      "status": "Source read only; original route adaptation still requires review",
+      "recorded_hashes": [
+        "1282bbc1bc7f4cf783260336b0bd35fc56b6465826a0e2f88018f6f81d58af87"
+      ]
+    },
+    {
+      "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/675",
+      "checked_at": "2026-11-28T21:31:17.950543+00:00",
+      "profile_approved": false,
+      "raw_sha256": "c52dc3554637922f3f9eacd9ea18743178cb49fa9b74075f88a936d7f51f5f83",
+      "matches_recorded_raw_hash": true,
+      "full_source_segments": 28,
+      "full_source_points": 720,
+      "full_source_heights": 720,
+      "status": "Source read only; original route adaptation still requires review",
+      "recorded_hashes": [
+        "c52dc3554637922f3f9eacd9ea18743178cb49fa9b74075f88a936d7f51f5f83"
+      ]
+    },
+    {
+      "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/935",
+      "checked_at": "2026-11-28T21:31:17.978302+00:00",
+      "profile_approved": false,
+      "raw_sha256": "59f81d9693ce45edc431ed8e526f697141dec6f718c2b61a96a8b3d967192e64",
+      "matches_recorded_raw_hash": true,
+      "full_source_segments": 17,
+      "full_source_points": 183,
+      "full_source_heights": 183,
+      "status": "Source read only; original route adaptation still requires review",
+      "recorded_hashes": [
+        "59f81d9693ce45edc431ed8e526f697141dec6f718c2b61a96a8b3d967192e64"
+      ]
+    },
+    {
+      "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/629",
+      "checked_at": "2026-11-28T21:31:18.197230+00:00",
+      "profile_approved": false,
+      "raw_sha256": "aa3a09b10a16abda0130f1c4df487429dc83058969e536205383edc6c0b3131d",
+      "matches_recorded_raw_hash": true,
+      "full_source_segments": 9,
+      "full_source_points": 150,
+      "full_source_heights": 150,
+      "status": "Source read only; original route adaptation still requires review",
+      "recorded_hashes": [
+        "aa3a09b10a16abda0130f1c4df487429dc83058969e536205383edc6c0b3131d"
+      ]
+    },
+    {
+      "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/796",
+      "checked_at": "2026-11-28T21:31:18.451242+00:00",
+      "profile_approved": false,
+      "raw_sha256": "6093e1983701e8df3c8dba88a3e8cd1f9b06c44031a786190f7076431bdbe351",
+      "matches_recorded_raw_hash": true,
+      "full_source_segments": 9,
+      "full_source_points": 190,
+      "full_source_heights": 190,
+      "status": "Source read only; original route adaptation still requires review",
+      "recorded_hashes": [
+        "6093e1983701e8df3c8dba88a3e8cd1f9b06c44031a786190f7076431bdbe351"
+      ]
+    },
+    {
+      "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/967",
+      "checked_at": "2026-11-28T21:31:18.562835+00:00",
+      "profile_approved": false,
+      "raw_sha256": "e712afa07e04acffbe51bf29751955b331fb003ef095a79dee66e88e4ef885d3",
+      "matches_recorded_raw_hash": true,
+      "full_source_segments": 32,
+      "full_source_points": 640,
+      "full_source_heights": 640,
+      "status": "Source read only; original route adaptation still requires review",
+      "recorded_hashes": [
+        "e712afa07e04acffbe51bf29751955b331fb003ef095a79dee66e88e4ef885d3"
+      ]
+    },
+    {
+      "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/893",
+      "checked_at": "2026-11-28T21:31:18.652220+00:00",
+      "profile_approved": false,
+      "raw_sha256": "bcacdbf26d677496ceb7608286c34da927fff099e490066bb45dcde13f75a719",
+      "matches_recorded_raw_hash": true,
+      "full_source_segments": 18,
+      "full_source_points": 190,
+      "full_source_heights": 190,
+      "status": "Source read only; original route adaptation still requires review",
+      "recorded_hashes": [
+        "bcacdbf26d677496ceb7608286c34da927fff099e490066bb45dcde13f75a719"
+      ]
+    },
+    {
+      "url": "https://malopolska.szlaki.pttk.pl/item/gpx/320",
+      "checked_at": "2026-11-28T21:31:18.715699+00:00",
+      "profile_approved": false,
+      "raw_sha256": "aeef13d7566fa2536ed60d3cab38bb42d0c7df87f914e78dcdb8787afb943945",
+      "matches_recorded_raw_hash": true,
+      "full_source_segments": 2,
+      "full_source_points": 80,
+      "full_source_heights": 80,
+      "status": "Source read only; original route adaptation still requires review",
+      "recorded_hashes": [
+        "aeef13d7566fa2536ed60d3cab38bb42d0c7df87f914e78dcdb8787afb943945"
+      ]
+    },
+    {
+      "url": "https://malopolska.szlaki.pttk.pl/item/gpx/33",
+      "checked_at": "2026-11-28T21:31:19.033609+00:00",
+      "profile_approved": false,
+      "raw_sha256": "2e469f2bc9e7b43953cfd89016bffec30b6426683d46ebe39c8a1c6ac7458e93",
+      "matches_recorded_raw_hash": true,
+      "full_source_segments": 12,
+      "full_source_points": 205,
+      "full_source_heights": 205,
+      "status": "Source read only; original route adaptation still requires review",
+      "recorded_hashes": [
+        "2e469f2bc9e7b43953cfd89016bffec30b6426683d46ebe39c8a1c6ac7458e93"
+      ]
+    },
+    {
+      "url": "https://malopolska.szlaki.pttk.pl/item/gpx/157",
+      "checked_at": "2026-11-28T21:31:19.206955+00:00",
+      "profile_approved": false,
+      "raw_sha256": "823f8811986fd5b2c16a7cc42004b0c86a34441f9d78ec0fa84ea5a04ad5c9d7",
+      "matches_recorded_raw_hash": true,
+      "full_source_segments": 13,
+      "full_source_points": 265,
+      "full_source_heights": 265,
+      "status": "Source read only; original route adaptation still requires review",
+      "recorded_hashes": [
+        "823f8811986fd5b2c16a7cc42004b0c86a34441f9d78ec0fa84ea5a04ad5c9d7"
+      ]
+    },
+    {
+      "url": "https://malopolska.szlaki.pttk.pl/item/gpx/164",
+      "checked_at": "2026-11-28T21:31:19.379857+00:00",
+      "profile_approved": false,
+      "raw_sha256": "dacad7ed05320ccbf0d5f86ce1b24e26ce47a86cf36f976afffcc3bf9dd9702b",
+      "matches_recorded_raw_hash": true,
+      "full_source_segments": 21,
+      "full_source_points": 399,
+      "full_source_heights": 399,
+      "status": "Source read only; original route adaptation still requires review",
+      "recorded_hashes": [
+        "dacad7ed05320ccbf0d5f86ce1b24e26ce47a86cf36f976afffcc3bf9dd9702b"
+      ]
+    },
+    {
+      "url": "https://malopolska.szlaki.pttk.pl/item/gpx/144",
+      "checked_at": "2026-11-28T21:31:19.682136+00:00",
+      "profile_approved": false,
+      "raw_sha256": "11b4a5f1ef4d57d287e7cbcf329add9630e8bef29278a8d1794887c1cf100336",
+      "matches_recorded_raw_hash": true,
+      "full_source_segments": 5,
+      "full_source_points": 121,
+      "full_source_heights": 121,
+      "status": "Source read only; original route adaptation still requires review",
+      "recorded_hashes": [
+        "11b4a5f1ef4d57d287e7cbcf329add9630e8bef29278a8d1794887c1cf100336"
+      ]
+    },
+    {
+      "url": "https://malopolska.szlaki.pttk.pl/item/gpx/461",
+      "checked_at": "2026-11-28T21:31:19.850773+00:00",
+      "profile_approved": false,
+      "raw_sha256": "a3a21b1f355eeb32e8229ceb0f6ebc5ec35063d8cf76fe0c2c2c443cb8cf7d73",
+      "matches_recorded_raw_hash": true,
+      "full_source_segments": 8,
+      "full_source_points": 393,
+      "full_source_heights": 393,
+      "status": "Source read only; original route adaptation still requires review",
+      "recorded_hashes": [
+        "a3a21b1f355eeb32e8229ceb0f6ebc5ec35063d8cf76fe0c2c2c443cb8cf7d73"
+      ]
+    },
+    {
+      "url": "https://malopolska.szlaki.pttk.pl/item/gpx/3865",
+      "checked_at": "2026-11-28T21:31:20.019011+00:00",
+      "profile_approved": false,
+      "raw_sha256": "3565596b9965bb4b8e8e88f490f58933bb4b7fcbf96a6c2171924560bce30409",
+      "matches_recorded_raw_hash": true,
+      "full_source_segments": 5,
+      "full_source_points": 60,
+      "full_source_heights": 60,
+      "status": "Source read only; original route adaptation still requires review",
+      "recorded_hashes": [
+        "3565596b9965bb4b8e8e88f490f58933bb4b7fcbf96a6c2171924560bce30409"
+      ]
+    },
+    {
+      "url": "https://dolnoslaskie.szlaki.pttk.pl/item/gpx/693",
+      "checked_at": "2026-11-28T21:31:20.129713+00:00",
+      "profile_approved": false,
+      "raw_sha256": "3f7f7408e285a3bf9f1d5b750e13512e3c5b92ef57e79a55d3ba8d3bca25834d",
+      "matches_recorded_raw_hash": true,
+      "full_source_segments": 89,
+      "full_source_points": 1459,
+      "full_source_heights": 1459,
+      "status": "Source read only; original route adaptation still requires review",
+      "recorded_hashes": [
+        "3f7f7408e285a3bf9f1d5b750e13512e3c5b92ef57e79a55d3ba8d3bca25834d"
+      ]
+    }
+  ],
+  "original_source_inspection_summary": {
+    "unique_sources": 22,
+    "sources_containing_heights": 22,
+    "raw_hash_matches": 21
+  },
+  "rollout_followup": {
+    "checked_at": "2026-11-29T11:38:16.682Z",
+    "method": "Public REST identity/source comparison only; GPX source fetches above retain their original 28 November review date.",
+    "active_trails": 64,
+    "deployed_profiles": 30,
+    "remaining_routes": 34,
+    "all_remaining_route_ids_and_source_urls_match": true
+  }
+}

@@ -1,0 +1,1701 @@
+{
+  "observed_at": "2026-11-29T11:38:16.682Z",
+  "scope": "Public active catalogue, trail/POI coverage and reviewed-profile bindings. Counts do not establish navigational correctness, live access or completeness of all amenities. Access/parking tables not refreshed in this read.",
+  "production_writes": false,
+  "summary": {
+    "active_peaks": 88,
+    "active_trails": 64,
+    "active_pois": 61,
+    "outside_kgp": 60,
+    "outside_kgp_without_trails": 24,
+    "outside_kgp_without_pois": 27,
+    "active_reviewed_profiles": 30,
+    "source_elevation_samples": 5480,
+    "kgp": 28,
+    "trails_with_geometry": 60,
+    "trails_with_gpx": 60
+  },
+  "peaks": [
+    {
+      "id": 41,
+      "slug": "anielska-kopa",
+      "kgp": false,
+      "range": "gory-bystrzyckie",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 17,
+      "slug": "babia-gora",
+      "kgp": true,
+      "range": "beskid-zywiecki",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 77,
+      "slug": "barania-gora",
+      "kgp": false,
+      "range": "beskid-slaski",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 55,
+      "slug": "baraniec-kaczawskie",
+      "kgp": false,
+      "range": "gory-kaczawskie",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 147,
+      "slug": "ben-nevis",
+      "kgp": false,
+      "range": "grampian-mountains",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 15,
+      "slug": "biskupia-kopa",
+      "kgp": true,
+      "range": "gory-opawskie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 12,
+      "slug": "chelmiec",
+      "kgp": true,
+      "range": "gory-walbrzyskie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 72,
+      "slug": "cwilin",
+      "kgp": false,
+      "range": "beskid-wyspowy",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 31,
+      "slug": "czarna-gora",
+      "kgp": false,
+      "range": "masyw-snieznika",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 24,
+      "slug": "czupel",
+      "kgp": true,
+      "range": "beskid-maly",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 52,
+      "slug": "dzikowiec",
+      "kgp": false,
+      "range": "gory-walbrzyskie",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 76,
+      "slug": "gora-zar",
+      "kgp": false,
+      "range": "beskid-maly",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 149,
+      "slug": "guangming-ding",
+      "kgp": false,
+      "range": "huangshan",
+      "trails": 1,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": []
+    },
+    {
+      "id": 64,
+      "slug": "halicz",
+      "kgp": false,
+      "range": "bieszczady-zachodnie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 148,
+      "slug": "hoverla",
+      "kgp": false,
+      "range": "chornohora",
+      "trails": 1,
+      "pois": 0,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": []
+    },
+    {
+      "id": 36,
+      "slug": "iwinka",
+      "kgp": false,
+      "range": "gory-bialskie",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 7,
+      "slug": "jagodna",
+      "kgp": true,
+      "range": "gory-bystrzyckie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 66,
+      "slug": "jaworzyna-kamienicka",
+      "kgp": false,
+      "range": "gorce",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 141,
+      "slug": "jelenia-kopa",
+      "kgp": false,
+      "range": "gory-bardzkie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 37,
+      "slug": "jeleniec-orlickie",
+      "kgp": false,
+      "range": "gory-orlickie",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 39,
+      "slug": "kalenica",
+      "kgp": false,
+      "range": "gory-sowie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 78,
+      "slug": "klimczok",
+      "kgp": false,
+      "range": "beskid-slaski",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 13,
+      "slug": "klodzka-gora",
+      "kgp": true,
+      "range": "gory-bardzkie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "kowadlo",
+      "kgp": true,
+      "range": "gory-zlote",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 60,
+      "slug": "kozi-wierch",
+      "kgp": false,
+      "range": "tatry",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 150,
+      "slug": "krivan",
+      "kgp": false,
+      "range": "high-tatras",
+      "trails": 1,
+      "pois": 0,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": []
+    },
+    {
+      "id": 63,
+      "slug": "krzemien",
+      "kgp": false,
+      "range": "bieszczady-zachodnie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 65,
+      "slug": "kudlon",
+      "kgp": false,
+      "range": "gorce",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 23,
+      "slug": "lackowa",
+      "kgp": true,
+      "range": "beskid-niski",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 71,
+      "slug": "lakowa-wyspowy",
+      "kgp": false,
+      "range": "beskid-wyspowy",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 47,
+      "slug": "lesista-wielka",
+      "kgp": false,
+      "range": "gory-kamienne",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 75,
+      "slug": "leskowiec",
+      "kgp": false,
+      "range": "beskid-maly",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 84,
+      "slug": "lisa-gora",
+      "kgp": false,
+      "range": "gory-swietokrzyskie",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 21,
+      "slug": "lubomir",
+      "kgp": true,
+      "range": "beskid-makowski",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 28,
+      "slug": "lysica",
+      "kgp": true,
+      "range": "gory-swietokrzyskie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 70,
+      "slug": "lysina",
+      "kgp": false,
+      "range": "beskid-makowski",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 61,
+      "slug": "maly-babia-gora",
+      "kgp": false,
+      "range": "beskid-zywiecki",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 32,
+      "slug": "maly-snieznik",
+      "kgp": false,
+      "range": "masyw-snieznika",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 59,
+      "slug": "mieguszowiecki-szczyt",
+      "kgp": false,
+      "range": "tatry",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 22,
+      "slug": "mogielica",
+      "kgp": true,
+      "range": "beskid-wyspowy",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 49,
+      "slug": "naroza",
+      "kgp": false,
+      "range": "gory-stolowe",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 68,
+      "slug": "niemcowa",
+      "kgp": false,
+      "range": "beskid-sadecki",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "orlica",
+      "kgp": true,
+      "range": "gory-orlickie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 73,
+      "slug": "ostry-wierch",
+      "kgp": false,
+      "range": "beskid-niski",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 56,
+      "slug": "ostrzyca",
+      "kgp": false,
+      "range": "gory-kaczawskie",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 62,
+      "slug": "polica",
+      "kgp": false,
+      "range": "beskid-zywiecki",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 35,
+      "slug": "postawna",
+      "kgp": false,
+      "range": "gory-bialskie",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 51,
+      "slug": "ptasia-kopa",
+      "kgp": false,
+      "range": "gory-walbrzyskie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 81,
+      "slug": "radunia",
+      "kgp": false,
+      "range": "masyw-slezy",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 20,
+      "slug": "radziejowa",
+      "kgp": true,
+      "range": "beskid-sadecki",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 74,
+      "slug": "rotunda",
+      "kgp": false,
+      "range": "beskid-niski",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "rudawiec",
+      "kgp": true,
+      "range": "gory-bialskie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 46,
+      "slug": "rudawiec-zlote",
+      "kgp": false,
+      "range": "gory-zlote",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 16,
+      "slug": "rysy",
+      "kgp": true,
+      "range": "tatry",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 145,
+      "slug": "scafell-pike",
+      "kgp": false,
+      "range": "lake-district",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 50,
+      "slug": "skalniak",
+      "kgp": false,
+      "range": "gory-stolowe",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 8,
+      "slug": "skalnik",
+      "kgp": true,
+      "range": "rudawy-janowickie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 14,
+      "slug": "skopiec",
+      "kgp": true,
+      "range": "gory-kaczawskie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 25,
+      "slug": "skrzyczne",
+      "kgp": true,
+      "range": "beskid-slaski",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 27,
+      "slug": "sleza",
+      "kgp": true,
+      "range": "masyw-slezy",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 30,
+      "slug": "smogornia",
+      "kgp": false,
+      "range": "karkonosze",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 1,
+      "slug": "sniezka",
+      "kgp": true,
+      "range": "karkonosze",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 69,
+      "slug": "snieznica",
+      "kgp": false,
+      "range": "beskid-wyspowy",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "snieznik",
+      "kgp": true,
+      "range": "masyw-snieznika",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 80,
+      "slug": "sokolica",
+      "kgp": false,
+      "range": "pieniny",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 44,
+      "slug": "sokolik-wielki",
+      "kgp": false,
+      "range": "rudawy-janowickie",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 54,
+      "slug": "srebrna-gora",
+      "kgp": false,
+      "range": "gory-bardzkie",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 57,
+      "slug": "srebrna-kopa",
+      "kgp": false,
+      "range": "gory-opawskie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 40,
+      "slug": "sredniak-sowie",
+      "kgp": false,
+      "range": "gory-sowie",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 33,
+      "slug": "stog-izerski",
+      "kgp": false,
+      "range": "gory-izerskie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 48,
+      "slug": "suchawa",
+      "kgp": false,
+      "range": "gory-kamienne",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 11,
+      "slug": "szczeliniec-wielki",
+      "kgp": true,
+      "range": "gory-stolowe",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 18,
+      "slug": "tarnica",
+      "kgp": true,
+      "range": "bieszczady-zachodnie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 45,
+      "slug": "trojak-zlote",
+      "kgp": false,
+      "range": "gory-zlote",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 79,
+      "slug": "trzy-korony",
+      "kgp": false,
+      "range": "pieniny",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 19,
+      "slug": "turbacz",
+      "kgp": true,
+      "range": "gorce",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "waligora",
+      "kgp": true,
+      "range": "gory-kamienne",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "wielka-sowa",
+      "kgp": true,
+      "range": "gory-sowie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 67,
+      "slug": "wielki-rogal",
+      "kgp": false,
+      "range": "beskid-sadecki",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 29,
+      "slug": "wielki-szyszak",
+      "kgp": false,
+      "range": "karkonosze",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    },
+    {
+      "id": 82,
+      "slug": "wiezyca",
+      "kgp": false,
+      "range": "masyw-slezy",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 43,
+      "slug": "wolek",
+      "kgp": false,
+      "range": "rudawy-janowickie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "wysoka-kopa",
+      "kgp": true,
+      "range": "gory-izerskie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 26,
+      "slug": "wysoka-pieniny",
+      "kgp": true,
+      "range": "pieniny",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 34,
+      "slug": "wysoki-kamien",
+      "kgp": false,
+      "range": "gory-izerskie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 146,
+      "slug": "yr-wyddfa",
+      "kgp": false,
+      "range": "eryri-snowdonia",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 142,
+      "slug": "zamkowa-gora",
+      "kgp": false,
+      "range": "gory-opawskie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "reviewed_profiles": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ]
+    },
+    {
+      "id": 38,
+      "slug": "zielony-garb",
+      "kgp": false,
+      "range": "gory-orlickie",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "reviewed_profiles": 0,
+      "trail_languages": [],
+      "poi_languages": []
+    }
+  ]
+}

@@ -1,6 +1,12 @@
 # 13 profili istniejących tras nonkgp-02/03/04 — bez SQL
 
-Przegląd 28 listopada 2026. Trasy i POI partii 02/03/04 są już wdrożone
+**#54 scalony jako `2a9d1d7` 28 listopada 2026.** Właściciel potwierdził merge;
+publiczny odczyt 29 listopada potwierdził wszystkie 30 powiązań profili po
+wykonaniu SQL 07–09. [Raport](../../nonkgp-07-09/public-rollout-read.json).
+Nie ma zaległego merge ani SQL dla tych 13 profili.
+Publiczne wykresy także sprawdzone: [raport 93/93 scenariuszy](../production-rollout-54-07-09.json).
+
+Przegląd źródeł 28 listopada 2026. Trasy i POI partii 02/03/04 są już wdrożone
 z #36/#37/#38. Dodajemy wykresy wysokości dla tych samych wariantów;
 **nie powtarzać importów nonkgp-02/03/04**. Właściciel scala wyłącznie PR frontendu.
 
@@ -49,14 +55,13 @@ Wykres pobiera dane po rozwinięciu. Zachowano klawiaturę, opis punktu, tabelę
 próbek, PL/EN/UA/ZH oraz Light/Dark. Pełna geometria i źródła bieżącej trasy
 muszą zgadzać się z przeglądem; edycja rekordu powoduje ukrycie niezgodnego wykresu.
 
-Przed tym merge produkcja ma **9 profili / 1278 próbek**. Po wdrożeniu i
-potwierdzeniu 13 nowych wykresów będzie **22 / 4121**. Kod przygotowuje
-**30 / 5480**, ponieważ osiem profili z 1359 próbek nadal czeka na SQL 07–09.
-To rozróżnienie obowiązuje do potwierdzenia faktycznego wdrożenia.
+Przed #54 produkcja miała 9 profili / 1278 próbek. Samo #54 rozszerzyło to do
+22 / 4121. Właściciel 29 listopada potwierdził wykonanie SQL 07–09; wszystkie
+**30 profili / 5480 próbek** mają teraz dokładnie zgodne publiczne rekordy.
 
 #53 scalony jako `aa06231` 28 listopada; komunikat Sokolika sprawdzono na
 produkcji w czterech językach. [Raport](../../../access-notices/sokolik/production-rollout-53.json).
-SQL 07/08/09 pozostaje odłożony; ten PR nie zmienia żadnego pliku tych pakietów.
+SQL 07/08/09 zakończony i zweryfikowany; pliki importów nie wymagają zmian.
 Dotychczasowe 17 artefaktów profili pozostaje identyczne.
 
 ## Kontrole

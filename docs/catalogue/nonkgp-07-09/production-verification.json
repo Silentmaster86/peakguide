@@ -1,0 +1,286 @@
+{
+  "reported_on": "2026-11-29",
+  "source": "Owner pasted complete production verify outputs before and after apply.sql in conversation. Agent did not execute production SQL or query private receipts.",
+  "agent_production_writes": false,
+  "merge54": {
+    "sha": "2a9d1d7819d688a7dcf00ec916b6474ebca4a334",
+    "merged_at": "2026-11-28T21:35:39Z",
+    "confirmed_by": "Owner and GitHub"
+  },
+  "before_rows": [
+    {
+      "batch_key": "nonkgp-07",
+      "peak_slug": "lesista-wielka",
+      "range_slug": "gory-kamienne",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "trail_languages": null,
+      "poi_languages": null,
+      "review_matches": false,
+      "package_applied": false
+    },
+    {
+      "batch_key": "nonkgp-07",
+      "peak_slug": "suchawa",
+      "range_slug": "gory-kamienne",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "trail_languages": null,
+      "poi_languages": null,
+      "review_matches": false,
+      "package_applied": false
+    },
+    {
+      "batch_key": "nonkgp-08",
+      "peak_slug": "srebrna-kopa",
+      "range_slug": "gory-opawskie",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "trail_languages": null,
+      "poi_languages": null,
+      "review_matches": false,
+      "package_applied": false
+    },
+    {
+      "batch_key": "nonkgp-08",
+      "peak_slug": "trzy-korony",
+      "range_slug": "pieniny",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "trail_languages": null,
+      "poi_languages": null,
+      "review_matches": false,
+      "package_applied": false
+    },
+    {
+      "batch_key": "nonkgp-08",
+      "peak_slug": "wolek",
+      "range_slug": "rudawy-janowickie",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "trail_languages": null,
+      "poi_languages": null,
+      "review_matches": false,
+      "package_applied": false
+    },
+    {
+      "batch_key": "nonkgp-08",
+      "peak_slug": "zamkowa-gora",
+      "range_slug": "gory-opawskie",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "trail_languages": null,
+      "poi_languages": null,
+      "review_matches": false,
+      "package_applied": false
+    },
+    {
+      "batch_key": "nonkgp-09",
+      "peak_slug": "ptasia-kopa",
+      "range_slug": "gory-walbrzyskie",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "trail_languages": null,
+      "poi_languages": null,
+      "review_matches": false,
+      "package_applied": false
+    },
+    {
+      "batch_key": "nonkgp-09",
+      "peak_slug": "trojak-zlote",
+      "range_slug": "gory-zlote",
+      "trails": 0,
+      "pois": 0,
+      "mapped_trails": 0,
+      "trail_languages": null,
+      "poi_languages": null,
+      "review_matches": false,
+      "package_applied": false
+    }
+  ],
+  "rows": [
+    {
+      "batch_key": "nonkgp-07",
+      "peak_slug": "lesista-wielka",
+      "range_slug": "gory-kamienne",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "review_matches": true,
+      "package_applied": true
+    },
+    {
+      "batch_key": "nonkgp-07",
+      "peak_slug": "suchawa",
+      "range_slug": "gory-kamienne",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "review_matches": true,
+      "package_applied": true
+    },
+    {
+      "batch_key": "nonkgp-08",
+      "peak_slug": "srebrna-kopa",
+      "range_slug": "gory-opawskie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "review_matches": true,
+      "package_applied": true
+    },
+    {
+      "batch_key": "nonkgp-08",
+      "peak_slug": "trzy-korony",
+      "range_slug": "pieniny",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "review_matches": true,
+      "package_applied": true
+    },
+    {
+      "batch_key": "nonkgp-08",
+      "peak_slug": "wolek",
+      "range_slug": "rudawy-janowickie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "review_matches": true,
+      "package_applied": true
+    },
+    {
+      "batch_key": "nonkgp-08",
+      "peak_slug": "zamkowa-gora",
+      "range_slug": "gory-opawskie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "review_matches": true,
+      "package_applied": true
+    },
+    {
+      "batch_key": "nonkgp-09",
+      "peak_slug": "ptasia-kopa",
+      "range_slug": "gory-walbrzyskie",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "review_matches": true,
+      "package_applied": true
+    },
+    {
+      "batch_key": "nonkgp-09",
+      "peak_slug": "trojak-zlote",
+      "range_slug": "gory-zlote",
+      "trails": 1,
+      "pois": 1,
+      "mapped_trails": 1,
+      "trail_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "poi_languages": [
+        "en",
+        "pl",
+        "ua",
+        "zh"
+      ],
+      "review_matches": true,
+      "package_applied": true
+    }
+  ]
+}
