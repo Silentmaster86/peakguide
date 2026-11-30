@@ -44,3 +44,13 @@ describe('reviewed peak access notice', () => {
     expect(screen.getByRole('link', { name: accessNoticeLabels.en.source })).toBeVisible();
   });
 });
+
+it.each(['pl', 'en', 'ua', 'zh'])('shows the Radunia bypass guidance and its source in %s', lang => {
+  const notice = accessNotices.find(item => item.peak_slug === 'radunia');
+  const text = notice.text[lang];
+  render(<PeakAccessNotice peak={{id: 81, slug: 'radunia'}} lang={lang} />);
+  expect(screen.getByText(text.body)).toBeVisible();
+  expect(screen.getByRole('link', {name: text.sourceLabel})).toHaveAttribute('href', notice.source_url);
+  expect(screen.getByRole('link', {name: text.routeLabel})).toHaveAttribute('href', notice.manager_url);
+  expect([...document.querySelectorAll('time')].map(t => t.dateTime)).toEqual(['2026-11-30']);
+});

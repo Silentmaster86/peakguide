@@ -26,6 +26,35 @@ export const accessNotices = [{
       body: '林务管理方的公告说明，楼梯与观景平台因维修而关闭。上次核实时未找到恢复开放的确认。出行前请查看管理方的最新公告。',
     },
   },
+}, {
+  id: 'radunia-reserve',
+  peak_id: 81,
+  peak_slug: 'radunia',
+  reviewed_at: '2026-11-30',
+  source_url: 'https://dolnoslaskie.szlaki.pttk.pl/1640-dolnoslaskie-rezerwat-gora-radunia',
+  manager_url: 'https://www.sleza.sobotka.pl/szlaki-turystyczne/',
+  text: {
+    pl: {
+      title: 'Dostęp do rezerwatu Góra Radunia',
+      body: 'Wierzchołek Raduni jest objęty zakazem wstępu. Niebieski szlak prowadzi skrajem rezerwatu. Trzymaj się oznakowanego przebiegu.',
+      sourceLabel: 'Karta rezerwatu PTTK', routeLabel: 'Opis szlaków w serwisie Sobótki',
+    },
+    en: {
+      title: 'Access to the Góra Radunia reserve',
+      body: 'The summit of Radunia is closed to visitors. The blue trail skirts the reserve. Follow the marked path.',
+      sourceLabel: 'PTTK reserve guide', routeLabel: 'Sobótka trail guide',
+    },
+    ua: {
+      title: 'Доступ до заповідника «Гора Радунія»',
+      body: 'Вхід на вершину Радунії заборонений. Синя стежка проходить краєм заповідника. Дотримуйтеся маркованого маршруту.',
+      sourceLabel: 'Опис заповідника від PTTK', routeLabel: 'Путівник стежками Собутки',
+    },
+    zh: {
+      title: '拉杜尼亚山保护区通行提示',
+      body: '拉杜尼亚山顶禁止进入。蓝色标记步道沿保护区边缘延伸，请沿标记步道行走。',
+      sourceLabel: 'PTTK 保护区指南', routeLabel: '索布特卡步道指南',
+    },
+  },
 }];
 
 export function getPeakAccessNotice(peak) {
