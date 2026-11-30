@@ -8,7 +8,7 @@ Języki UI/danych: pl/en/ua/zh; poczta: pl/en/uk/zh. Chiński uproszczony.
 
 Na produkcji potwierdzono 60 profili, 11 444 próbki i co najmniej jeden profil przy każdym z 28 szczytów KGP. Sprawdzono geometrie wszystkich 60 tras oraz otwarcie i obsługę klawiaturą 27 nowych wykresów. [Raport produkcyjny](../catalogue/elevation-profiles/production-rollout-57.json)
 
-Poza KGP 24 szczyty czekają na pierwszą trasę, a 27 na pierwszy POI. Ostrzyca ma przygotowany pakiet do przyszłego wspólnego okna SQL. Po imporcie rozstrzygający będzie wynik verify.sql. W tym samym dokumencie opisano konflikt tożsamości Sokolicy i potrzebę sprawdzenia przebiegu przy Raduni. [Pakiet i kolejność SQL](../catalogue/nonkgp-10/README.md)
+#58 scalony. Publiczna karta Ostrzycy nadal oczekuje na import. Kolejne okno obejmuje Ostrzycę i pienińską Sokolicę. Tożsamość rekordu 80 potwierdzają pasmo i wszystkie cztery opisy. Po potwierdzeniu obu wierszy przez właściciela pokrycie profili wzrośnie z 60 do 62. [Pakiet SQL 10–11](../catalogue/nonkgp-10-11/README.md) · [Uzasadnienie korekty Sokolicy](../catalogue/nonkgp-11/README.md). Kolejna do przeglądu pozostaje Radunia.
 
 ## Bieżące przekazanie — #54 i SQL 07–09 zakończone
 

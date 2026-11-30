@@ -1,0 +1,479 @@
+[
+  {
+    "kind": "trail",
+    "body": {
+      "peak_slug": "sokolica",
+      "slug": "sokolica-przeprawa-dunajec-wejscie",
+      "start_point_name": "Przeprawa pod Sokolicą",
+      "end_point_name": "Sokolica",
+      "distance_km": 1.4,
+      "elevation_gain_m": 424,
+      "time_min": 55,
+      "difficulty": null,
+      "route_type": "point-to-point",
+      "active": true,
+      "source_url": "https://mapa-turystyczna.pl/route/mcs5",
+      "last_verified_at": "2026-11-29T00:00:00Z",
+      "map_url": "https://mapa-turystyczna.pl/route/mcs5",
+      "gpx_url": "https://mapa-turystyczna.pl/route/mcs5.gpx",
+      "route_geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              20.452933,
+              49.417336
+            ],
+            [
+              20.453414,
+              49.417426
+            ],
+            [
+              20.453589,
+              49.417456
+            ],
+            [
+              20.45351,
+              49.417562
+            ],
+            [
+              20.452974,
+              49.417424
+            ],
+            [
+              20.45286,
+              49.417449
+            ],
+            [
+              20.452222,
+              49.417747
+            ],
+            [
+              20.452127,
+              49.417798
+            ],
+            [
+              20.452065,
+              49.417838
+            ],
+            [
+              20.451841,
+              49.417754
+            ],
+            [
+              20.451533,
+              49.41763
+            ],
+            [
+              20.451312,
+              49.41754
+            ],
+            [
+              20.451326,
+              49.417592
+            ],
+            [
+              20.451248,
+              49.417588
+            ],
+            [
+              20.451087,
+              49.417554
+            ],
+            [
+              20.450921,
+              49.417548
+            ],
+            [
+              20.450733,
+              49.417592
+            ],
+            [
+              20.450259,
+              49.417667
+            ],
+            [
+              20.449966,
+              49.417693
+            ],
+            [
+              20.449698,
+              49.4177
+            ],
+            [
+              20.449427,
+              49.417763
+            ],
+            [
+              20.449179,
+              49.417937
+            ],
+            [
+              20.449116,
+              49.418079
+            ],
+            [
+              20.449097,
+              49.418257
+            ],
+            [
+              20.449068,
+              49.418435
+            ],
+            [
+              20.448947,
+              49.418574
+            ],
+            [
+              20.448767,
+              49.418651
+            ],
+            [
+              20.448494,
+              49.418723
+            ],
+            [
+              20.448161,
+              49.418771
+            ],
+            [
+              20.447971,
+              49.418852
+            ],
+            [
+              20.447788,
+              49.418929
+            ],
+            [
+              20.447548,
+              49.418971
+            ],
+            [
+              20.447303,
+              49.419016
+            ],
+            [
+              20.447029,
+              49.419066
+            ],
+            [
+              20.446828,
+              49.419112
+            ],
+            [
+              20.446589,
+              49.419096
+            ],
+            [
+              20.446351,
+              49.419063
+            ],
+            [
+              20.446119,
+              49.419093
+            ],
+            [
+              20.446093,
+              49.419096
+            ],
+            [
+              20.445937,
+              49.419084
+            ],
+            [
+              20.445795,
+              49.419087
+            ],
+            [
+              20.445621,
+              49.419068
+            ],
+            [
+              20.445404,
+              49.419028
+            ],
+            [
+              20.445205,
+              49.419019
+            ],
+            [
+              20.445023,
+              49.419007
+            ],
+            [
+              20.444701,
+              49.41895
+            ],
+            [
+              20.444387,
+              49.418882
+            ],
+            [
+              20.444218,
+              49.418855
+            ],
+            [
+              20.444022,
+              49.418874
+            ],
+            [
+              20.443829,
+              49.418883
+            ],
+            [
+              20.443751,
+              49.418841
+            ],
+            [
+              20.443711,
+              49.418777
+            ],
+            [
+              20.443652,
+              49.418724
+            ],
+            [
+              20.443497,
+              49.418668
+            ],
+            [
+              20.443422,
+              49.418562
+            ],
+            [
+              20.44333,
+              49.418529
+            ],
+            [
+              20.443218,
+              49.418501
+            ],
+            [
+              20.443167,
+              49.418431
+            ],
+            [
+              20.443135,
+              49.418354
+            ],
+            [
+              20.4431,
+              49.4183
+            ],
+            [
+              20.442995,
+              49.418304
+            ],
+            [
+              20.442941,
+              49.418257
+            ],
+            [
+              20.442966,
+              49.418203
+            ],
+            [
+              20.442915,
+              49.418173
+            ],
+            [
+              20.442775,
+              49.418194
+            ],
+            [
+              20.442711,
+              49.418149
+            ],
+            [
+              20.44266,
+              49.418075
+            ],
+            [
+              20.442515,
+              49.418074
+            ],
+            [
+              20.442494,
+              49.418009
+            ],
+            [
+              20.442488,
+              49.417932
+            ],
+            [
+              20.442434,
+              49.417861
+            ],
+            [
+              20.442333,
+              49.417883
+            ],
+            [
+              20.442182,
+              49.41796
+            ],
+            [
+              20.442059,
+              49.418016
+            ],
+            [
+              20.441909,
+              49.417992
+            ],
+            [
+              20.441775,
+              49.417934
+            ],
+            [
+              20.441783,
+              49.417876
+            ],
+            [
+              20.441729,
+              49.417814
+            ],
+            [
+              20.441622,
+              49.417821
+            ],
+            [
+              20.441437,
+              49.417852
+            ],
+            [
+              20.44112,
+              49.417958
+            ],
+            [
+              20.440766,
+              49.418082
+            ],
+            [
+              20.440581,
+              49.418145
+            ],
+            [
+              20.440515,
+              49.418093
+            ],
+            [
+              20.440363,
+              49.418073
+            ],
+            [
+              20.44035,
+              49.418033
+            ],
+            [
+              20.440604,
+              49.417895
+            ],
+            [
+              20.440595,
+              49.417864
+            ],
+            [
+              20.440488,
+              49.417862
+            ],
+            [
+              20.440332,
+              49.417885
+            ],
+            [
+              20.440262,
+              49.417866
+            ],
+            [
+              20.440243,
+              49.417828
+            ],
+            [
+              20.440262,
+              49.417786
+            ],
+            [
+              20.440259,
+              49.417726
+            ],
+            [
+              20.440323,
+              49.417703
+            ],
+            [
+              20.440483,
+              49.417657
+            ]
+          ]
+        ]
+      },
+      "geometry_source_url": "https://mapa-turystyczna.pl/route/mcs5",
+      "geometry_verified_at": "2026-11-29T00:00:00Z",
+      "distance_source_url": "https://mapa-turystyczna.pl/route/mcs5",
+      "distance_verified_at": "2026-11-29T00:00:00Z",
+      "elevation_gain_source_url": "https://mapa-turystyczna.pl/route/mcs5",
+      "elevation_gain_verified_at": "2026-11-29T00:00:00Z",
+      "time_source_url": "https://mapa-turystyczna.pl/route/mcs5",
+      "time_verified_at": "2026-11-29T00:00:00Z",
+      "i18n": {
+        "pl": {
+          "name": "Na Sokolicę od przeprawy przez Dunajec",
+          "description": "Trasa obejmuje przeprawę łodzią i podejście niebieskim szlakiem na skalisty wierzchołek w Pieninach.",
+          "notes": "Przeprawa jest sezonowa. Przed wyjściem sprawdź kursowanie łodzi i warunki powrotu."
+        },
+        "en": {
+          "name": "Sokolica from the Dunajec crossing",
+          "description": "The route includes the boat crossing and the blue trail up to the rocky summit in the Pieniny.",
+          "notes": "The ferry is seasonal. Check its operating times and plan your return before setting out."
+        },
+        "ua": {
+          "name": "На Соколицю від переправи через Дунаєць",
+          "description": "Маршрут охоплює переправу човном і підйом синьою стежкою на скелясту вершину в П’єнінах.",
+          "notes": "Переправа сезонна. Перед виходом перевірте розклад човнів і сплануйте повернення."
+        },
+        "zh": {
+          "name": "从杜纳耶茨河渡口登索科利察峰",
+          "description": "路线包括乘船过河，再沿蓝色标记的步道登上皮耶尼内山脉的岩石山顶。",
+          "notes": "渡船按季节运营。出发前请确认班次并安排返程。"
+        }
+      }
+    }
+  },
+  {
+    "kind": "poi",
+    "body": {
+      "peak_slug": "sokolica",
+      "trail_id": null,
+      "type_slug": "viewpoint",
+      "latitude": 49.417741,
+      "longitude": 20.440292,
+      "active": true,
+      "source_url": "https://malopolska.szlaki.pttk.pl/2070-pttk-malopolska-sokolica",
+      "last_verified_at": "2026-11-29T00:00:00Z",
+      "website_url": null,
+      "google_maps_url": null,
+      "i18n": {
+        "pl": {
+          "name": "Galeria widokowa na Sokolicy",
+          "description": "Ze skalnej galerii ponad Dunajcem widać zakola rzeki. Ostatni odcinek podejścia jest eksponowany i ma poręcze.",
+          "tips": "Sprawdź aktualne zasady wstępu Pienińskiego Parku Narodowego."
+        },
+        "en": {
+          "name": "Sokolica summit viewpoint",
+          "description": "The rock ledge overlooks the bends of the Dunajec. The exposed final approach has handrails.",
+          "tips": "Check the current admission rules of Pieniny National Park."
+        },
+        "ua": {
+          "name": "Оглядовий майданчик на Соколиці",
+          "description": "Зі скельного виступу видно вигини Дунайця. На відкритій ділянці біля вершини встановлено поручні.",
+          "tips": "Перевірте чинні правила відвідування П’єнінського національного парку."
+        },
+        "zh": {
+          "name": "索科利察峰观景台",
+          "description": "从岩石观景台可俯瞰杜纳耶茨河的河湾。接近山顶的临崖路段设有扶手。",
+          "tips": "请查看皮耶尼内国家公园最新的入园规定。"
+        }
+      }
+    }
+  }
+]

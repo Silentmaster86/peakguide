@@ -12,16 +12,16 @@ def transaction_body(key,name):
     assert lines[-1]=='commit;'
     return '\n'.join(line for line in lines if line not in ('begin;','commit;'))
 
-def generate():
+def generate(batch_keys=KEYS, transaction_note='all three packages', verification_note='8 rows: nonkgp-07 (2), nonkgp-08 (4), nonkgp-09 (2).'):
     files={}
-    for name,keys in [('apply.sql',KEYS),('rollback.sql',list(reversed(KEYS)))]:
-        files[name]='-- Owner only. Read README.md; this is ONE transaction for all three packages.\nbegin;\n'+'\n'.join(transaction_body(key,name)for key in keys)+'\ncommit;\n'
+    for name,keys in [('apply.sql',batch_keys),('rollback.sql',list(reversed(batch_keys)))]:
+        files[name]='-- Owner only. Read README.md; this is ONE transaction for '+transaction_note+'.\nbegin;\n'+'\n'.join(transaction_body(key,name)for key in keys)+'\ncommit;\n'
     queries=[]
-    for key in KEYS:
+    for key in batch_keys:
         text=(ROOT/'docs/catalogue'/key/'verify.sql').read_text(encoding='ascii')
         query=text[text.index('with manifest'):].strip().removesuffix(';')
         queries.append("select '"+key+"'::text batch_key, v.* from ("+query+") v")
-    files['verify.sql']='-- Read only: 8 rows: nonkgp-07 (2), nonkgp-08 (4), nonkgp-09 (2).\nselect * from (\n'+'\nunion all\n'.join(queries)+'\n) reviewed order by batch_key,peak_slug;\n'
+    files['verify.sql']='-- Read only: '+verification_note+'\nselect * from (\n'+'\nunion all\n'.join(queries)+'\n) reviewed order by batch_key,peak_slug;\n'
     return files
 
 def main():

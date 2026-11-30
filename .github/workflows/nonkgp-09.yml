@@ -8,6 +8,10 @@ on:
       - 'docs/catalogue/nonkgp-07-08/**'
       - 'docs/catalogue/nonkgp-07-09/**'
       - 'docs/catalogue/nonkgp-10/**'
+      - 'docs/catalogue/nonkgp-11/**'
+      - 'docs/catalogue/nonkgp-10-11/**'
+      - 'scripts/build_nonkgp_11.py'
+      - 'supabase/tests/nonkgp_11_test.py'
       - 'scripts/build_nonkgp_10.py'
       - 'supabase/tests/nonkgp_10_test.sql'
       - 'scripts/build_nonkgp_09.py'
@@ -47,3 +51,6 @@ jobs:
       - run: python scripts/build_nonkgp_10.py --check
       - run: createdb -U postgres nonkgp_10_test
       - run: psql -U postgres -d nonkgp_10_test -f supabase/tests/nonkgp_10_test.sql
+      - run: python scripts/build_nonkgp_11.py --check
+      - run: createdb -U postgres nonkgp_11_test
+      - run: python supabase/tests/nonkgp_11_test.py
