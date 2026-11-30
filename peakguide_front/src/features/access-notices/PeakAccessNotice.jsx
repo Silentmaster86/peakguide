@@ -17,18 +17,18 @@ export default function PeakAccessNotice({ peak, lang = 'pl' }) {
         <h2 id={headingId}>{text.title}</h2>
         <p>{text.body}</p>
         <dl className="peak-access-notice__dates">
-          <div>
+          {notice.published_at && <div>
             <dt>{labels.published}</dt>
             <dd><time dateTime={notice.published_at}>{verifiedDate(notice.published_at, lang)}</time></dd>
-          </div>
+          </div>}
           <div>
             <dt>{labels.reviewed}</dt>
             <dd><time dateTime={notice.reviewed_at}>{verifiedDate(notice.reviewed_at, lang)}</time></dd>
           </div>
         </dl>
         <div className="peak-access-notice__links">
-          <a href={notice.source_url} target="_blank" rel="noopener noreferrer">{labels.source}</a>
-          <a href={notice.manager_url} target="_blank" rel="noopener noreferrer">{labels.latest}</a>
+          <a href={notice.source_url} target="_blank" rel="noopener noreferrer">{text.sourceLabel || labels.source}</a>
+          <a href={notice.manager_url} target="_blank" rel="noopener noreferrer">{text.routeLabel || labels.latest}</a>
         </div>
       </div>
     </section>
