@@ -11,7 +11,7 @@ export default function Footer({ lang = 'pl' }) {
 				...styles.wrap,
 				...(isMobile ? styles.wrapMobile : null),
 			}}
-			aria-label='Footer'
+			aria-label={t.footerLabel}
 		>
 			<div style={styles.left}>
 				<div style={styles.brandRow}>
@@ -37,7 +37,7 @@ export default function Footer({ lang = 'pl' }) {
 					...styles.right,
 					...(isMobile ? styles.rightMobile : null),
 				}}
-				aria-label='Footer links'
+				aria-label={t.footerLinksLabel}
 			>
 				<NavLink to='/peaks' style={styles.footLink}>
 					{t.peaks}
@@ -63,6 +63,8 @@ function getLabels(lang) {
       peaks: 'Szczyty',
       ranges: 'Pasma',
       about: 'O projekcie',
+      footerLabel: 'Stopka',
+      footerLinksLabel: 'Linki w stopce',
     },
     en: {
       tagline: 'Your mountain guide',
@@ -70,6 +72,8 @@ function getLabels(lang) {
       peaks: 'Peaks',
       ranges: 'Ranges',
       about: 'About',
+      footerLabel: 'Footer',
+      footerLinksLabel: 'Footer links',
     },
     ua: {
       tagline: 'Твій путівник по горах',
@@ -77,6 +81,8 @@ function getLabels(lang) {
       peaks: 'Вершини',
       ranges: 'Хребти',
       about: 'Про проєкт',
+      footerLabel: 'Нижній колонтитул сайту',
+      footerLinksLabel: 'Посилання в нижньому колонтитулі',
     },
     zh: {
       tagline: '你的登山指南',
@@ -84,6 +90,8 @@ function getLabels(lang) {
       peaks: '山峰',
       ranges: '山脉',
       about: '关于',
+      footerLabel: '页脚',
+      footerLinksLabel: '页脚链接',
     },
   };
 

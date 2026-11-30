@@ -79,3 +79,14 @@ test('Back restores a scrolled anchor page after catalogue loading', async ({ pa
  await expect(page.locator('.featured-peak-card:not(.featured-peak-skeleton)').first()).toBeVisible();
  await expect.poll(async () => Math.abs((await page.evaluate(() => scrollY)) - before)).toBeLessThan(5);
 });
+
+const footerLabels={pl:['Stopka','Linki w stopce'],en:['Footer','Footer links'],ua:['Нижній колонтитул сайту','Посилання в нижньому колонтитулі'],zh:['页脚','页脚链接']};
+for(const lang of langs)test(`footer landmark and navigation are named in ${lang}`,async({page})=>{
+ await page.addInitScript(lang=>localStorage.setItem('peakguide_lang',lang),lang);
+ await page.goto('/');
+ const [footerName,linksName]=footerLabels[lang];
+ const footer=page.getByRole('contentinfo',{name:footerName,exact:true});
+ await expect(footer).toHaveCount(1);
+ await expect(footer.getByRole('navigation',{name:linksName,exact:true})).toHaveCount(1);
+ if(lang!=='en')await expect(page.getByRole('contentinfo',{name:'Footer',exact:true})).toHaveCount(0);
+});
