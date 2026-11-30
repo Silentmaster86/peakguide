@@ -8,10 +8,12 @@ Języki UI/danych: pl/en/ua/zh; poczta: pl/en/uk/zh. Chiński uproszczony.
 
 Na produkcji potwierdzono 60 profili, 11 444 próbki i co najmniej jeden profil przy każdym z 28 szczytów KGP. Sprawdzono geometrie wszystkich 60 tras oraz otwarcie i obsługę klawiaturą 27 nowych wykresów. [Raport produkcyjny](../catalogue/elevation-profiles/production-rollout-57.json)
 
-#58–#60 scalone. Przy ostatnim odczycie publicznym 30 listopada Ostrzyca i Sokolica nadal czekały na import. Pogoda dla Sokolicy korzystała już z lokalizacji pienińskiej i wysokości 747 m. W jednym oknie Supabase można kolejno wykonać dwa pakiety. Dla każdego uruchom `verify.sql` → `apply.sql` → `verify.sql`.
+## Supabase po #58–#60
 
-1. **Ostrzyca i Sokolica** — po imporcie dwa wiersze z obiema flagami `review_matches=true` i `package_applied=true`. [Pakiet 10–11](../catalogue/nonkgp-10-11/README.md)
-2. **Radunia** — wynik dla każdego z czterech języków ma zawierać `matches_review=true`. Karta szczytu ma komunikat o zasadach dostępu. Ślad między przełęczami oczekuje na potwierdzenie udostępnienia przy granicy rezerwatu. [Pakiet opisów i wynik porównania GPX](../catalogue/radunia-access/README.md)
+30 listopada 2026 właściciel przekazał końcowe wyniki obu zapytań weryfikacyjnych. Oba pakiety są wdrożone.
+
+- **Ostrzyca i Sokolica.** Dla `nonkgp-10` (Ostrzyca, Góry Kaczawskie) i `nonkgp-11` (Sokolica, Pieniny) potwierdzono po jednej trasie z geometrią i jednym POI. Oba rodzaje rekordów mają tłumaczenia `en`, `pl`, `ua` i `zh`. Oba wiersze zwróciły `review_matches=true` i `package_applied=true`. [Pakiet 10–11](../catalogue/nonkgp-10-11/README.md)
+- **Radunia.** Wszystkie cztery opisy szczytu zwróciły `matches_review=true` i informują o zakazie wejścia na wierzchołek. Publikacja GPX między przełęczami wciąż czeka na potwierdzenie przebiegu udostępnionego przy granicy rezerwatu. [Opisy i przegląd GPX](../catalogue/radunia-access/README.md)
 
 ## Bieżące przekazanie — #54 i SQL 07–09 zakończone
 
