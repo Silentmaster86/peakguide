@@ -1,6 +1,6 @@
 # PeakGuide — karta dla kolejnego agenta
 
-Stan: 29 listopada 2026. Repo: Silentmaster86/peakguide.
+Stan: 30 listopada 2026. Repo: Silentmaster86/peakguide.
 Produkcja: https://peak-guide.netlify.app/. React/Vite w `peakguide_front`, Supabase.
 Języki UI/danych: pl/en/ua/zh; poczta: pl/en/uk/zh. Chiński uproszczony.
 
@@ -8,7 +8,10 @@ Języki UI/danych: pl/en/ua/zh; poczta: pl/en/uk/zh. Chiński uproszczony.
 
 Na produkcji potwierdzono 60 profili, 11 444 próbki i co najmniej jeden profil przy każdym z 28 szczytów KGP. Sprawdzono geometrie wszystkich 60 tras oraz otwarcie i obsługę klawiaturą 27 nowych wykresów. [Raport produkcyjny](../catalogue/elevation-profiles/production-rollout-57.json)
 
-#58 scalony. Publiczna karta Ostrzycy nadal oczekuje na import. Kolejne okno obejmuje Ostrzycę i pienińską Sokolicę. Tożsamość rekordu 80 potwierdzają pasmo i wszystkie cztery opisy. Po potwierdzeniu obu wierszy przez właściciela pokrycie profili wzrośnie z 60 do 62. [Pakiet SQL 10–11](../catalogue/nonkgp-10-11/README.md) · [Uzasadnienie korekty Sokolicy](../catalogue/nonkgp-11/README.md). Kolejna do przeglądu pozostaje Radunia.
+#58–#60 scalone. Przy ostatnim odczycie publicznym 30 listopada Ostrzyca i Sokolica nadal czekały na import. Pogoda dla Sokolicy korzystała już z lokalizacji pienińskiej i wysokości 747 m. W jednym oknie Supabase można kolejno wykonać dwa pakiety. Dla każdego uruchom `verify.sql` → `apply.sql` → `verify.sql`.
+
+1. **Ostrzyca i Sokolica** — po imporcie dwa wiersze z obiema flagami `review_matches=true` i `package_applied=true`. [Pakiet 10–11](../catalogue/nonkgp-10-11/README.md)
+2. **Radunia** — wynik dla każdego z czterech języków ma zawierać `matches_review=true`. Karta szczytu ma komunikat o zasadach dostępu. Ślad między przełęczami oczekuje na potwierdzenie udostępnienia przy granicy rezerwatu. [Pakiet opisów i wynik porównania GPX](../catalogue/radunia-access/README.md)
 
 ## Bieżące przekazanie — #54 i SQL 07–09 zakończone
 
