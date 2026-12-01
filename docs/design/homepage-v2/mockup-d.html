@@ -1,0 +1,288 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PeakGuide — wariant D: Wędrówka na szczyt</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070d18;--s1:#0f1829;--s2:#16223a;--line:rgba(255,255,255,.09);--tx:#e8eef8;--mu:#93a3bd;--ac:#5eead4;--sun:#fbbf24}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--tx);overflow-x:hidden}a{color:inherit;text-decoration:none}
+nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:16px 5vw;transition:.4s}
+nav.solid{background:rgba(7,13,24,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{display:flex;gap:10px;align-items:center;font-weight:800;font-size:20px;letter-spacing:-.02em}
+.logo svg{width:38px;height:38px;overflow:visible}.logo .peak{fill:none;stroke:var(--ac);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:60;stroke-dashoffset:60;animation:draw 1.6s .2s cubic-bezier(.6,0,.2,1) forwards}
+.logo .sun{fill:var(--sun);transform:translateY(14px);opacity:0;animation:rise 1.2s 1.3s cubic-bezier(.2,.8,.2,1) forwards}
+.logo .word{opacity:0;animation:fu .7s 1s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes rise{to{transform:none;opacity:1}}
+.links{display:flex;gap:28px;font-size:14px;color:#cfd8e6}.links a{position:relative}.links a:after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--ac);transform:scaleX(0);transition:.3s;transform-origin:left}.links a:hover:after{transform:none}
+.nbtn{border:1px solid rgba(255,255,255,.25);padding:9px 18px;border-radius:999px;font-size:14px;transition:.3s}.nbtn:hover{background:var(--ac);color:#04111f;border-color:var(--ac)}
+/* HERO */
+.hero{position:relative;height:100vh;min-height:640px;overflow:hidden;background:var(--bg)}
+.hero .bg{position:absolute;inset:-8% 0 0;background:url(../../../peakguide_front/public/images/home/hero2.webp) center/cover;animation:zoom 18s ease-out both;will-change:transform}@keyframes zoom{from{scale:1.15}to{scale:1}}
+.hero .ov{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(7,13,24,.35) 0%,rgba(7,13,24,.2) 40%,var(--bg) 100%),linear-gradient(90deg,rgba(7,13,24,.85),transparent 65%)}
+.cloud{z-index:2}
+.stars{position:absolute;inset:0 0 40%}.stars i{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;animation:tw 3s infinite ease-in-out}
+@keyframes tw{50%{opacity:.2}}
+.sunH{position:absolute;left:62%;bottom:24%;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,#fde68a,#f59e0b 60%,transparent 70%);filter:blur(2px);animation:sunup 3s .4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes sunup{from{transform:translateY(120px);opacity:0}}
+.layer{position:absolute;left:-5%;width:110%;bottom:0;will-change:transform}
+.cloud{position:absolute;height:60px;border-radius:50%;background:rgba(255,255,255,.12);filter:blur(18px);animation:drift linear infinite}
+@keyframes drift{from{transform:translateX(-30vw)}to{transform:translateX(130vw)}}
+.fog{position:absolute;left:0;right:0;bottom:0;height:30%;background:linear-gradient(transparent,var(--bg));z-index:6}
+.hc{position:absolute;z-index:8;left:5vw;top:22%;max-width:720px}
+.kick{color:var(--ac);font-weight:700;letter-spacing:.22em;font-size:12px;text-transform:uppercase}
+h1{font-size:clamp(40px,5.6vw,80px);line-height:1;letter-spacing:-.035em;font-weight:800;margin:16px 0}
+h1 .w{display:inline-block;opacity:0;transform:translateY(40px) rotate(4deg);animation:word .8s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes word{to{opacity:1;transform:none}}
+h1 .g{background:linear-gradient(90deg,var(--ac),#93c5fd,var(--ac));background-size:200%;-webkit-background-clip:text;color:transparent;animation:word .8s cubic-bezier(.2,.8,.2,1) forwards,shine 6s linear infinite}
+@keyframes shine{to{background-position:200%}}
+.lead{font-size:18px;color:#c3cede;max-width:520px;line-height:1.55}
+.fu{opacity:0;animation:fu .9s cubic-bezier(.2,.7,.2,1) forwards}@keyframes fu{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.search{margin-top:28px;position:relative;max-width:560px}
+.search input{width:100%;padding:18px 130px 18px 52px;border-radius:16px;border:1px solid rgba(255,255,255,.18);background:rgba(15,24,41,.65);backdrop-filter:blur(14px);color:#fff;font:500 16px Inter;outline:none;transition:.3s}
+.search input:focus{border-color:var(--ac);box-shadow:0 0 0 4px rgba(94,234,212,.15)}
+.search svg.ic{position:absolute;z-index:2;left:18px;top:18px;width:20px;height:20px;stroke:#cbd5e1;fill:none;stroke-width:2}
+.search button{position:absolute;right:7px;top:7px;bottom:7px;padding:0 20px;border:0;border-radius:11px;background:var(--ac);color:#04111f;font:700 15px Inter;cursor:pointer;transition:.2s}.search button:active{transform:scale(.95)}
+.sugg{position:absolute;left:0;right:0;top:calc(100% + 8px);background:rgba(15,24,41,.97);border:1px solid var(--line);border-radius:14px;padding:6px;display:none;z-index:20}
+.search:focus-within .sugg{display:block;animation:fu .25s}
+.sugg div{display:flex;justify-content:space-between;padding:11px 13px;border-radius:9px;font-size:15px;cursor:pointer}.sugg div:hover{background:var(--s2)}.sugg b{color:var(--ac)}.sugg small{color:var(--mu)}
+.scrollhint{position:absolute;z-index:8;left:50%;bottom:26px;transform:translateX(-50%);color:var(--mu);font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-align:center}
+.scrollhint i{display:block;margin:10px auto 0;width:24px;height:40px;border:2px solid rgba(255,255,255,.35);border-radius:14px;position:relative}.scrollhint i:after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:sc 1.8s infinite}
+@keyframes sc{0%{opacity:0}40%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+/* SCROLLY */
+.scrolly{position:relative;height:320vh}
+.stick{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;grid-template-columns:340px 1fr;align-items:center;gap:2vw;padding:80px 5vw 30px}
+.stick .sky{position:absolute;inset:0;z-index:-1;transition:background .2s}.stick .sky:after{content:"";position:absolute;inset:0;background:url(../../../peakguide_front/public/images/home/hero2.webp) center/cover;opacity:.08}
+.panel h2{font-size:36px;letter-spacing:-.03em;font-weight:800;line-height:1.05}.panel p{color:var(--mu);margin:10px 0 24px}
+.alt{font-size:64px;font-weight:800;letter-spacing:-.04em;font-variant-numeric:tabular-nums}.alt small{font-size:22px;color:var(--mu);margin-left:6px}
+.meta{display:flex;gap:22px;color:var(--mu);font-size:14px;margin-top:6px}.meta b{color:var(--tx);display:block;font-size:20px}
+.steps{margin-top:26px;display:grid;gap:10px}.steps div{display:flex;gap:12px;align-items:center;font-size:15px;color:var(--mu);transition:.4s}
+.steps i{width:12px;height:12px;border-radius:50%;border:2px solid var(--mu);transition:.4s}.steps .on{color:var(--tx)}.steps .on i{background:var(--ac);border-color:var(--ac);box-shadow:0 0 12px var(--ac)}
+.map svg{width:100%;height:auto;max-height:78vh;overflow:visible}
+#trail{fill:none;stroke:var(--ac);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 6px rgba(94,234,212,.6))}
+#trailBg{fill:none;stroke:rgba(255,255,255,.18);stroke-width:2;stroke-dasharray:6 8}
+.cp circle{fill:var(--bg);stroke:var(--mu);stroke-width:2;transition:.4s}.cp text{fill:var(--mu);font:600 15px Inter;transition:.4s}.cp.on circle{fill:var(--ac);stroke:var(--ac)}.cp.on text{fill:#fff}
+#flag{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);transition:transform .6s cubic-bezier(.3,1.6,.5,1)}#flag.up{transform:none}
+#flag path{animation:wave 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:left}@keyframes wave{50%{transform:skewY(6deg) scaleX(.92)}}
+/* SECTIONS */
+section.s{padding:110px 5vw 0}.sh{display:flex;justify-content:space-between;align-items:end;margin-bottom:32px}.sh h2{font-size:40px;letter-spacing:-.03em;font-weight:800}.sh p{color:var(--mu);margin-top:8px}.sh a{color:var(--ac);font-weight:600}
+.rv{opacity:0;transform:translateY(40px);transition:1s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;perspective:1000px}
+.peak{position:relative;height:380px;border-radius:22px;overflow:hidden;background:var(--s1);transform-style:preserve-3d;transition:transform .15s ease-out,box-shadow .3s;cursor:pointer}
+.peak:focus-visible{outline:3px solid var(--ac);outline-offset:3px}.peak:hover{box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.peak .im{position:absolute;inset:-6%;background-size:cover;background-position:center;transition:transform .3s}
+.peak:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(7,13,24,.95))}
+.peak .glare{position:absolute;inset:0;z-index:3;pointer-events:none;background:radial-gradient(circle at var(--gx,50%) var(--gy,0%),rgba(255,255,255,.18),transparent 50%);opacity:0;transition:.3s}.peak:hover .glare{opacity:1}
+.peak .tx{position:absolute;z-index:2;left:22px;right:22px;bottom:20px;transform:translateZ(40px)}.peak small{color:var(--ac);font-weight:600;font-size:12px;letter-spacing:.1em;text-transform:uppercase}.peak h3{font-size:26px;margin:6px 0 4px}.peak .m{display:flex;justify-content:space-between;color:#cbd5e1;font-size:14px}
+.wx{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.wcard{background:var(--s1);border:1px solid var(--line);border-radius:20px;padding:22px;text-align:center;transition:.3s}.wcard:hover{transform:translateY(-6px);border-color:rgba(94,234,212,.35)}
+.wcard svg{width:84px;height:84px;margin:0 auto 10px;display:block;overflow:visible}.wcard b{font-size:26px;display:block}.wcard span{color:var(--mu);font-size:14px}
+.rays{transform-origin:50px 50px;animation:spin 12s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.cl{animation:float 4s ease-in-out infinite}@keyframes float{50%{transform:translateX(6px)}}
+.drop{animation:fall 1s linear infinite}@keyframes fall{from{transform:translateY(-6px);opacity:0}30%{opacity:1}to{transform:translateY(18px);opacity:0}}
+.flake{animation:snow 2.4s linear infinite}@keyframes snow{from{transform:translate(0,-6px);opacity:0}30%{opacity:1}to{transform:translate(4px,20px);opacity:0}}
+.wind{stroke-dasharray:60;animation:windd 2s ease-in-out infinite}@keyframes windd{from{stroke-dashoffset:60}50%{stroke-dashoffset:0}to{stroke-dashoffset:-60}}
+.bolt{animation:flash 3s infinite}@keyframes flash{0%,88%,100%{opacity:0}90%,94%{opacity:1}}
+.split{display:grid;grid-template-columns:1.3fr 1fr;gap:22px}
+.map2{position:relative;height:440px;border-radius:26px;overflow:hidden;background:url(../../../peakguide_front/public/images/home/map-teaser3.webp) center/cover;border:1px solid var(--line)}
+.map2:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,13,24,.75),transparent 55%)}
+.pin{position:absolute;z-index:2;width:16px;height:16px;border-radius:50%;background:var(--ac);animation:pulse 2.2s infinite}@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(94,234,212,.7)}to{box-shadow:0 0 0 18px rgba(94,234,212,0)}}
+.map2 .lab{position:absolute;z-index:3;left:26px;bottom:24px}.map2 h3{font-size:28px}
+.btn{display:inline-block;margin-top:12px;padding:12px 20px;border-radius:12px;background:var(--ac);color:#04111f;font-weight:700;border:0;font-size:15px;cursor:pointer;transition:.2s;font-family:Inter}.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(94,234,212,.3)}.btn:active{transform:scale(.96)}
+.card{position:relative;background:var(--s1);border:1px solid var(--line);border-radius:26px;padding:28px;overflow:hidden}
+.ringw{position:relative;width:200px;height:200px;margin:8px auto}
+.ringw svg{width:200px;height:200px;transform:rotate(-90deg)}.ringw circle{fill:none;stroke-width:14}.ringw .p{stroke:var(--ac);stroke-linecap:round;stroke-dasharray:503;stroke-dashoffset:503;transition:stroke-dashoffset 1.4s cubic-bezier(.2,.7,.2,1)}
+.ringw .c{position:absolute;inset:0;display:grid;place-items:center;text-align:center}.ringw strong{font-size:44px;display:block}.ringw span{color:var(--mu);font-size:13px}
+#bigflag{position:absolute;right:26px;top:24px;width:60px;height:80px;overflow:visible}
+#bigflag .pole{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0)}#bigflag .fl{transform-box:fill-box;transform-origin:left;transform:scaleX(0)}
+#bigflag.go .pole{animation:pole .5s cubic-bezier(.3,1.6,.5,1) forwards}#bigflag.go .fl{animation:fl .5s .35s forwards,wave 1.2s .9s ease-in-out infinite}
+@keyframes pole{to{transform:none}}@keyframes fl{to{transform:none}}
+.conf{position:absolute;width:8px;height:12px;border-radius:2px;pointer-events:none;animation:conf 1.2s cubic-bezier(.2,.7,.4,1) forwards}@keyframes conf{to{transform:translate(var(--dx),var(--dy)) rotate(var(--r));opacity:0}}
+.badges{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.badges span{padding:7px 12px;border-radius:999px;background:var(--s2);font-size:13px;transition:.4s}.badges .on{background:rgba(94,234,212,.15);color:var(--ac)}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}.chips button{border:1px solid var(--line);background:var(--s1);color:var(--tx);padding:10px 16px;border-radius:999px;font:500 14px Inter;cursor:pointer;transition:.25s}.chips button:hover{border-color:var(--ac)}.chips .on{background:var(--ac);color:#04111f;border-color:var(--ac)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.trail{background:var(--s1);border:1px solid var(--line);border-radius:22px;padding:24px;transition:.3s}.trail:hover{transform:translateY(-6px);border-color:rgba(94,234,212,.4)}
+.lvl{font-size:12px;font-weight:700;padding:5px 10px;border-radius:8px}.hard{background:rgba(239,68,68,.15);color:#fca5a5}.mid{background:rgba(245,158,11,.15);color:#fcd34d}
+.trail h4{font-size:20px;margin:14px 0}.trail .m{display:flex;gap:18px;color:var(--mu);font-size:14px}.trail svg{width:100%;height:64px;margin-top:16px}
+.trail .prof{fill:none;stroke:var(--ac);stroke-width:2.5;stroke-dasharray:400;stroke-dashoffset:400;transition:stroke-dashoffset 1.8s .2s cubic-bezier(.6,0,.2,1)}.trail .area{fill:rgba(94,234,212,.08);opacity:0;transition:opacity 1s 1.4s}
+.rv.in .prof{stroke-dashoffset:0}.rv.in .area{opacity:1}
+/* detail overlay (page transition) */
+.detail{position:fixed;inset:0;z-index:100;background:var(--bg);display:none;overflow:auto}.detail.open{display:block}
+.detail .dim{height:60vh;background-size:cover;background-position:center;position:relative}.detail .dim:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,var(--bg))}
+.detail .dc{padding:0 5vw;margin-top:-120px;position:relative;z-index:2}.detail h2{font-size:64px;letter-spacing:-.03em}.detail p{color:var(--mu);max-width:640px;line-height:1.6;margin-top:12px}
+.close{position:fixed;top:20px;right:20px;z-index:101;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(15,24,41,.8);color:#fff;font-size:22px;cursor:pointer}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.45s}
+footer{margin-top:120px;padding:40px 5vw;border-top:1px solid var(--line);color:var(--mu);font-size:14px}
+
+/* LIGHT THEME */
+.tgl{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--tx);cursor:pointer;display:grid;place-items:center;margin-right:10px;transition:.3s}.tgl:hover{border-color:var(--ac)}.tgl svg{width:20px;height:20px}
+.tgl .moon{display:none}[data-theme=light] .tgl .moon{display:block}[data-theme=light] .tgl .sunI{display:none}
+.navr{display:flex;align-items:center}
+html{transition:background .4s}body{transition:background .4s,color .4s}
+[data-theme=light]{--bg:#eef3f8;--s1:#ffffff;--s2:#e3ebf4;--line:rgba(15,23,42,.10);--tx:#0f172a;--mu:#53637a;--ac:#0f9f8f;--sun:#f59e0b}
+[data-theme=light] nav.solid{background:rgba(238,243,248,.85)}
+[data-theme=light] nav:not(.solid) .links,[data-theme=light] nav:not(.solid) .nbtn,[data-theme=light] nav:not(.solid) .tgl{color:#0f172a}
+[data-theme=light] .links{color:#334155}[data-theme=light] .nbtn{border-color:rgba(15,23,42,.25)}
+[data-theme=light] .hero .ov{background:linear-gradient(180deg,rgba(238,243,248,.25) 0%,rgba(238,243,248,.1) 45%,var(--bg) 100%),linear-gradient(90deg,rgba(238,243,248,.92),rgba(238,243,248,.55) 45%,transparent 70%)}
+[data-theme=light] .cloud{background:rgba(255,255,255,.45)}
+[data-theme=light] .fog{background:linear-gradient(transparent,var(--bg))}
+[data-theme=light] .lead{color:#334155}
+[data-theme=light] h1 .g{background-image:linear-gradient(90deg,#0f9f8f,#2563eb,#0f9f8f)}
+[data-theme=light] .search input{background:rgba(255,255,255,.85);color:#0f172a;border-color:rgba(15,23,42,.15);box-shadow:0 10px 30px rgba(15,23,42,.12)}
+[data-theme=light] .search input::placeholder{color:#64748b}[data-theme=light] .search svg.ic{stroke:#475569}
+[data-theme=light] .search button,[data-theme=light] .btn,[data-theme=light] .chips .on{color:#fff}
+[data-theme=light] .sugg{background:rgba(255,255,255,.98);box-shadow:0 20px 40px rgba(15,23,42,.15)}
+[data-theme=light] .scrollhint i{border-color:rgba(15,23,42,.35)}[data-theme=light] .scrollhint i:after{background:#0f172a}
+[data-theme=light] .stick .sky:after{opacity:.12}
+[data-theme=light] #mg stop:first-child{stop-color:#cbd8e8}[data-theme=light] #mg stop:last-child{stop-color:#93a6c0}
+[data-theme=light] #trailBg{stroke:rgba(15,23,42,.25)}[data-theme=light] #trail{filter:drop-shadow(0 0 4px rgba(15,159,143,.45))}
+[data-theme=light] .cp.on text{fill:#0f172a}[data-theme=light] #hiker circle:first-child{fill:#0f172a}
+[data-theme=light] .wcard,[data-theme=light] .trail,[data-theme=light] .card{box-shadow:0 10px 30px rgba(15,23,42,.07)}
+[data-theme=light] .wcard .snowc{fill:#cbd5e1}[data-theme=light] .flake{fill:#60a5fa}[data-theme=light] .wind{stroke:#64748b}
+[data-theme=light] .ringw circle:first-child{stroke:rgba(15,23,42,.08)}[data-theme=light] #bigflag .pole{fill:#475569}
+[data-theme=light] .hard{color:#b91c1c}[data-theme=light] .mid{color:#b45309}
+[data-theme=light] .trail .area{fill:rgba(15,159,143,.10)}
+[data-theme=light] .peak .tx,[data-theme=light] .map2 .lab{color:#fff}[data-theme=light] .peak small{color:#5eead4}
+@media(max-width:860px){[data-theme=light] .hero .ov{background:linear-gradient(180deg,rgba(238,243,248,.55) 0%,rgba(238,243,248,.82) 30%,rgba(238,243,248,.82) 60%,var(--bg) 100%)}}
+[data-theme=light] .close{background:rgba(255,255,255,.9);color:#0f172a}
+@media(max-width:860px){.links{display:none}.grid4,.grid3,.split{grid-template-columns:1fr}.wx{grid-template-columns:repeat(2,1fr)}.peak{height:300px}.sh{display:block}.sh h2{font-size:30px}section.s{padding-top:80px}
+.stick{grid-template-columns:1fr;align-content:start;padding-top:84px;gap:8px}.panel h2{font-size:26px}.panel p{display:none}.alt{font-size:44px}.steps{display:none}.search input{padding-right:20px}.search button{display:none}.hc{top:18%;right:5vw}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.fu,.rv,h1 .w,.logo .word{opacity:1;transform:none}.logo .peak{stroke-dashoffset:0}.logo .sun{opacity:1;transform:none}.trail .prof{stroke-dashoffset:0}}
+</style></head><body>
+<nav id="nav"><div class="logo"><svg viewBox="0 0 40 40"><circle class="sun" cx="27" cy="14" r="5"/><path class="peak" d="M3 34 L15 12 L21 22 L25 16 L37 34 Z"/></svg><span class="word">PeakGuide</span></div><div class="links"><a href="#trasa">Szczyty</a><a href="#trasa">Trasy</a><a href="#trasa">Pasma</a><a href="#mapa">Mapa</a><a href="#pogoda">Pogoda</a></div><div class="navr"><button class="tgl" id="tgl" aria-label="Przełącz motyw jasny/ciemny"><svg class="sunI" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><a class="nbtn">Zaloguj</a></div></nav>
+
+<header class="hero" id="hero">
+<div class="bg" data-par=".3"></div><div class="ov"></div>
+<div class="cloud" style="top:16%;width:420px;animation-duration:80s"></div><div class="cloud" style="top:34%;width:300px;animation-duration:110s;animation-delay:-50s"></div><div class="cloud" style="bottom:20%;width:620px;height:90px;animation-duration:90s;animation-delay:-25s;background:rgba(220,235,255,.10)"></div>
+<div class="fog"></div>
+<div class="hc">
+<div class="kick fu" style="animation-delay:.6s">Eksploruj · Zdobywaj · Odkrywaj</div>
+<h1 id="title"><span class="w">Twoja</span> <span class="w">następna</span> <span class="w g">górska</span> <span class="w g">przygoda</span> <span class="w">zaczyna</span> <span class="w">się</span> <span class="w">tutaj</span></h1>
+<p class="lead fu" style="animation-delay:1.3s">Szczyty, szlaki, pogoda i praktyczne informacje górskie — w jednym miejscu.</p>
+<div class="search fu" style="animation-delay:1.5s"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input placeholder="Szukaj szczytu, pasma lub trasy… (np. Ry)"><button>Szukaj</button>
+<div class="sugg"><div><span><b>Ry</b>sy</span><small>Tatry · 2499 m</small></div><div><span><b>Ry</b>sianka</span><small>Beskid Żywiecki · 1322 m</small></div><div><span>Szlak na <b>Ry</b>sy z Morskiego Oka</span><small>Trasa · 7 h 30 min</small></div></div></div>
+</div>
+<div class="scrollhint fu" style="animation-delay:2s">Przewiń i wejdź na Rysy<i></i></div>
+</header>
+
+<section class="scrolly" id="trasa"><div class="stick"><div class="sky" id="sky"></div>
+<div class="panel"><div class="kick">Wędrówka na szczyt</div><h2>Rysy z Morskiego Oka</h2><p>Przewijaj, aby przejść szlak krok po kroku.</p>
+<div class="alt"><span id="alt">1395</span><small>m n.p.m.</small></div>
+<div class="meta"><div><b id="dist">0.0 km</b>dystans</div><div><b id="time">0:00</b>czas</div></div>
+<div class="steps" id="steps"><div data-p="0"><i></i>Morskie Oko · 1395 m</div><div data-p=".3"><i></i>Czarny Staw · 1583 m</div><div data-p=".65"><i></i>Bula pod Rysami · 2054 m</div><div data-p=".98"><i></i>Rysy · 2499 m</div></div></div>
+<div class="map"><svg viewBox="0 0 1000 560">
+<defs><linearGradient id="mg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22324f"/><stop offset="1" stop-color="#0f1829"/></linearGradient></defs>
+<path fill="url(#mg)" d="M0 560 L0 470 L120 430 L220 380 L330 330 L420 300 L520 230 L600 190 L680 130 L760 70 L800 60 L860 110 L930 170 L1000 210 L1000 560Z"/>
+<path fill="#e5edf8" opacity=".5" d="M740 86 L760 70 L800 60 L830 84 L810 82 L790 96 L772 88 Z"/>
+<ellipse cx="110" cy="478" rx="80" ry="14" fill="#1e3a5f" stroke="rgba(94,234,212,.35)"/>
+<ellipse cx="300" cy="380" rx="44" ry="9" fill="#1e3a5f" stroke="rgba(94,234,212,.35)"/>
+<path id="trailBg" d="M100 470 C180 460 230 420 300 372 S380 330 430 318 S470 280 520 262 S560 220 600 214 S640 170 660 158 S700 120 720 112 S760 80 790 64"/>
+<path id="trail" d="M100 470 C180 460 230 420 300 372 S380 330 430 318 S470 280 520 262 S560 220 600 214 S640 170 660 158 S700 120 720 112 S760 80 790 64"/>
+<g class="cp" data-p="0"><circle cx="100" cy="470" r="9"/><text x="70" y="510">Morskie Oko</text></g>
+<g class="cp" data-p=".3"><circle cx="300" cy="372" r="9"/><text x="250" y="412">Czarny Staw</text></g>
+<g class="cp" data-p=".65"><circle cx="600" cy="214" r="9"/><text x="470" y="200">Bula pod Rysami</text></g>
+<g class="cp" data-p=".98"><circle cx="790" cy="64" r="9"/><text x="812" y="52">Rysy 2499</text></g>
+<g id="flag"><line x1="790" y1="64" x2="790" y2="10" stroke="#fff" stroke-width="3"/><path d="M790 12 L832 22 L790 34 Z" fill="#ef4444"/></g>
+<g id="hiker"><circle r="11" fill="#fff"/><circle r="5" fill="var(--ac)"/></g>
+</svg></div>
+</div></section>
+
+<section class="s rv"><div class="sh"><div><h2>Polecane szczyty</h2><p>Najedź kursorem — kliknij, aby zobaczyć płynne przejście do strony szczytu.</p></div><a>Wszystkie szczyty →</a></div>
+<div class="grid4">
+<div class="peak" tabindex="0" role="link" data-name="Rysy" data-sub="Polska · Tatry · 2499 m" data-img="../../../peakguide_front/public/images/destinations/poland_bg.webp"><div class="im" style="background-image:url(../../../peakguide_front/public/images/destinations/poland_bg.webp)"></div><div class="glare"></div><div class="tx"><small>Polska · Tatry</small><h3>Rysy</h3><div class="m"><span>2499 m</span><span>Szczegóły →</span></div></div></div>
+<div class="peak" tabindex="0" role="link" data-name="Kriváň" data-sub="Słowacja · Tatry Wysokie · 2494 m" data-img="../../../peakguide_front/public/images/destinations/slovakia_bg.webp"><div class="im" style="background-image:url(../../../peakguide_front/public/images/destinations/slovakia_bg.webp)"></div><div class="glare"></div><div class="tx"><small>Słowacja · Tatry Wysokie</small><h3>Kriváň</h3><div class="m"><span>2494 m</span><span>Szczegóły →</span></div></div></div>
+<div class="peak" tabindex="0" role="link" data-name="Howerla" data-sub="Ukraina · Czarnohora · 2061 m" data-img="../../../peakguide_front/public/images/destinations/ukraine_bg.webp"><div class="im" style="background-image:url(../../../peakguide_front/public/images/destinations/ukraine_bg.webp)"></div><div class="glare"></div><div class="tx"><small>Ukraina · Czarnohora</small><h3>Howerla</h3><div class="m"><span>2061 m</span><span>Szczegóły →</span></div></div></div>
+<div class="peak" tabindex="0" role="link" data-name="Guangming Ding" data-sub="Chiny · Huangshan · 1840 m" data-img="../../../peakguide_front/public/images/destinations/china_bg.webp"><div class="im" style="background-image:url(../../../peakguide_front/public/images/destinations/china_bg.webp)"></div><div class="glare"></div><div class="tx"><small>Chiny · Huangshan</small><h3>Guangming Ding</h3><div class="m"><span>1840 m</span><span>Szczegóły →</span></div></div></div>
+</div></section>
+
+<section class="s rv" id="pogoda"><div class="sh"><div><h2>Pogoda w górach</h2><p>Animowane ikony pokazują warunki jednym rzutem oka.</p></div><a>Pełna prognoza →</a></div>
+<div class="wx">
+<div class="wcard"><svg viewBox="0 0 100 100"><g class="rays" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"><line x1="50" y1="8" x2="50" y2="20"/><line x1="50" y1="80" x2="50" y2="92"/><line x1="8" y1="50" x2="20" y2="50"/><line x1="80" y1="50" x2="92" y2="50"/><line x1="20" y1="20" x2="28" y2="28"/><line x1="72" y1="72" x2="80" y2="80"/><line x1="20" y1="80" x2="28" y2="72"/><line x1="72" y1="28" x2="80" y2="20"/></g><circle cx="50" cy="50" r="18" fill="#fbbf24"/></svg><b>14°</b><span>Rysy · słonecznie</span></div>
+<div class="wcard"><svg viewBox="0 0 100 100"><circle cx="38" cy="40" r="14" fill="#fbbf24"/><g class="cl"><path d="M30 72 h44 a14 14 0 0 0 -4 -27 a20 20 0 0 0 -38 6 a11 11 0 0 0 -2 21z" fill="#cbd5e1"/></g></svg><b>9°</b><span>Śnieżka · zachmurzenie</span></div>
+<div class="wcard"><svg viewBox="0 0 100 100"><path d="M24 58 h50 a14 14 0 0 0 -4 -27 a20 20 0 0 0 -38 6 a11 11 0 0 0 -8 21z" fill="#94a3b8"/><g stroke="#60a5fa" stroke-width="4" stroke-linecap="round"><line class="drop" x1="36" y1="66" x2="33" y2="74"/><line class="drop" style="animation-delay:.3s" x1="52" y1="66" x2="49" y2="74"/><line class="drop" style="animation-delay:.6s" x1="68" y1="66" x2="65" y2="74"/></g></svg><b>6°</b><span>Babia Góra · deszcz</span></div>
+<div class="wcard"><svg viewBox="0 0 100 100"><path class="snowc" d="M24 58 h50 a14 14 0 0 0 -4 -27 a20 20 0 0 0 -38 6 a11 11 0 0 0 -8 21z" fill="#e2e8f0"/><g fill="#fff"><circle class="flake" cx="36" cy="70" r="3.5"/><circle class="flake" style="animation-delay:.8s" cx="52" cy="70" r="3.5"/><circle class="flake" style="animation-delay:1.6s" cx="68" cy="70" r="3.5"/></g></svg><b>−4°</b><span>Kriváň · śnieg</span></div>
+<div class="wcard"><svg viewBox="0 0 100 100"><path d="M24 54 h50 a14 14 0 0 0 -4 -27 a20 20 0 0 0 -38 6 a11 11 0 0 0 -8 21z" fill="#64748b"/><path class="bolt" d="M54 56 L44 74 H54 L48 92 L66 68 H56 L62 56Z" fill="#fde047"/><g stroke="#cbd5e1" stroke-width="3" fill="none" stroke-linecap="round"><path class="wind" d="M10 80 q20 -6 34 0"/></g></svg><b>3°</b><span>Howerla · burza</span></div>
+</div></section>
+
+<section class="s rv" id="mapa"><div class="split">
+<div class="map2"><i class="pin" style="left:38%;top:62%"></i><i class="pin" style="left:44%;top:55%;animation-delay:.6s"></i><i class="pin" style="left:57%;top:48%;animation-delay:1.2s"></i><i class="pin" style="left:30%;top:40%;animation-delay:.3s"></i>
+<div class="lab"><h3>Mapa wszystkich szczytów</h3><p style="color:#cbd5e1">88 punktów · filtruj po paśmie i trudności</p><a class="btn">Otwórz mapę →</a></div></div>
+<div class="card" id="kgp"><svg id="bigflag" viewBox="0 0 60 80"><rect class="pole" x="6" y="4" width="4" height="76" rx="2" fill="#e2e8f0"/><path class="fl" d="M10 6 L56 18 L10 32Z" fill="#ef4444"/></svg>
+<h3 style="font-size:24px">Moje zdobyte szczyty</h3><p style="color:var(--mu);margin-top:6px">Korona Gór Polski</p>
+<div class="ringw"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="80" stroke="rgba(255,255,255,.08)"/><circle class="p" id="ring" cx="100" cy="100" r="80"/></svg><div class="c"><div><strong id="cnt">0</strong><span>z 28 szczytów</span></div></div></div>
+<div class="badges" id="badges"><span class="on">✓ Rysy</span><span class="on">✓ Śnieżka</span><span class="on">✓ Babia Góra</span><span class="on">+4</span><span id="tarnica">Tarnica</span><span>Turbacz</span></div>
+<div style="text-align:center"><button class="btn" id="mark" style="margin-top:18px">Oznacz Tarnicę jako zdobytą</button></div></div>
+</div></section>
+
+<section class="s rv"><div class="sh"><div><h2>Znajdź trasę dla siebie</h2><p>Profile wysokości rysują się, gdy sekcja pojawia się na ekranie.</p></div><a>Wszystkie trasy →</a></div>
+<div class="chips"><button class="on">Wszystkie</button><button>Łatwe</button><button>Średnie</button><button>Trudne</button><button>Do 3 h</button><button>3–6 h</button><button>Ponad 6 h</button><button>Przewyższenie &lt; 800 m</button></div>
+<div class="grid3">
+<div class="trail"><span class="lvl hard">Trudna</span><h4>Rysy z Morskiego Oka</h4><div class="m"><span>7 h 30</span><span>↗ 1450 m</span><span>18 km</span></div><svg viewBox="0 0 300 64" preserveAspectRatio="none"><path class="area" d="M0 60 L40 56 L80 50 L120 42 L160 34 L200 20 L230 6 L260 22 L300 56 V64 H0Z"/><path class="prof" d="M0 60 L40 56 L80 50 L120 42 L160 34 L200 20 L230 6 L260 22 L300 56"/></svg></div>
+<div class="trail"><span class="lvl mid">Średnia</span><h4>Śnieżka z Karpacza</h4><div class="m"><span>4 h</span><span>↗ 900 m</span><span>12 km</span></div><svg viewBox="0 0 300 64" preserveAspectRatio="none"><path class="area" d="M0 58 L60 50 L110 38 L150 24 L180 10 L210 24 L260 46 L300 58 V64 H0Z"/><path class="prof" d="M0 58 L60 50 L110 38 L150 24 L180 10 L210 24 L260 46 L300 58"/></svg></div>
+<div class="trail"><span class="lvl mid">Średnia</span><h4>Babia Góra z Krowiarek</h4><div class="m"><span>3 h 30</span><span>↗ 700 m</span><span>9 km</span></div><svg viewBox="0 0 300 64" preserveAspectRatio="none"><path class="area" d="M0 56 L50 48 L100 34 L150 16 L170 8 L200 22 L250 44 L300 56 V64 H0Z"/><path class="prof" d="M0 56 L50 48 L100 34 L150 16 L170 8 L200 22 L250 44 L300 56"/></svg></div>
+</div></section>
+<footer>PeakGuide · makieta wariantu D „Wędrówka na szczyt” (styl A) · dane w trasach i pogodzie przykładowe</footer>
+
+<div class="detail" id="detail"><button class="close" id="close" aria-label="Zamknij">×</button><div class="dim" id="dim"></div><div class="dc"><small style="color:var(--ac);font-weight:700;letter-spacing:.1em;text-transform:uppercase" id="dsub"></small><h2 id="dname"></h2><p>Tak wyglądałoby płynne przejście z karty do strony szczytu (View Transitions API). Zdjęcie „wylatuje” z karty i staje się nagłówkiem strony, bez białego mignięcia.</p></div></div>
+
+<script>
+const root=document.documentElement; const qt=new URLSearchParams(location.search).get('theme'); root.dataset.theme=qt||localStorage.getItem('pg-theme')||'dark';
+const Q=new URLSearchParams(location.search), SHOT=Q.get('h'), reduce=matchMedia('(prefers-reduced-motion: reduce)').matches||!!SHOT;
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+// stars
+const st=$('#stars'); if(st) for(let i=0;i<90;i++){const s=document.createElement('i');s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';s.style.opacity=.3+Math.random()*.7;st.appendChild(s)}
+// title words stagger
+$$('#title .w').forEach((w,i)=>w.style.animationDelay=(.5+i*.09)+'s');
+// nav + parallax
+const nav=$('#nav'), par=$$('[data-par]');
+// scrolly
+const trail=$('#trail'), L=trail.getTotalLength(), hiker=$('#hiker'), flag=$('#flag'), sky=$('#sky'), scrolly=$('.scrolly');
+trail.style.strokeDasharray=L;
+const lerp=(a,b,t)=>a+(b-a)*t, mix=(c1,c2,t)=>`rgb(${c1.map((v,i)=>Math.round(lerp(v,c2[i],t))).join(',')})`;
+let lastP=0;
+function setP(p){
+  trail.style.strokeDashoffset=L*(1-p);
+  const pt=trail.getPointAtLength(L*p); hiker.setAttribute('transform',`translate(${pt.x},${pt.y})`);
+  $('#alt').textContent=Math.round(1395+(2499-1395)*Math.pow(p,1.15));
+  $('#dist').textContent=(9*p).toFixed(1).replace('.',',')+' km';
+  const m=Math.round(270*p); $('#time').textContent=Math.floor(m/60)+':'+String(m%60).padStart(2,'0');
+  $$('.cp,#steps div').forEach(el=>el.classList.toggle('on',p>=+el.dataset.p));
+  flag.classList.toggle('up',p>=.98);
+  lastP=p; const Lt=document.documentElement.dataset.theme==='light';
+  sky.style.background=Lt?`linear-gradient(180deg,${mix([226,234,244],[214,240,238],p)} 0%,${mix([238,243,248],[190,228,224],p)} 100%)`:`linear-gradient(180deg,${mix([7,13,24],[10,26,40],p)} 0%,${mix([15,24,41],[18,64,72],p)} 100%)`;
+}
+function onScroll(){
+  const y=scrollY; nav.classList.toggle('solid',y>60);
+  if(!reduce) par.forEach(el=>el.style.transform=`translateY(${y*el.dataset.par}px)`);
+  if(reduce) return;
+  const r=scrolly.getBoundingClientRect(); const p=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight))); setP(p);
+}
+addEventListener('scroll',onScroll,{passive:true}); onScroll();
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);if(e.target.querySelector('#kgp'))ringTo(7)}}),{threshold:.15});
+$$('.rv').forEach(el=>io.observe(el));
+// ring + counter
+let cur=0; function ringTo(n){$('#ring').style.strokeDashoffset=503*(1-n/28); const from=cur; cur=n; const t0=performance.now();
+ const step=t=>{const k=Math.min(1,(t-t0)/1200); $('#cnt').textContent=Math.round(from+(n-from)*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(step)}; requestAnimationFrame(step)}
+// mark summit: flag + confetti
+$('#mark').onclick=e=>{ if(cur>=8) return; const card=$('#kgp'), f=$('#bigflag'); f.classList.remove('go'); void f.offsetWidth; f.classList.add('go');
+ ringTo(8); $('#tarnica').classList.add('on'); $('#tarnica').textContent='✓ Tarnica'; e.target.textContent='Zdobyto! 8/28';
+ const cols=['#5eead4','#fbbf24','#ef4444','#93c5fd','#fff']; const b=e.target.getBoundingClientRect(), c=card.getBoundingClientRect();
+ for(let i=0;i<36;i++){const s=document.createElement('i');s.className='conf';s.style.left=(b.left-c.left+b.width/2)+'px';s.style.top=(b.top-c.top)+'px';s.style.background=cols[i%5];
+  s.style.setProperty('--dx',(Math.random()*320-160)+'px');s.style.setProperty('--dy',(-Math.random()*260-40)+'px');s.style.setProperty('--r',(Math.random()*720)+'deg');card.appendChild(s);setTimeout(()=>s.remove(),1300)}};
+// tilt cards
+const fine=matchMedia('(pointer:fine)').matches;
+$$('.peak').forEach(c=>{ if(fine&&!reduce){ c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+  c.style.transform=`rotateY(${(x-.5)*14}deg) rotateX(${(.5-y)*12}deg) translateY(-6px)`; c.querySelector('.im').style.transform=`translate(${(x-.5)*-18}px,${(y-.5)*-18}px) scale(1.06)`; c.style.setProperty('--gx',x*100+'%'); c.style.setProperty('--gy',y*100+'%')});
+  c.addEventListener('pointerleave',()=>{c.style.transform='';c.querySelector('.im').style.transform=''}); }
+ c.onclick=()=>openDetail(c); c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openDetail(c)}}; });
+// page transition
+const det=$('#detail'), dim=$('#dim'); let last;
+function vt(fn){document.startViewTransition&&!reduce?document.startViewTransition(fn):fn()}
+function openDetail(c){ last=c; const im=c.querySelector('.im'); im.style.viewTransitionName='peakimg';
+ vt(()=>{im.style.viewTransitionName=''; dim.style.backgroundImage=`url(${c.dataset.img})`; dim.style.viewTransitionName='peakimg'; $('#dname').textContent=c.dataset.name; $('#dsub').textContent=c.dataset.sub; det.classList.add('open'); document.body.style.overflow='hidden'}); }
+$('#close').onclick=()=>vt(()=>{dim.style.viewTransitionName=''; if(last) last.querySelector('.im').style.viewTransitionName='peakimg'; det.classList.remove('open'); document.body.style.overflow=''; setTimeout(()=>last&&(last.querySelector('.im').style.viewTransitionName=''),600)});
+$$('.chips button').forEach(b=>b.onclick=()=>{b.parentNode.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on')});
+$('#tgl').onclick=()=>{const t=root.dataset.theme==='light'?'dark':'light'; vt(()=>{root.dataset.theme=t; setP(lastP)}); localStorage.setItem('pg-theme',t)};
+// screenshot mode
+if(SHOT){ $('#hero').style.height=SHOT+'px'; scrolly.style.height=SHOT+'px'; $('.stick').style.height=SHOT+'px'; $('.stick').style.position='relative';
+ setP(+(Q.get('p')||.72)); $$('.rv').forEach(e=>e.classList.add('in')); ringTo(7); document.head.insertAdjacentHTML('beforeend','<style>*{animation-duration:0s!important;animation-delay:0s!important;transition:none!important}.cloud{display:none}</style>'); }
+else if(reduce){ setP(1); $$('.rv').forEach(e=>e.classList.add('in')); ringTo(7); }
+</script></body></html>
