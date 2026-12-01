@@ -66,7 +66,7 @@ section.s{padding:110px 5vw 0}.sh{display:flex;justify-content:space-between;ali
 .rv{opacity:0;transform:translateY(40px);transition:1s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
 .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;perspective:1000px}
 .peak{position:relative;height:380px;border-radius:22px;overflow:hidden;background:var(--s1);transform-style:preserve-3d;transition:transform .15s ease-out,box-shadow .3s;cursor:pointer}
-.peak:hover{box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.peak:focus-visible{outline:3px solid var(--ac);outline-offset:3px}.peak:hover{box-shadow:0 30px 60px rgba(0,0,0,.5)}
 .peak .im{position:absolute;inset:-6%;background-size:cover;background-position:center;transition:transform .3s}
 .peak:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(7,13,24,.95))}
 .peak .glare{position:absolute;inset:0;z-index:3;pointer-events:none;background:radial-gradient(circle at var(--gx,50%) var(--gy,0%),rgba(255,255,255,.18),transparent 50%);opacity:0;transition:.3s}.peak:hover .glare{opacity:1}
@@ -186,10 +186,10 @@ html{transition:background .4s}body{transition:background .4s,color .4s}
 
 <section class="s rv"><div class="sh"><div><h2>Polecane szczyty</h2><p>Najedź kursorem — kliknij, aby zobaczyć płynne przejście do strony szczytu.</p></div><a>Wszystkie szczyty →</a></div>
 <div class="grid4">
-<div class="peak" data-name="Rysy" data-sub="Polska · Tatry · 2499 m" data-img="../../../peakguide_front/public/images/destinations/poland_bg.webp"><div class="im" style="background-image:url(../../../peakguide_front/public/images/destinations/poland_bg.webp)"></div><div class="glare"></div><div class="tx"><small>Polska · Tatry</small><h3>Rysy</h3><div class="m"><span>2499 m</span><span>Szczegóły →</span></div></div></div>
-<div class="peak" data-name="Kriváň" data-sub="Słowacja · Tatry Wysokie · 2494 m" data-img="../../../peakguide_front/public/images/destinations/slovakia_bg.webp"><div class="im" style="background-image:url(../../../peakguide_front/public/images/destinations/slovakia_bg.webp)"></div><div class="glare"></div><div class="tx"><small>Słowacja · Tatry Wysokie</small><h3>Kriváň</h3><div class="m"><span>2494 m</span><span>Szczegóły →</span></div></div></div>
-<div class="peak" data-name="Howerla" data-sub="Ukraina · Czarnohora · 2061 m" data-img="../../../peakguide_front/public/images/destinations/ukraine_bg.webp"><div class="im" style="background-image:url(../../../peakguide_front/public/images/destinations/ukraine_bg.webp)"></div><div class="glare"></div><div class="tx"><small>Ukraina · Czarnohora</small><h3>Howerla</h3><div class="m"><span>2061 m</span><span>Szczegóły →</span></div></div></div>
-<div class="peak" data-name="Guangming Ding" data-sub="Chiny · Huangshan · 1840 m" data-img="../../../peakguide_front/public/images/destinations/china_bg.webp"><div class="im" style="background-image:url(../../../peakguide_front/public/images/destinations/china_bg.webp)"></div><div class="glare"></div><div class="tx"><small>Chiny · Huangshan</small><h3>Guangming Ding</h3><div class="m"><span>1840 m</span><span>Szczegóły →</span></div></div></div>
+<div class="peak" tabindex="0" role="link" data-name="Rysy" data-sub="Polska · Tatry · 2499 m" data-img="../../../peakguide_front/public/images/destinations/poland_bg.webp"><div class="im" style="background-image:url(../../../peakguide_front/public/images/destinations/poland_bg.webp)"></div><div class="glare"></div><div class="tx"><small>Polska · Tatry</small><h3>Rysy</h3><div class="m"><span>2499 m</span><span>Szczegóły →</span></div></div></div>
+<div class="peak" tabindex="0" role="link" data-name="Kriváň" data-sub="Słowacja · Tatry Wysokie · 2494 m" data-img="../../../peakguide_front/public/images/destinations/slovakia_bg.webp"><div class="im" style="background-image:url(../../../peakguide_front/public/images/destinations/slovakia_bg.webp)"></div><div class="glare"></div><div class="tx"><small>Słowacja · Tatry Wysokie</small><h3>Kriváň</h3><div class="m"><span>2494 m</span><span>Szczegóły →</span></div></div></div>
+<div class="peak" tabindex="0" role="link" data-name="Howerla" data-sub="Ukraina · Czarnohora · 2061 m" data-img="../../../peakguide_front/public/images/destinations/ukraine_bg.webp"><div class="im" style="background-image:url(../../../peakguide_front/public/images/destinations/ukraine_bg.webp)"></div><div class="glare"></div><div class="tx"><small>Ukraina · Czarnohora</small><h3>Howerla</h3><div class="m"><span>2061 m</span><span>Szczegóły →</span></div></div></div>
+<div class="peak" tabindex="0" role="link" data-name="Guangming Ding" data-sub="Chiny · Huangshan · 1840 m" data-img="../../../peakguide_front/public/images/destinations/china_bg.webp"><div class="im" style="background-image:url(../../../peakguide_front/public/images/destinations/china_bg.webp)"></div><div class="glare"></div><div class="tx"><small>Chiny · Huangshan</small><h3>Guangming Ding</h3><div class="m"><span>1840 m</span><span>Szczegóły →</span></div></div></div>
 </div></section>
 
 <section class="s rv" id="pogoda"><div class="sh"><div><h2>Pogoda w górach</h2><p>Animowane ikony pokazują warunki jednym rzutem oka.</p></div><a>Pełna prognoza →</a></div>
@@ -272,7 +272,7 @@ const fine=matchMedia('(pointer:fine)').matches;
 $$('.peak').forEach(c=>{ if(fine&&!reduce){ c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
   c.style.transform=`rotateY(${(x-.5)*14}deg) rotateX(${(.5-y)*12}deg) translateY(-6px)`; c.querySelector('.im').style.transform=`translate(${(x-.5)*-18}px,${(y-.5)*-18}px) scale(1.06)`; c.style.setProperty('--gx',x*100+'%'); c.style.setProperty('--gy',y*100+'%')});
   c.addEventListener('pointerleave',()=>{c.style.transform='';c.querySelector('.im').style.transform=''}); }
- c.onclick=()=>openDetail(c); });
+ c.onclick=()=>openDetail(c); c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openDetail(c)}}; });
 // page transition
 const det=$('#detail'), dim=$('#dim'); let last;
 function vt(fn){document.startViewTransition&&!reduce?document.startViewTransition(fn):fn()}
