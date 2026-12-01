@@ -251,7 +251,7 @@ function setP(p){
 function onScroll(){
   const y=scrollY; nav.classList.toggle('solid',y>60);
   if(!reduce) par.forEach(el=>el.style.transform=`translateY(${y*el.dataset.par}px)`);
-  if(SHOT) return;
+  if(reduce) return;
   const r=scrolly.getBoundingClientRect(); const p=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight))); setP(p);
 }
 addEventListener('scroll',onScroll,{passive:true}); onScroll();
