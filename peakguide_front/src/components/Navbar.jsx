@@ -1,3 +1,4 @@
+import './Navbar.css';
 import { useState } from 'react';
 import { accountLabels } from '../i18n/account';
 import { Link, NavLink, useLocation } from 'react-router-dom';
@@ -84,7 +85,12 @@ export default function Navbar({ lang = 'pl', uiLang, setUiLang }) {
 				}}
 			>
 				<NavLink to='/' style={styles.homeLink}>
-					<span style={styles.brandBadge}>⛰️</span>
+					<span style={styles.brandBadge}>
+						<svg className='pg-logo' viewBox='0 0 32 32' aria-hidden='true' focusable='false'>
+							<circle className='pg-logo-sun' cx='22' cy='12' r='4' />
+							<path className='pg-logo-peak' pathLength='1' d='M3 26 12 10l5 8 4-5 8 13Z' />
+						</svg>
+					</span>
 
 					<div style={styles.brandText}>
 						<div style={styles.brandTitle}>PeakGuide</div>
