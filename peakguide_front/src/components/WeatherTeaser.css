@@ -1,6 +1,18 @@
-.home-weather-teaser { display: flex; flex-direction: row; gap: 20px; padding: clamp(20px,4vw,42px); align-items: flex-start; }
-.home-weather-teaser > svg { width: 48px; height: 48px; flex: 0 0 48px; color: var(--primary); }
-.home-weather-teaser h2 { margin: 0; font-size: clamp(1.4rem,3vw,2rem); }
-.home-weather-teaser p { color: var(--muted); max-width: 65ch; line-height: 1.7; }
-.home-weather-teaser a { display: inline-block; background: var(--primary); color: var(--on-primary); padding: 12px 18px; border-radius: 12px; font-weight: 750; text-decoration: none; }
-@media(max-width:400px) { .home-weather-teaser { flex-direction: column; } }
+.home-weather-teaser { --wt-ac: var(--ac, var(--primary)); --wt-s2: var(--s2, var(--surface-2)); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: clamp(20px, 4vw, 40px); padding: clamp(20px, 4vw, 42px); align-items: center; }
+.home-weather-teaser h2 { margin: 0; font-size: clamp(1.4rem, 3vw, 2rem); }
+.home-weather-teaser p { color: var(--mu, var(--muted)); max-width: 65ch; line-height: 1.7; }
+.home-weather-teaser a { display: inline-block; background: var(--wt-ac); color: var(--on-ac, var(--on-primary)); padding: 12px 18px; border-radius: 12px; font-weight: 750; text-decoration: none; transition: transform .2s; }
+.home-weather-teaser a:hover { transform: translateY(-2px); }
+.home-weather-teaser a:focus-visible { outline: 3px solid var(--wt-ac); outline-offset: 3px; }
+.home-weather-teaser-icons { display: grid; grid-template-columns: repeat(5, 72px); gap: 12px; }
+.home-weather-teaser-icons span { display: grid; place-items: center; aspect-ratio: 1; border-radius: 18px; background: var(--wt-s2); border: 1px solid var(--line, var(--border)); }
+.home-weather-teaser-icons svg { width: 48px; height: 48px; }
+@media (max-width: 860px) {
+  .home-weather-teaser { grid-template-columns: 1fr; }
+  .home-weather-teaser-icons { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+  .home-weather-teaser-icons svg { width: 70%; height: 70%; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .home-weather-teaser:hover .wx-anim * { animation-iteration-count: infinite; }
+}
+@media (prefers-reduced-motion: reduce) { .home-weather-teaser a { transition: none; } .home-weather-teaser a:hover { transform: none; } }
