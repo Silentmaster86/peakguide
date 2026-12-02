@@ -125,3 +125,7 @@ html[data-theme="dark"] .home-journey {
 }
 .home-journey--static { height: auto; }
 .home-journey--static .hj-stick { position: relative; height: auto; }
+/* Short screens (landscape phones): let the panel grow so the trail link is reachable when the section scrolls away. */
+@media (max-height: 560px) {
+  .hj-stick { height: auto; min-height: 100svh; overflow: visible; padding-top: 72px; }
+}

@@ -1,0 +1,6 @@
+.pg-logo { width: 26px; height: 26px; overflow: visible; }
+.pg-logo-peak { fill: none; stroke: var(--on-primary); stroke-width: 2.4; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 0; animation: pg-logo-draw 1.4s ease-out both; }
+.pg-logo-sun { fill: #fbbf24; animation: pg-logo-sun 1s ease-out 1s both; }
+@keyframes pg-logo-draw { from { stroke-dashoffset: 1; } }
+@keyframes pg-logo-sun { from { opacity: 0; transform: translateY(8px); } }
+@media (prefers-reduced-motion: reduce) { .pg-logo-peak, .pg-logo-sun { animation: none; } }
