@@ -60,6 +60,24 @@ describe('HomeSearch', () => {
 		expect(options[1]).toHaveAttribute('aria-selected', 'true');
 	});
 
+	it('keeps the selected suggestion when the results are rebuilt', () => {
+		const trails = [{ slug: 'ryn-trail', name: 'Ryn trail', peak_slug: 'ryn', peak_name: 'Ryn' }];
+		const ui = (list) => (
+			<MemoryRouter>
+				<HomeSearch lang='pl' peaks={list} trails={trails} />
+				<Routes><Route path='*' element={<Where />} /></Routes>
+			</MemoryRouter>
+		);
+		const { rerender } = render(ui([]));
+		const input = screen.getByRole('combobox');
+		fireEvent.change(input, { target: { value: 'ry' } });
+		fireEvent.keyDown(input, { key: 'ArrowDown' });
+		rerender(ui(peaks));
+		expect(screen.getByRole('option', { name: /Ryn trail/ })).toHaveAttribute('aria-selected', 'true');
+		fireEvent.submit(input.closest('form'));
+		expect(screen.getByTestId('where')).toHaveTextContent('/peaks/ryn?tab=trails&trail=ryn-trail');
+	});
+
 	it('submits the text to the peaks list without a selected suggestion', () => {
 		const input = setup('en');
 		fireEvent.change(input, { target: { value: 'zzz' } });

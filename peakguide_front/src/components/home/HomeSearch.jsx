@@ -20,11 +20,14 @@ export default function HomeSearch({ lang = 'pl', peaks = [], trails = [] }) {
 	const optionId = (index) => `${id}-option-${index}`;
 	const [query, setQuery] = useState('');
 	const [open, setOpen] = useState(false);
-	const [active, setActive] = useState(-1);
+	const [activeId, setActiveId] = useState(null);
 
 	const results = useMemo(() => searchCatalogue({ peaks, trails }, query, localeFor(lang)), [peaks, trails, query, lang]);
 	const hasQuery = query.trim().length >= MIN_QUERY;
 	const expanded = open && results.length > 0;
+	// Track the selection by id: results can be rebuilt (e.g. peaks loading after trails) under the same query.
+	const active = results.findIndex((item) => item.id === activeId);
+	const setActive = (index) => setActiveId(results[index]?.id ?? null);
 
 	useEffect(() => {
 		if (!expanded || active < 0) return;
@@ -50,12 +53,10 @@ export default function HomeSearch({ lang = 'pl', peaks = [], trails = [] }) {
 			event.preventDefault();
 			const step = event.key === 'ArrowDown' ? 1 : -1;
 			setOpen(true);
-			setActive((current) => {
-				const next = (expanded ? current : -1) + step;
-				if (next >= results.length) return -1;
-				if (next < -1) return results.length - 1;
-				return next;
-			});
+			const next = (expanded ? active : -1) + step;
+			if (next >= results.length) setActive(-1);
+			else if (next < -1) setActive(results.length - 1);
+			else setActive(next);
 		} else if (event.key === 'Escape') {
 			event.preventDefault();
 			if (open) {
