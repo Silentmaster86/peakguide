@@ -6,3 +6,7 @@ export function normalizeSearchText(value = '') {
     .replace(/[\u0300-\u036f]/g, '')
     .replace(/ł/g, 'l');
 }
+
+export const PEAK_SEARCH_ALIASES = {
+  'yr-wyddfa': ['snowdon'],
+};

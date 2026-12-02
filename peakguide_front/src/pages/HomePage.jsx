@@ -7,6 +7,7 @@ import WeatherTeaser from '../components/WeatherTeaser';
 import HikeJourney from '../features/home-journey/HikeJourney';
 import { JOURNEY_TRAIL_SLUG } from '../features/home-journey/journey';
 import Hero from '../components/home/Hero';
+import HomeSearch from '../components/home/HomeSearch';
 import QuickExplore from '../components/home/QuickExplore';
 import ExploreCountries from '../components/home/ExploreCountries';
 import FeaturedPeaks from '../components/home/FeaturedPeaks';
@@ -65,6 +66,7 @@ export default function HomePage({ lang = 'pl' }) {
 				peaksCount={peaksState.status === 'success' ? peaks.length : '—'}
 				trailsCount={trailsState.status === 'success' ? trails.length : '—'}
 				countriesCount={peaksState.status === 'success' ? countries.length : '—'}
+				search={<HomeSearch lang={lang} peaks={peaks} trails={trails} />}
 			/>
 
 			<div className='home-reveal'><QuickExplore t={t} /></div>

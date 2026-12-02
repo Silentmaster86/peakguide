@@ -4,16 +4,12 @@ import { useSearchParams } from 'react-router-dom';
 import PageSEO from '../seo/PageSEO';
 import { fetchCountries, fetchPeaks, fetchRanges } from '../api/peakguide';
 import { useAsync } from '../hooks/useAsync';
-import { normalizeSearchText } from '../utils/search';
+import { normalizeSearchText, PEAK_SEARCH_ALIASES } from '../utils/search';
 import PeaksToolbar from '../components/PeaksToolbar';
 import PeakCard from '../components/PeakCard';
 import PeakCardSkeleton from '../components/PeakCardSkeleton';
 
 const UK_THREE_PEAKS_SLUGS = new Set(['ben-nevis', 'scafell-pike', 'yr-wyddfa']);
-
-const PEAK_SEARCH_ALIASES = {
-  'yr-wyddfa': ['snowdon'],
-};
 
 export default function PeaksPage({ lang }) {
   const [refreshKey, setRefreshKey] = useState(0);

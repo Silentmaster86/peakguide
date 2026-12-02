@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 
-export default function Hero({ t, peaksCount, trailsCount, countriesCount }) {
+export default function Hero({ t, peaksCount, trailsCount, countriesCount, search }) {
 	const ref = useRef(null);
 
 	useEffect(() => {
@@ -24,9 +24,11 @@ export default function Hero({ t, peaksCount, trailsCount, countriesCount }) {
 
 	return (
 		<section ref={ref} className='home-hero' aria-label='Welcome'>
-			<div className='home-hero-media' aria-hidden='true'><div className='home-hero-image' /></div>
-			<div className='home-hero-overlay' aria-hidden='true' />
-			<div className='home-hero-clouds' aria-hidden='true'><span /><span /><span /></div>
+			<div className='home-hero-bg' aria-hidden='true'>
+				<div className='home-hero-media'><div className='home-hero-image' /></div>
+				<div className='home-hero-overlay' />
+				<div className='home-hero-clouds'><span /><span /><span /></div>
+			</div>
 
 			<div className='home-hero-content'>
 				<div className='home-hero-kicker'>{t.kicker}</div>
@@ -38,6 +40,8 @@ export default function Hero({ t, peaksCount, trailsCount, countriesCount }) {
 				</h1>
 
 				<p className='home-hero-lead'>{t.subtitle}</p>
+
+				{search}
 
 				<div className='home-hero-actions'>
 					<Link to='/peaks' className='home-hero-cta home-hero-cta--primary'>
