@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 
-export default function Hero({ t, peaksCount, trailsCount, countriesCount }) {
+export default function Hero({ t, peaksCount, trailsCount, countriesCount, search }) {
 	const ref = useRef(null);
 
 	useEffect(() => {
@@ -38,6 +38,8 @@ export default function Hero({ t, peaksCount, trailsCount, countriesCount }) {
 				</h1>
 
 				<p className='home-hero-lead'>{t.subtitle}</p>
+
+				{search}
 
 				<div className='home-hero-actions'>
 					<Link to='/peaks' className='home-hero-cta home-hero-cta--primary'>
