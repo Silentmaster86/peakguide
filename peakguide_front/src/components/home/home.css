@@ -1355,10 +1355,13 @@ html[data-theme="dark"] .home-page {
 
 /* HERO */
 .home-hero {
-  position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: center;
+  position: relative; isolation: isolate; display: flex; align-items: center;
   min-height: calc(100svh - 96px); margin-top: 6px; border-radius: 28px;
   border: 1px solid var(--line); box-shadow: var(--shadow-soft); color: var(--hero-tx);
 }
+/* Background layers clip here, not on .home-hero, so search suggestions can extend below the hero. */
+.home-hero-bg { position: absolute; inset: 0; z-index: -1; overflow: hidden; border-radius: inherit; }
+.home-hero:has(.home-search-list:not([hidden])) { z-index: 2; }
 .home-hero-media { position: absolute; inset: -12% 0 0; z-index: -3; transform: translate3d(0, var(--hero-shift, 0), 0); will-change: transform; }
 .home-hero-image { position: absolute; inset: 0; background: var(--image-images-home-hero2) center / cover no-repeat; animation: home-hero-zoom 24s ease-out both; }
 .home-hero-overlay { position: absolute; inset: 0; z-index: -2; background: var(--hero-scrim), linear-gradient(0deg, color-mix(in srgb, var(--bg) 55%, transparent) 0%, transparent 40%); }

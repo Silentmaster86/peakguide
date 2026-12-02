@@ -24,9 +24,11 @@ export default function Hero({ t, peaksCount, trailsCount, countriesCount, searc
 
 	return (
 		<section ref={ref} className='home-hero' aria-label='Welcome'>
-			<div className='home-hero-media' aria-hidden='true'><div className='home-hero-image' /></div>
-			<div className='home-hero-overlay' aria-hidden='true' />
-			<div className='home-hero-clouds' aria-hidden='true'><span /><span /><span /></div>
+			<div className='home-hero-bg' aria-hidden='true'>
+				<div className='home-hero-media'><div className='home-hero-image' /></div>
+				<div className='home-hero-overlay' />
+				<div className='home-hero-clouds'><span /><span /><span /></div>
+			</div>
 
 			<div className='home-hero-content'>
 				<div className='home-hero-kicker'>{t.kicker}</div>
