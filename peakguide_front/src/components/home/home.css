@@ -1413,8 +1413,9 @@ html[data-theme="dark"] .home-page {
 .home-trail-profile path { fill: none; stroke: var(--ac); stroke-width: 2; vector-effect: non-scaling-stroke; stroke-dasharray: 1; stroke-dashoffset: 0; transition: stroke-dashoffset 1.6s ease-out .2s; }
 
 /* SECTION REVEAL */
-.home-reveal { transition: opacity .7s ease-out, transform .7s ease-out; }
-.home-reveal-ready .home-reveal:not(.is-visible) { opacity: 0; transform: translateY(28px); }
+/* Opacity only: moving the box would shift link targets while the page scrolls. */
+.home-reveal { transition: opacity .7s ease-out; }
+.home-reveal-ready .home-reveal:not(.is-visible) { opacity: 0; }
 .home-reveal-ready .home-reveal:not(.is-visible) .home-trail-profile path { stroke-dashoffset: 1; }
 
 @media (prefers-reduced-motion: reduce) {
