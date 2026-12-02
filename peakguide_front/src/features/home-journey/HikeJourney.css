@@ -1,0 +1,127 @@
+.home-journey {
+  --hj-bg: var(--bg, #eef3f8);
+  --hj-s1: var(--s1, #ffffff);
+  --hj-tx: var(--tx, #0f172a);
+  --hj-mu: var(--mu, #53637a);
+  --hj-ac: var(--ac, #0f9f8f);
+  --hj-line: var(--line, rgba(15, 23, 42, .10));
+  --hj-sky-a: #e2eaf4;
+  --hj-sky-b: #eef3f8;
+  --hj-dawn-a: #d6f0ee;
+  --hj-dawn-b: #bee4e0;
+  --hj-ridge-a: #cbd8e6;
+  --hj-ridge-b: #e3ebf4;
+  --hj-on-ac: #ffffff;
+  position: relative;
+  height: 280vh;
+  color: var(--hj-tx);
+}
+html[data-theme="dark"] .home-journey {
+  --hj-bg: var(--bg, #070d18);
+  --hj-s1: var(--s1, #0f1829);
+  --hj-tx: var(--tx, #e8eef8);
+  --hj-mu: var(--mu, #93a3bd);
+  --hj-ac: var(--ac, #5eead4);
+  --hj-line: var(--line, rgba(255, 255, 255, .09));
+  --hj-sky-a: #070d18;
+  --hj-sky-b: #0f1829;
+  --hj-dawn-a: #0a1a28;
+  --hj-dawn-b: #124048;
+  --hj-ridge-a: #22324f;
+  --hj-ridge-b: #0f1829;
+  --hj-on-ac: #04111f;
+}
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) .home-journey {
+    --hj-bg: var(--bg, #070d18);
+    --hj-s1: var(--s1, #0f1829);
+    --hj-tx: var(--tx, #e8eef8);
+    --hj-mu: var(--mu, #93a3bd);
+    --hj-ac: var(--ac, #5eead4);
+    --hj-line: var(--line, rgba(255, 255, 255, .09));
+    --hj-sky-a: #070d18;
+    --hj-sky-b: #0f1829;
+    --hj-dawn-a: #0a1a28;
+    --hj-dawn-b: #124048;
+    --hj-ridge-a: #22324f;
+    --hj-ridge-b: #0f1829;
+    --hj-on-ac: #04111f;
+  }
+}
+.hj-stick {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(300px, 420px) 1fr;
+  align-items: center;
+  gap: clamp(16px, 3vw, 40px);
+  padding: 88px 5vw 32px;
+  box-sizing: border-box;
+}
+.hj-sky, .hj-sky-dawn { position: absolute; inset: 0; pointer-events: none; }
+.hj-sky { background: linear-gradient(180deg, var(--hj-sky-a), var(--hj-sky-b)); }
+.hj-sky-dawn { background: linear-gradient(180deg, var(--hj-dawn-a), var(--hj-dawn-b)); will-change: opacity; }
+.hj-panel { position: relative; z-index: 1; min-width: 0; }
+.hj-eyebrow { margin: 0; color: var(--hj-ac); font-weight: 700; font-size: 12px; letter-spacing: .22em; text-transform: uppercase; }
+.hj-panel h2 { margin: 12px 0 8px; font-size: clamp(28px, 3.4vw, 44px); line-height: 1.08; letter-spacing: -.02em; color: var(--hj-tx); }
+.hj-hint { margin: 0; color: var(--hj-mu); line-height: 1.5; }
+.hj-alt { display: flex; align-items: baseline; gap: 8px; margin: 22px 0 10px; font-variant-numeric: tabular-nums; }
+.hj-alt span { font-size: clamp(48px, 6vw, 76px); font-weight: 800; letter-spacing: -.04em; line-height: 1; color: var(--hj-tx); }
+.hj-alt small { color: var(--hj-mu); font-size: 14px; }
+.hj-meta { display: flex; gap: 28px; margin: 0 0 18px; }
+.hj-meta div { display: flex; flex-direction: column-reverse; }
+.hj-meta dt { color: var(--hj-mu); font-size: 13px; }
+.hj-meta dd { margin: 0; font-size: 20px; font-weight: 700; }
+.hj-steps { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 10px; }
+.hj-steps li { display: flex; align-items: center; gap: 10px; color: var(--hj-tx); opacity: .5; transition: opacity .4s; }
+.hj-steps li.is-on { opacity: 1; }
+.hj-steps i { width: 12px; height: 12px; flex: 0 0 12px; border-radius: 50%; border: 2px solid var(--hj-ac); position: relative; }
+.hj-steps i::after { content: ""; position: absolute; inset: 1px; border-radius: 50%; background: var(--hj-ac); opacity: 0; transform: scale(.4); transition: opacity .4s, transform .4s; }
+.hj-steps li.is-on i::after { opacity: 1; transform: none; }
+.hj-cta { display: inline-flex; gap: 8px; align-items: center; padding: 12px 20px; border-radius: 12px; background: var(--hj-ac); color: var(--hj-on-ac); font-weight: 750; text-decoration: none; transition: transform .2s; }
+.hj-cta:hover { transform: translateY(-2px); }
+.hj-cta:focus-visible { outline: 3px solid var(--hj-tx); outline-offset: 3px; }
+.hj-map { position: relative; z-index: 1; min-width: 0; align-self: stretch; display: flex; align-items: center; }
+.hj-map svg { width: 100%; height: auto; max-height: 100%; overflow: visible; }
+.hj-ridge { fill: var(--hj-ridge-a); opacity: .9; }
+.hj-snow { fill: #e5edf8; opacity: .55; }
+.hj-lake { fill: color-mix(in srgb, var(--hj-ac) 22%, var(--hj-ridge-a)); stroke: color-mix(in srgb, var(--hj-ac) 45%, transparent); }
+.hj-trail-bg { fill: none; stroke: color-mix(in srgb, var(--hj-tx) 25%, transparent); stroke-width: 2; stroke-dasharray: 6 8; }
+.hj-trail { fill: none; stroke: var(--hj-ac); stroke-width: 4; stroke-linecap: round; filter: drop-shadow(0 0 6px color-mix(in srgb, var(--hj-ac) 60%, transparent)); }
+.hj-mark circle { stroke-width: 2; }
+.hj-mark-off { fill: var(--hj-bg); stroke: var(--hj-mu); }
+.hj-mark-on { transform-box: fill-box; transform-origin: center; fill: var(--hj-ac); stroke: var(--hj-ac); opacity: 0; transform: scale(.5); transition: opacity .4s, transform .4s; }
+.hj-mark.is-on .hj-mark-on { opacity: 1; transform: none; }
+.hj-flag { transform: scaleY(0); transform-origin: 0 0; transition: transform .6s cubic-bezier(.3, 1.6, .5, 1); }
+.hj-flag.is-up { transform: none; }
+.hj-flag line { stroke: var(--hj-tx); stroke-width: 3; }
+.hj-flag path { fill: #ef4444; transform-box: fill-box; transform-origin: left; }
+.hj-flag.is-up path { animation: hj-wave 1.2s ease-in-out infinite; }
+@keyframes hj-wave { 50% { transform: skewY(6deg) scaleX(.92); } }
+.hj-hiker circle:first-child { fill: var(--hj-tx); }
+.hj-hiker circle:last-child { fill: var(--hj-ac); }
+.hj-hiker { will-change: transform; }
+
+@media (max-width: 860px) {
+  .home-journey { height: 240vh; }
+  .hj-stick { grid-template-columns: 1fr; grid-template-rows: auto minmax(0, 1fr); align-items: start; gap: 8px; padding: 76px 5vw 16px; }
+  .hj-hint { display: none; }
+  .hj-alt { margin: 10px 0 6px; }
+  .hj-alt span { font-size: 44px; }
+  .hj-meta { margin-bottom: 10px; }
+  .hj-meta dd { font-size: 17px; }
+  .hj-steps { grid-template-columns: 1fr 1fr; gap: 6px 12px; margin-bottom: 12px; font-size: 14px; }
+  .hj-cta { padding: 10px 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-journey { height: auto; }
+  .hj-stick { position: relative; height: auto; min-height: 0; }
+  .hj-steps li, .hj-steps i::after, .hj-mark-on, .hj-flag, .hj-cta { transition: none; }
+  .hj-flag.is-up path { animation: none; }
+}
+.home-journey--static { height: auto; }
+.home-journey--static .hj-stick { position: relative; height: auto; }
