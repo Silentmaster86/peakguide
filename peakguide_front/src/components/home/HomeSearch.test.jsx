@@ -49,6 +49,17 @@ describe('HomeSearch', () => {
 		delete Element.prototype.scrollIntoView;
 	});
 
+	it('keeps the keyboard selection until the pointer actually moves', () => {
+		const input = setup();
+		fireEvent.change(input, { target: { value: 'ry' } });
+		fireEvent.keyDown(input, { key: 'ArrowDown' });
+		const options = screen.getAllByRole('option');
+		fireEvent.mouseEnter(options[1]);
+		expect(options[0]).toHaveAttribute('aria-selected', 'true');
+		fireEvent.mouseMove(options[1]);
+		expect(options[1]).toHaveAttribute('aria-selected', 'true');
+	});
+
 	it('submits the text to the peaks list without a selected suggestion', () => {
 		const input = setup('en');
 		fireEvent.change(input, { target: { value: 'zzz' } });

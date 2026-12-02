@@ -115,7 +115,7 @@ export default function HomeSearch({ lang = 'pl', peaks = [], trails = [] }) {
 										aria-selected={itemIndex === active}
 										className='home-search-option'
 										onMouseDown={(event) => event.preventDefault()}
-										onMouseEnter={() => setActive(itemIndex)}
+										onMouseMove={() => setActive(itemIndex)}
 										onClick={() => go(item.to)}
 									>
 										<strong>{item.label}</strong>
