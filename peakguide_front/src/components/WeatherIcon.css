@@ -1,18 +1,19 @@
+/* Animations stop within 5 s (WCAG 2.2.2); a container may replay them, e.g. on hover. */
 .wx-anim { --wx-sun: #f59e0b; --wx-cloud: #94a3b8; --wx-cloud-dark: #64748b; --wx-storm: #475569; --wx-drop: #2563eb; --wx-flake: #94a3b8; --wx-bolt: #eab308; overflow: visible; }
 html[data-theme="dark"] .wx-anim { --wx-sun: #fbbf24; --wx-cloud: #cbd5e1; --wx-cloud-dark: #94a3b8; --wx-storm: #64748b; --wx-drop: #60a5fa; --wx-flake: #ffffff; --wx-bolt: #fde047; }
 @media (prefers-color-scheme: dark) {
   html:not([data-theme]) .wx-anim { --wx-sun: #fbbf24; --wx-cloud: #cbd5e1; --wx-cloud-dark: #94a3b8; --wx-storm: #64748b; --wx-drop: #60a5fa; --wx-flake: #ffffff; --wx-bolt: #fde047; }
 }
 .wx-anim-sun { fill: var(--wx-sun); }
-.wx-anim-rays { stroke: var(--wx-sun); stroke-width: 5; stroke-linecap: round; transform-origin: 50px 50px; animation: wx-spin 12s linear infinite; }
+.wx-anim-rays { stroke: var(--wx-sun); stroke-width: 5; stroke-linecap: round; transform-origin: 50px 50px; animation: wx-spin 4.5s ease-in-out 1; }
 .wx-anim-cloud { fill: var(--wx-cloud); }
 .wx-anim-cloud--dark { fill: var(--wx-cloud-dark); }
 .wx-anim-cloud--storm { fill: var(--wx-storm); }
-.wx-anim-drift { animation: wx-drift 4s ease-in-out infinite; }
+.wx-anim-drift { animation: wx-drift 2.25s ease-in-out 2; }
 .wx-anim-drops { stroke: var(--wx-drop); stroke-width: 4; stroke-linecap: round; }
-.wx-anim-drop { animation: wx-fall 1s linear infinite; }
-.wx-anim-flake { fill: var(--wx-flake); animation: wx-snow 2.4s linear infinite; }
-.wx-anim-bolt { fill: var(--wx-bolt); animation: wx-flash 3s infinite; }
+.wx-anim-drop { animation: wx-fall 1s linear 4; }
+.wx-anim-flake { fill: var(--wx-flake); animation: wx-snow 2s linear 2; }
+.wx-anim-bolt { fill: var(--wx-bolt); animation: wx-flash 2.4s 2; }
 @keyframes wx-spin { to { transform: rotate(360deg); } }
 @keyframes wx-drift { 50% { transform: translateX(6px); } }
 @keyframes wx-fall { from { transform: translateY(-6px); opacity: 0; } 30% { opacity: 1; } to { transform: translateY(18px); opacity: 0; } }

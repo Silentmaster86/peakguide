@@ -99,7 +99,7 @@ html[data-theme="dark"] .home-journey {
 .hj-flag.is-up { transform: none; }
 .hj-flag line { stroke: var(--hj-tx); stroke-width: 3; }
 .hj-flag path { fill: #ef4444; transform-box: fill-box; transform-origin: left; }
-.hj-flag.is-up path { animation: hj-wave 1.2s ease-in-out infinite; }
+.hj-flag.is-up path { animation: hj-wave 1.2s ease-in-out 3; }
 @keyframes hj-wave { 50% { transform: skewY(6deg) scaleX(.92); } }
 .hj-hiker circle:first-child { fill: var(--hj-tx); }
 .hj-hiker circle:last-child { fill: var(--hj-ac); }

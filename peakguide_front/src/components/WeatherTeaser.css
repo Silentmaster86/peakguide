@@ -12,4 +12,7 @@
   .home-weather-teaser-icons { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
   .home-weather-teaser-icons svg { width: 70%; height: 70%; }
 }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .home-weather-teaser:hover .wx-anim * { animation-iteration-count: infinite; }
+}
 @media (prefers-reduced-motion: reduce) { .home-weather-teaser a { transition: none; } .home-weather-teaser a:hover { transform: none; } }
