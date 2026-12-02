@@ -1,6 +1,6 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import { MemoryRouter, Route, Routes, useLocation } from 'react-router-dom';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import HomeSearch from './HomeSearch';
 
 const peaks = [
@@ -35,6 +35,18 @@ describe('HomeSearch', () => {
 		expect(screen.getAllByRole('option')[0]).toHaveAttribute('aria-selected', 'true');
 		fireEvent.submit(input.closest('form'));
 		expect(screen.getByTestId('where')).toHaveTextContent('/peaks/rychlebske');
+	});
+
+	it('scrolls the keyboard-selected suggestion into view', () => {
+		const scrollIntoView = vi.fn();
+		Element.prototype.scrollIntoView = scrollIntoView;
+		const input = setup();
+		fireEvent.change(input, { target: { value: 'ry' } });
+		fireEvent.keyDown(input, { key: 'ArrowUp' });
+		const options = screen.getAllByRole('option');
+		expect(scrollIntoView).toHaveBeenCalledWith({ block: 'nearest' });
+		expect(scrollIntoView.mock.contexts.at(-1)).toBe(options.at(-1));
+		delete Element.prototype.scrollIntoView;
 	});
 
 	it('submits the text to the peaks list without a selected suggestion', () => {

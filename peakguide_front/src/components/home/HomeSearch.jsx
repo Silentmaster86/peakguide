@@ -1,4 +1,4 @@
-import { useId, useMemo, useState } from 'react';
+import { useEffect, useId, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { localeFor } from '../../utils/format';
 import { MIN_QUERY, searchCatalogue } from './homeSearch';
@@ -25,6 +25,11 @@ export default function HomeSearch({ lang = 'pl', peaks = [], trails = [] }) {
 	const results = useMemo(() => searchCatalogue({ peaks, trails }, query, localeFor(lang)), [peaks, trails, query, lang]);
 	const hasQuery = query.trim().length >= MIN_QUERY;
 	const expanded = open && results.length > 0;
+
+	useEffect(() => {
+		if (!expanded || active < 0) return;
+		document.getElementById(`${id}-option-${active}`)?.scrollIntoView?.({ block: 'nearest' });
+	}, [expanded, active, id]);
 
 	const go = (to) => {
 		setOpen(false);
