@@ -26,6 +26,18 @@ export default function QuickExplore({ t }) {
 			body: t.quickMapBody,
 			to: '/map',
 		},
+		{
+			icon: '☀',
+			title: t.quickWeather,
+			body: t.quickWeatherBody,
+			to: '/weather',
+		},
+		{
+			icon: '⚑',
+			title: t.quickTrailheads,
+			body: t.quickTrailheadsBody,
+			to: '/trailheads',
+		},
 	];
 
 	return (

@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://peak-guide.netlify.app/map</loc></url>
   <url><loc>https://peak-guide.netlify.app/weather</loc></url>
+  <url><loc>https://peak-guide.netlify.app/trailheads</loc></url>
   <url><loc>https://peak-guide.netlify.app/</loc></url>
   <url><loc>https://peak-guide.netlify.app/peaks</loc></url>
   <url><loc>https://peak-guide.netlify.app/ranges</loc></url>

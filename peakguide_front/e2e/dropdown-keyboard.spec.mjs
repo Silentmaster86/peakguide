@@ -3,13 +3,11 @@ const labels={pl:'Więcej',en:'More',ua:'Більше',zh:'更多'};
 test.beforeEach(async({page})=>{
  await page.route('https://test.supabase.co/**',route=>route.fulfill({json:[]}));
 });
-for(const lang of Object.keys(labels))test(`${lang}: arrow opening, disabled items, Tab and reverse Tab`,async({page})=>{
+for(const lang of Object.keys(labels))test(`${lang}: arrow opening, Home/End, Tab and reverse Tab`,async({page})=>{
  await page.addInitScript(lang=>localStorage.setItem('peakguide_lang',lang),lang);
  await page.goto('/');const trigger=page.locator('#main-nav').getByRole('button',{name:labels[lang],exact:true});
  await trigger.focus();await page.keyboard.press('ArrowUp');const menu=page.getByRole('menu',{name:labels[lang],exact:true});
- await expect(menu.getByRole('menuitem').last()).toBeFocused();await expect(menu.getByRole('menuitem').last()).toHaveAttribute('aria-disabled','true');
- const beforeSpace=await page.evaluate(()=>scrollY);await page.keyboard.press('Enter');await page.keyboard.press('Space');await expect(page).toHaveURL('/');await expect(menu).toBeVisible();
- await expect.poll(()=>page.evaluate(()=>scrollY)).toBe(beforeSpace);
+ await expect(menu.getByRole('menuitem').last()).toBeFocused();await expect(menu.getByRole('menuitem').last()).toHaveAttribute('href','/trailheads');
  await page.keyboard.press('Home');await expect(menu.getByRole('menuitem').first()).toBeFocused();
  await page.keyboard.press('Tab');await expect(menu).toHaveCount(0);await expect(trigger).toHaveAttribute('aria-expanded','false');await expect(trigger).not.toBeFocused();
  expect(await page.evaluate(()=>document.activeElement!==document.body)).toBe(true);

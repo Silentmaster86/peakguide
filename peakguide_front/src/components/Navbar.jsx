@@ -54,13 +54,7 @@ export default function Navbar({ lang = 'pl', uiLang, setUiLang }) {
 				]
 			: []),
 			
-		{
-			key: 'trailheads',
-			label: t.trailheads,
-			disabled: true,
-			pill: t.soon,
-			tip: t.soonTip,
-		},
+		{ key: 'trailheads', href: '/trailheads', label: t.trailheads },
 	];
 
 	return (
@@ -173,8 +167,6 @@ function getLabels(lang) {
       ranges: 'Pasma',
       routes: 'Trasy',
       trailheads: 'Punkty startowe',
-      soon: 'wkrótce',
-      soonTip: 'Ta sekcja będzie dostępna wkrótce.',
       more: 'Więcej',
       why: 'Dlaczego',
       how: 'Jak działa',
@@ -192,8 +184,6 @@ function getLabels(lang) {
   ranges: 'Ranges',
       routes: 'Trails',
       trailheads: 'Trailheads',
-      soon: 'soon',
-      soonTip: 'This section is coming soon.',
       more: 'More',
       why: 'Why',
       how: 'How it works',
@@ -211,8 +201,6 @@ function getLabels(lang) {
       ranges: 'Хребти',
       routes: 'Маршрути',
       trailheads: 'Стартові точки',
-      soon: 'скоро',
-      soonTip: 'Цей розділ скоро буде доступний.',
       more: 'Більше',
       why: 'Чому',
       how: 'Як працює',
@@ -230,8 +218,6 @@ function getLabels(lang) {
       ranges: '山脉',
       routes: '路线',
       trailheads: '起点',
-      soon: '即将',
-      soonTip: '该功能即将上线。',
       more: '更多',
       why: '为什么',
       how: '如何使用',
