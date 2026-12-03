@@ -1,6 +1,20 @@
 export const JOURNEY_TRAIL_SLUG = 'rysy-palenica-czerwony-wejscie';
 export const JOURNEY_PEAK_SLUG = 'rysy';
 
+// Reviewed ascents whose endpoints are the named summits.
+const summits = [
+  [JOURNEY_PEAK_SLUG, JOURNEY_TRAIL_SLUG],
+  ['snieznica', 'snieznica-gruszowiec-wejscie'],
+  ['leskowiec', 'leskowiec-rzyki-mydlarze-wejscie'],
+  ['sokolica', 'sokolica-przeprawa-dunajec-wejscie'],
+];
+
+export function chooseJourney(trails, draw) {
+  const available = summits.map(([peak, slug]) =>
+    trails.find(trail => trail.peak_slug === peak && trail.slug === slug)).filter(Boolean);
+  return available[Math.floor(draw * available.length)] ?? null;
+}
+
 // `at` is the share of the route distance in the reviewed Rysy profile
 // (Morskie Oko ≈ 7.3 km, Czarny Staw ≈ 9.4 km of 12.16 km).
 export const CHECKPOINTS = [
@@ -11,10 +25,6 @@ export const CHECKPOINTS = [
 ];
 
 export const SUMMIT_AT = 0.99;
-
-export function findJourneyTrail(trails) {
-  return Array.isArray(trails) ? trails.find((trail) => trail?.slug === JOURNEY_TRAIL_SLUG) || null : null;
-}
 
 export function progressFor(rect, viewportHeight, compact = false) {
   if (!rect) return 0;
