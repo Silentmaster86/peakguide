@@ -12,6 +12,8 @@ describe('trail filters', () => {
 
 	it('never matches a range filter when the value is missing or unknown', () => {
 		for (const value of [null, undefined, '', 0, 'abc']) expect(matchesTrailFilters({ time_min: value, elevation_gain_m: value }, { time: 'short' })).toBe(false);
+		for (const value of [null, undefined, '', -5, 'abc']) expect(matchesTrailFilters({ elevation_gain_m: value }, { gain: 'low' })).toBe(false);
+		expect(matchesTrailFilters({ elevation_gain_m: 0 }, { gain: 'low' })).toBe(true);
 		expect(matchesTrailFilters({ time_min: 100 }, { time: 'unknown' })).toBe(false);
 		expect(matchesTrailFilters({ difficulty: null }, {})).toBe(true);
 		expect(matchesTrailFilters({ difficulty: 'hard', time_min: 400 }, { difficulty: 'hard', time: 'long' })).toBe(true);

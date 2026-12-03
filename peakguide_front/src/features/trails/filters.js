@@ -2,21 +2,22 @@ export const DIFFICULTIES = ['easy', 'moderate', 'hard'];
 export const TIME_FILTERS = { short: (minutes) => minutes <= 180, medium: (minutes) => minutes > 180 && minutes <= 360, long: (minutes) => minutes > 360 };
 export const GAIN_FILTERS = { low: (gain) => gain < 500, medium: (gain) => gain >= 500 && gain < 1000, high: (gain) => gain >= 1000 };
 
-const positive = (value) => {
+// A duration of 0 min means "not recorded"; an elevation gain of 0 m is a real value.
+const measured = (value, min) => {
 	const number = Number(value);
-	return value !== null && value !== undefined && value !== '' && Number.isFinite(number) && number > 0 ? number : null;
+	return value !== null && value !== undefined && value !== '' && Number.isFinite(number) && number >= min ? number : null;
 };
 
-function matchesRange(tests, key, value) {
+function matchesRange(tests, key, value, min) {
 	if (!key) return true;
 	const test = tests[key];
-	const number = positive(value);
+	const number = measured(value, min);
 	// A trail without the value in the data never matches a range filter.
 	return Boolean(test) && number !== null && test(number);
 }
 
 export function matchesTrailFilters(trail, { difficulty, time, gain } = {}) {
-	return (!difficulty || trail.difficulty === difficulty) && matchesRange(TIME_FILTERS, time, trail.time_min) && matchesRange(GAIN_FILTERS, gain, trail.elevation_gain_m);
+	return (!difficulty || trail.difficulty === difficulty) && matchesRange(TIME_FILTERS, time, trail.time_min, 1) && matchesRange(GAIN_FILTERS, gain, trail.elevation_gain_m, 0);
 }
 
 const CHIPS = [
