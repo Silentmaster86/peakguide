@@ -39,13 +39,15 @@ export default function HomePage({ lang = 'pl' }) {
 	const [trailFilter, setTrailFilter] = useState('');
 	const trailChips = useMemo(() => trailFilterChips(trails), [trails]);
 	const activeTrailFilter = trailChips.some((chip) => chip.key === trailFilter) ? trailFilter : '';
-	const featuredSlugs = useMemo(
-		() => trails.filter((trail) => matchesTrailFilters(trail, chipFilters(activeTrailFilter))).slice(0, FEATURED_TRAILS).map((trail) => trail.slug),
+	const featuredIndexes = useMemo(
+		() => trails.flatMap((trail, index) => (matchesTrailFilters(trail, chipFilters(activeTrailFilter)) ? [index] : [])).slice(0, FEATURED_TRAILS),
 		[trails, activeTrailFilter],
 	);
+	const featuredSlugs = useMemo(() => featuredIndexes.map((index) => trails[index].slug), [featuredIndexes, trails]);
 	const profileSlugs = useMemo(() => [...featuredSlugs, JOURNEY_TRAIL_SLUG], [featuredSlugs]);
 	const enrichedTrails = useEnrichedTrails(lang, trails, profileSlugs);
-	const featuredTrails = useMemo(() => featuredSlugs.map((slug) => enrichedTrails.find((trail) => trail.slug === slug)).filter(Boolean), [featuredSlugs, enrichedTrails]);
+	// useEnrichedTrails keeps the order of `trails`; slugs repeat across peaks, so pick by index.
+	const featuredTrails = useMemo(() => featuredIndexes.map((index) => enrichedTrails[index]).filter(Boolean), [featuredIndexes, enrichedTrails]);
 
 	const countries = useMemo(() => {
 		const grouped = new Map();
