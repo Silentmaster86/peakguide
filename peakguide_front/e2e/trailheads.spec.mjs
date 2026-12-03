@@ -44,9 +44,13 @@ test('trailheads group trails by start point, attribute only matching access poi
  await expect(pyg.getByRole('link', { name: 'Open in Google Maps' })).toHaveAttribute('href', /query=53\.08,-4\.02/);
  await expect(cards.filter({ has: page.getByRole('heading', { name: 'Llanberis' }) }).locator('.trailhead-access')).toHaveCount(0);
  await expect(page.locator('.trailheads-map .leaflet-marker-icon')).toHaveCount(3);
+ const historyLength = await page.evaluate(() => history.length);
  await page.getByRole('combobox', { name: 'All countries' }).selectOption('wales');
  await expect(cards).toHaveCount(2);
+ await page.getByRole('searchbox', { name: /Search places/ }).fill('Snowdon');
+ await expect(cards).toHaveCount(2);
  await page.getByRole('searchbox', { name: /Search places/ }).fill('pyg');
+ expect(await page.evaluate(() => history.length)).toBe(historyLength);
  await expect(cards).toHaveCount(1);
  await pyg.getByRole('link', { name: 'Trail pyg' }).click();
  await expect(page).toHaveURL('/peaks/yr-wyddfa?tab=trails&trail=pyg');

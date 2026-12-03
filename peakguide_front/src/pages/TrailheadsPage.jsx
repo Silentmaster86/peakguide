@@ -5,7 +5,7 @@ import { fetchTrails } from '../api/peakguide';
 import { fetchMapFeatures } from '../api/mapFeatures';
 import { parseCoordinates } from '../utils/coordinates';
 import { formatDuration, localeFor } from '../utils/format';
-import { normalizeSearchText } from '../utils/search';
+import { normalizeSearchText, PEAK_SEARCH_ALIASES } from '../utils/search';
 import './trailheads.css';
 
 const TrailheadsMap = lazy(() => import('../features/map/TrailheadsMap'));
@@ -170,7 +170,7 @@ export default function TrailheadsPage({ lang }) {
 	const search = normalizeSearchText(query);
 	const visible = groups.filter((group) => {
 		const matchesCountry = !country || group.trails.some((trail) => trail.country_slug === country);
-		const values = [group.name, ...group.access.map((poi) => poi.name), ...group.trails.flatMap((trail) => [trail.name, trail.peak_name, trail.range_name, trail.country_name])];
+		const values = [group.name, ...group.access.map((poi) => poi.name), ...group.trails.flatMap((trail) => [trail.name, trail.peak_name, trail.range_name, trail.country_name, ...(PEAK_SEARCH_ALIASES[trail.peak_slug] || [])])];
 		return matchesCountry && (!search || values.some((value) => normalizeSearchText(value).includes(search)));
 	});
 	const number = (value) => Number(value).toLocaleString(localeFor(lang));
