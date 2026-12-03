@@ -16,8 +16,10 @@ export function findJourneyTrail(trails) {
   return Array.isArray(trails) ? trails.find((trail) => trail?.slug === JOURNEY_TRAIL_SLUG) || null : null;
 }
 
-export function progressFor(rect, viewportHeight) {
+export function progressFor(rect, viewportHeight, compact = false) {
   if (!rect) return 0;
+  // A compact card completes its climb as it moves into the upper viewport.
+  if (compact && viewportHeight > 0) return Math.min(1, Math.max(0, (0.85 - rect.top / viewportHeight) / 0.7));
   const span = rect.height - viewportHeight;
   if (span <= 0) return rect.top <= 0 ? 1 : 0;
   return Math.min(1, Math.max(0, -rect.top / span));

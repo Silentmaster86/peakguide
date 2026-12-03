@@ -3,7 +3,8 @@
    ========================================================= */
 
 .home-page {
-  width: 90%;
+  width: 100%;
+  max-width: 1440px;
   margin-inline: auto;
   padding-bottom: 80px;
 }
@@ -1014,7 +1015,6 @@ a.country-showcase-card:hover {
 
 @media (max-width: 600px) {
   .home-page {
-    width: 90%;
     padding-bottom: 24px;
   }
 
@@ -1402,6 +1402,14 @@ html[data-theme="dark"] .home-page {
   .home-hero-stat { min-width: 0; padding: 13px 10px; }
 }
 
+@media (min-width: 861px) {
+  .home-hero { min-height: clamp(410px, 55svh, 560px); }
+  .home-hero-content { width: min(940px, 100%); padding-block: 32px; }
+  .home-hero-title { font-size: clamp(40px, 4vw, 58px); }
+  .home-hero-actions, .home-hero-stats { margin-top: 20px; }
+  .home-hero-scroll { display: none; }
+}
+
 /* PEAK CARDS: 3D tilt and glare for fine pointers */
 .featured-peak-glare { position: absolute; inset: 0; z-index: 3; pointer-events: none; opacity: 0; background: radial-gradient(circle at var(--glare-x, 50%) var(--glare-y, 0%), rgba(255, 255, 255, .28), transparent 55%); transition: opacity .25s; }
 @media (pointer: fine) and (prefers-reduced-motion: no-preference) {
@@ -1412,19 +1420,19 @@ html[data-theme="dark"] .home-page {
 .featured-peak-card:focus-visible { outline: 3px solid var(--ac); outline-offset: 3px; }
 
 /* TRAIL PROFILES */
-.home-trail-profile { display: block; width: 100%; height: 56px; margin: 12px 0 4px; overflow: visible; }
-.home-trail-profile path { fill: none; stroke: var(--ac); stroke-width: 2; vector-effect: non-scaling-stroke; stroke-dasharray: 1; stroke-dashoffset: 0; transition: stroke-dashoffset 1.6s ease-out .2s; }
+.home-trail-profile { display: block; width: 100%; height: 56px; margin: 12px 0 4px; overflow: visible; clip-path: inset(-2px); transition: clip-path 1s ease-out; }
+.home-trail-profile path { fill: none; stroke: var(--ac); stroke-width: 2; vector-effect: non-scaling-stroke; stroke-linecap: round; }
 
 /* SECTION REVEAL */
 /* Opacity only: moving the box would shift link targets while the page scrolls. */
 .home-reveal { transition: opacity .7s ease-out; }
 .home-reveal-ready .home-reveal:not(.is-visible) { opacity: 0; }
-.home-reveal-ready .home-reveal:not(.is-visible) .home-trail-profile path { stroke-dashoffset: 1; }
+.home-reveal-ready .home-reveal:not(.is-visible) .home-trail-profile { clip-path: inset(-2px 100% -2px -2px); }
 
 @media (prefers-reduced-motion: reduce) {
   .home-hero-media { transform: none; }
   .home-hero-image, .home-hero-clouds span, .home-hero-kicker, .home-hero-word, .home-hero-lead, .home-hero-actions, .home-hero-stats, .home-hero-scroll, .home-hero-scroll::after { animation: none; }
-  .home-hero-cta, .home-reveal, .home-trail-profile path { transition: none; }
+  .home-hero-cta, .home-reveal, .home-trail-profile { transition: none; }
   .home-hero-cta:hover { transform: none; }
 }
 

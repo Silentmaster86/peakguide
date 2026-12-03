@@ -99,7 +99,7 @@ export default function App() {
 
 const layout = {
 	minHeight: '95vh',
-	padding: 14,
+	padding: 0,
 	background: 'transparent',
 	color: 'var(--text)',
 	fontFamily: 'system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif',
@@ -107,12 +107,12 @@ const layout = {
 };
 
 const page = {
-	width: '90vw',
+	width: '100%',
 	margin: '0 auto',
 	background: 'color-mix(in srgb, var(--menu-bg) 70%, transparent)',
 	border: 'none',
 	borderRadius: 22,
-	padding: 18, // extra space for box shadow
+	padding: 'clamp(12px, 2vw, 32px)', // extra space for box shadow
 	boxShadow: 'var(--shadow)',
 	display: 'flex',
 	flexDirection: 'column',

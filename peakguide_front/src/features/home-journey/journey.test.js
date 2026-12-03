@@ -14,6 +14,9 @@ describe('journey helpers', () => {
     expect(progressFor({ top: -1000, height: 3000 }, 1000)).toBe(0.5);
     expect(progressFor({ top: -5000, height: 3000 }, 1000)).toBe(1);
     expect(progressFor(null, 1000)).toBe(0);
+    expect(progressFor({ top: 850, height: 500 }, 1000, true)).toBe(0);
+    expect(progressFor({ top: 500, height: 500 }, 1000, true)).toBeCloseTo(0.5);
+    expect(progressFor({ top: 100, height: 500 }, 1000, true)).toBe(1);
   });
 
   it('uses the last reached checkpoint without interpolation', () => {
