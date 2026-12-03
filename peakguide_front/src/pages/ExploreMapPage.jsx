@@ -23,7 +23,7 @@ const copy = {
 
 const baseLayers = {
  standard: {url:'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',maxNativeZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'},
- satellite: {url:'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',maxNativeZoom:19,attribution:'Source: <a href="https://goto.arcgisonline.com/maps/World_Imagery">Esri</a>, Vantor, Earthstar Geographics, and the GIS User Community'},
+ satellite: {url:'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',maxNativeZoom:19,attribution:'Source: <a href="https://goto.arcgisonline.com/maps/World_Imagery">Esri</a>, Vantor, Earthstar Geographics, and the GIS User Community',labels:'https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}'},
  topo: {url:'https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',maxNativeZoom:19,attribution:'Sources: <a href="https://www.arcgis.com/home/item.html?id=30e5fe3149c34df1ba922e6f5bbf808f">Esri</a>, HERE, Garmin, Intermap, increment P Corp., GEBCO, USGS, FAO, NPS, NRCAN, GeoBase, IGN, Kadaster NL, Ordnance Survey, Esri Japan, METI, Esri China (Hong Kong), &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, and the GIS User Community'},
 };
 const layerLabels = {
@@ -112,7 +112,8 @@ export default function ExploreMapPage({lang='pl'}) {
    {tileError===layerKey&&<p role="alert">{t[12]} <button onClick={()=>{setTileError(null);setTiles(v=>v+1);}}>{t[8]}</button></p>}
    {(located.length>0||mapPoints.length>0)&&<><div ref={expandButton} className={`explore-map-canvas${expanded?' is-expanded':''}`} role={expanded?'dialog':'region'} aria-modal={expanded||undefined} aria-label={t[0]}>
     <MapContainer center={[49,20]} zoom={5} zoomAnimation={false} markerZoomAnimation={false} fadeAnimation={false} scrollWheelZoom={false} style={{height:'100%',width:'100%'}}>
-     <TileLayer key={layerKey} {...layer} maxZoom={22} eventHandlers={{tileerror:()=>setTileError(layerKey)}}/>
+     <TileLayer key={layerKey} url={layer.url} maxNativeZoom={layer.maxNativeZoom} attribution={layer.attribution} maxZoom={22} eventHandlers={{tileerror:()=>setTileError(layerKey)}}/>
+     {layer.labels&&<TileLayer key={`${layerKey}-labels`} url={layer.labels} maxNativeZoom={layer.maxNativeZoom} maxZoom={22} zIndex={2}/>}
      <FitResults peaks={mapPoints}/><MapViewport points={mapPoints.length?mapPoints:located} fitRequest={fitRequest} expanded={expanded} onPopupOpen={()=>setLayerPanelOpen(false)}/>{showPeaks&&<PeakPoints peaks={located} ui={ui}/>}<MapOverlays pois={mapPois} trails={mapTrails} sourceLabel={extra.source} ui={ui}/>
     </MapContainer>
     <MapTools open={layerPanelOpen} onOpen={setLayerPanelOpen} labels={ui} layerLabels={layers} baseLayer={baseLayer} onLayer={changeLayer} showPeaks={showPeaks} onPeaks={setShowPeaks} showPois={showPois} onPois={setShowPois} showTrails={showTrails} onTrails={setShowTrails} extra={extra} onFit={()=>setFitRequest(v=>v+1)} expanded={expanded} onExpand={()=>setExpanded(v=>!v)} poiKinds={[...new Set(mapPois.map(poiKind))]} hasRoutes={mapTrails.length>0}/>
