@@ -45,3 +45,22 @@ test('homepage map keeps the full-map link and hides an empty map', async ({ pag
  await page.locator('.map-teaser-button').click();
  await expect(page).toHaveURL('/map');
 });
+
+test('weather has the same separation as the map and its heading clears the navbar', async ({ page }) => {
+ await page.goto('/#weather');
+ const weather = page.locator('#weather');
+ const map = page.locator('#map');
+ await expect(weather).toBeInViewport();
+ const expectedGap = await map.evaluate(el => parseFloat(getComputedStyle(el).marginTop));
+ expect(expectedGap).toBeGreaterThanOrEqual(48);
+ await expect.poll(async () => {
+  const mapBox = await map.boundingBox();
+  const weatherBox = await weather.boundingBox();
+  return Math.round(weatherBox.y - mapBox.y - mapBox.height);
+ }).toBe(expectedGap);
+ await expect.poll(() => page.evaluate(() =>
+  document.querySelector('#weather h2').getBoundingClientRect().top >=
+  document.querySelector('#main-nav').getBoundingClientRect().bottom
+ )).toBe(true);
+ await expect(weather.getByRole('link')).toHaveAttribute('href', '/weather');
+});

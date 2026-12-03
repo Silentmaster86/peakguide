@@ -11,7 +11,7 @@ const skies=['clear','partly','rain','snow','thunder'];
 export default function WeatherTeaser({lang='pl'}) {
   const t=copy[lang]||copy.pl;
   return (
-    <section className="home-weather-teaser catalogue-card">
+    <section id="weather" className="home-weather-teaser catalogue-card">
       <div className="home-weather-teaser-copy"><h2>{t[0]}</h2><p>{t[1]}</p><Link to="/weather">{t[2]} <span aria-hidden="true">→</span></Link></div>
       <div className="home-weather-teaser-icons" aria-hidden="true">{skies.map((kind) => <span key={kind}><WeatherIcon kind={kind} animated/></span>)}</div>
     </section>
