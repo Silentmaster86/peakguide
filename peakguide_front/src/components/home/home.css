@@ -3,6 +3,7 @@
    ========================================================= */
 
 .home-page {
+  --home-map-section-gap: 76px;
   width: 100%;
   max-width: 1440px;
   margin-inline: auto;
@@ -709,7 +710,7 @@ a.country-showcase-card:hover {
 
   min-height: 410px;
 
-  margin-top: 76px;
+  margin-top: var(--home-map-section-gap);
 
   overflow: hidden;
 
@@ -1015,6 +1016,7 @@ a.country-showcase-card:hover {
 
 @media (max-width: 600px) {
   .home-page {
+    --home-map-section-gap: 54px;
     padding-bottom: 24px;
   }
 
@@ -1200,7 +1202,7 @@ a.country-showcase-card:hover {
   .map-teaser {
     min-height: 420px;
 
-    margin-top: 54px;
+    margin-top: var(--home-map-section-gap);
 
     border-radius: 20px;
 
