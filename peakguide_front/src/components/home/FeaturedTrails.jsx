@@ -4,8 +4,10 @@ import { loadProfile, profileMatches, reviewedProfile } from '../../features/ele
 import SectionHeading from './SectionHeading';
 import { getTrailName, profilePath } from './helpers';
 
-export default function FeaturedTrails({ t, trails }) {
+export default function FeaturedTrails({ t, trails, chips = [], activeChip = '', onChip, filterLabels }) {
 	const featuredTrails = trails.slice(0, 3);
+	const [param, value] = activeChip.split(':');
+	const allHref = activeChip ? `/trails?${new URLSearchParams({ [param]: value })}` : '/trails';
 
 	if (!featuredTrails.length) return null;
 
@@ -16,11 +18,22 @@ export default function FeaturedTrails({ t, trails }) {
 				title={t.trailsTitle}
 				subtitle={t.trailsSubtitle}
 				action={
-					<Link to='/trails' className='home-section-link'>
+					<Link to={allHref} className='home-section-link'>
 						{t.seeAllTrails} →
 					</Link>
 				}
 			/>
+
+			{chips.length > 1 && filterLabels && (
+				<div className='home-trail-chips' role='group' aria-label={filterLabels.group}>
+					<button type='button' aria-pressed={!activeChip} onClick={() => onChip('')}>{filterLabels.all}</button>
+					{chips.map((chip) => (
+						<button key={chip.key} type='button' aria-pressed={activeChip === chip.key} onClick={() => onChip(chip.key)}>
+							{filterLabels[chip.param][chip.value]}
+						</button>
+					))}
+				</div>
+			)}
 
 			<div className='home-trails-grid'>
 				{featuredTrails.map((trail) => (

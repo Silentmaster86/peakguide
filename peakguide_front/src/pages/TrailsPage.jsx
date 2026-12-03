@@ -5,6 +5,7 @@ import { fetchTrails } from '../api/peakguide';
 import { normalizeSearchText } from '../utils/search';
 
 import TrailCard from '../components/TrailCard';
+import { GAIN_FILTERS, matchesTrailFilters, TIME_FILTERS, trailFilterLabels } from '../features/trails/filters';
 
 const translations = {
   pl: {
@@ -77,6 +78,9 @@ export default function TrailsPage({ lang }) {
 	const query = searchParams.get('q') || '';
 	const country = searchParams.get('country') || '';
 	const difficulty = searchParams.get('difficulty') || '';
+	const time = searchParams.get('time') || '';
+	const gain = searchParams.get('gain') || '';
+	const f = trailFilterLabels(lang);
 
 	const [retryKey, setRetryKey] = useState(0);
 	const [trails, setTrails] = useState([]);
@@ -173,9 +177,7 @@ export default function TrailsPage({ lang }) {
 			);
 
 		const matchesCountry = !country || trail.country_slug === country;
-		const matchesDifficulty = !difficulty || trail.difficulty === difficulty;
-
-		return matchesSearch && matchesCountry && matchesDifficulty;
+		return matchesSearch && matchesCountry && matchesTrailFilters(trail, { difficulty, time, gain });
 	});
 
 	return (
@@ -254,14 +256,44 @@ export default function TrailsPage({ lang }) {
 						</option>
 					))}
 				</select>
+				{[['time', time, f.anyTime, TIME_FILTERS], ['gain', gain, f.anyGain, GAIN_FILTERS]].map(([name, selected, anyLabel, options]) => (
+					<select
+						key={name}
+						style={control}
+						aria-label={anyLabel} value={selected}
+						onChange={(e) => {
+							const value = e.target.value;
+
+							setSearchParams((params) => {
+								if (value) {
+									params.set(name, value);
+								} else {
+									params.delete(name);
+								}
+
+								return params;
+							});
+						}}
+					>
+						<option value=''>{anyLabel}</option>
+
+						{Object.keys(options).map((item) => (
+							<option key={item} value={item}>
+								{f[name][item]}
+							</option>
+						))}
+					</select>
+				))}
 			</div>
+
+			{(time || gain) && <p className='trails-filter-note'>{f.missingNote}</p>}
 
 			<div className='trails-results-bar'>
 				<span>
 					{t.results}: <strong>{filteredTrails.length}</strong>
 				</span>
 
-				{(query || country || difficulty) && (
+				{(query || country || difficulty || time || gain) && (
 					<button
 						type='button'
 						className='trails-clear-btn'
@@ -285,7 +317,7 @@ export default function TrailsPage({ lang }) {
 
 const toolbar = {
 	display: 'grid',
-	gridTemplateColumns: 'minmax(200px, 1fr) auto auto',
+	gridTemplateColumns: 'minmax(200px, 1fr) repeat(4, auto)',
 	gap: 10,
 	alignItems: 'center',
 	marginBottom: 18,

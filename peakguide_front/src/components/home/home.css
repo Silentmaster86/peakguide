@@ -1477,3 +1477,11 @@ html[data-theme="dark"] .map-teaser-canvas .leaflet-tile-pane { filter: brightne
 .map-teaser-canvas .leaflet-control-attribution { font-size: 10px; }
 @media (max-width: 900px) { .map-teaser { grid-template-columns: 1fr; } .map-teaser-content { padding: 24px 22px; } .map-teaser-canvas { height: 380px; border-radius: 20px; } }
 @media (prefers-reduced-motion: reduce) { .map-teaser-canvas .pg-map-pin { animation: none; } }
+
+.home-trail-chips { display: flex; gap: 8px; margin: 0 0 16px; padding: 2px; overflow-x: auto; scrollbar-width: none; }
+.home-trail-chips::-webkit-scrollbar { display: none; }
+.home-trail-chips button { flex: 0 0 auto; min-height: 38px; padding: 8px 15px; border: 1px solid var(--line); border-radius: 999px; background: var(--s1); color: var(--tx); font: inherit; font-size: 13px; font-weight: 650; cursor: pointer; transition: border-color .2s, background-color .2s, color .2s; }
+.home-trail-chips button:hover { border-color: var(--ac); }
+.home-trail-chips button:focus-visible { outline: 3px solid var(--ac); outline-offset: 2px; }
+.home-trail-chips button[aria-pressed='true'] { border-color: var(--ac); background: var(--ac); color: var(--on-ac); }
+@media (prefers-reduced-motion: reduce) { .home-trail-chips button { transition: none; } }
