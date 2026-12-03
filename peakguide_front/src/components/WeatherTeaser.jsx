@@ -20,7 +20,7 @@ function sessionDraw() {
   } catch { return Math.random(); }
 }
 
-export default function WeatherTeaser({ lang = 'pl', peaks = [] }) {
+export default function WeatherTeaser({ lang = 'pl', peaks = [], cataloguePending = false }) {
   const t = weatherPageText[lang], copy = homeWeatherText[lang];
   const [draw] = useState(sessionDraw);
   const choices = peaks.filter(p => Object.hasOwn(locations, p.slug)).sort((a,b) => a.slug.localeCompare(b.slug, 'en'));
@@ -41,7 +41,8 @@ export default function WeatherTeaser({ lang = 'pl', peaks = [] }) {
   const kind = point ? 'point' : 'peak';
   const value = point || peak?.slug || 'rysy';
   const load = useCallback(signal => fetchDailyWeather({ kind, value }, lang, signal), [kind, value, lang]);
-  const forecast = useWeatherResource(near ? [kind,value,lang,retry].join(':') : '', load);
+  const ready = near && (point || !cataloguePending);
+  const forecast = useWeatherResource(ready ? [kind,value,lang,retry].join(':') : '', load);
   function locate() {
     if (!navigator.geolocation) { setGeoStatus('failed'); return; }
     setGeoStatus('locating');
@@ -51,7 +52,7 @@ export default function WeatherTeaser({ lang = 'pl', peaks = [] }) {
     }, () => setGeoStatus('failed'), { timeout: 10000, maximumAge: 300000 });
   }
   return <section id="weather" ref={section} className="home-weather-teaser catalogue-card">
-    <header><h2>{t.title} · {point ? copy.area : peak?.peak_name || 'Rysy'}</h2>
+    <header><h2>{t.title}{(point || !cataloguePending) && <> · {point ? copy.area : peak?.peak_name || 'Rysy'}</>}</h2>
       <button type="button" disabled={geoStatus === 'locating'} onClick={locate}>{geoStatus === 'locating' ? copy.locating : copy.locate}</button>
     </header>
     {geoStatus === 'failed' && <p role="status">{copy.failed}</p>}
@@ -61,6 +62,6 @@ export default function WeatherTeaser({ lang = 'pl', peaks = [] }) {
       <ForecastDays days={forecast.data.days.slice(0,1)} zone={forecast.data.time_zone} lang={lang} t={t} compact/>
       <small>{t.timezone}: {forecast.data.time_zone} · <a href="https://open-meteo.com/">Open-Meteo</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small>
     </>}
-    <Link className="home-weather-link" to={'/weather?' + new URLSearchParams({ [kind]: value })}>{copy.full} →</Link>
+    <Link className="home-weather-link" to={cataloguePending && !point ? '/weather' : '/weather?' + new URLSearchParams({ [kind]: value })}>{copy.full} →</Link>
   </section>;
 }

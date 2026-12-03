@@ -88,7 +88,7 @@ export default function HomePage({ lang = 'pl' }) {
 			<PersonalSummits lang={lang} peaks={peaks} catalogueReady={peaksState.status === 'success'} />
 			<HikeJourney key={journeyTrail?.slug} lang={lang} trail={enrichedTrails.find(trail => journeyTrail && trail.peak_id === journeyTrail.peak_id && trail.slug === journeyTrail.slug)} />
 			<div className='home-reveal'><MapTeaser t={t} lang={lang} peaks={peaks} /></div>
-			<div className='home-reveal'><WeatherTeaser peaks={peaks} lang={lang} /></div>
+			<div className='home-reveal'><WeatherTeaser peaks={peaks} cataloguePending={['idle', 'loading'].includes(peaksState.status)} lang={lang} /></div>
 			<div className='home-reveal'><WhyPeakGuide t={t} /></div>
 			<div className='home-reveal'><HowItWorks t={t} /></div>
 			<div className='home-reveal'><Faq t={t} /></div>
