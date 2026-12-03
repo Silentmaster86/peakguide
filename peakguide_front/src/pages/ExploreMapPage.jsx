@@ -1,7 +1,5 @@
-import { useMemo, useState, useEffect, useRef, useCallback, useSyncExternalStore } from 'react';
-import { Link } from 'react-router-dom';
-import { MapContainer, TileLayer, Marker, Popup, useMap } from 'react-leaflet';
-import { latLngBounds } from 'leaflet';
+import { useMemo, useState, useEffect, useRef } from 'react';
+import { MapContainer, TileLayer, useMap } from 'react-leaflet';
 import 'leaflet/dist/leaflet.css';
 import { fetchPeaks } from '../api/peakguide';
 import { useAsync } from '../hooks/useAsync';
@@ -11,7 +9,8 @@ import PageSEO from '../seo/PageSEO';
 import {fetchMapFeatures,overlayPois,overlayTrails} from '../api/mapFeatures';
 import MapOverlays from '../components/MapOverlays';
 import MapTools,{MapViewport} from '../features/map/MapTools';
-import {mapIcon,clusterIcon,mapLabels,poiKind} from '../features/map/presentation';
+import {mapLabels,poiKind} from '../features/map/presentation';
+import PeakPoints from '../features/map/PeakPoints';
 import {catalogueLabels} from '../features/adminCatalogue/labels';
 import MapResultList from '../features/map/MapResultList';
 
@@ -46,47 +45,6 @@ function FitResults({ peaks }) {
   return ()=>cancelAnimationFrame(frame);
  }, [map, peaks]);
  return null;
-}
-
-function Points({ peaks, t, ui }) {
- const map = useMap();
- const subscribeToZoom=useCallback(notify=>{
-  map.on('zoomend',notify);
-  return()=>map.off('zoomend',notify);
- },[map]);
- // Also observes a fit that happened before this sibling subscribed to events.
- const zoom=useSyncExternalStore(subscribeToZoom,()=>map.getZoom());
- // Merge nearby projected points, including neighbors across grid boundaries.
- const groups = useMemo(()=>{
-  const clusters=[];
-  for (const peak of peaks) {
-   const point={...peak,pixel:map.project(peak.point,zoom)};
-   const matches=zoom>=13?[]:clusters.filter(group=>group.some(p=>p.pixel.distanceTo(point.pixel)<48));
-   const merged=[point,...matches.flat()];
-   for(const match of matches) clusters.splice(clusters.indexOf(match),1);
-   clusters.push(merged);
-  }
-  return clusters.map(items=>[items.map(p=>p.slug).sort().join('|'),items]);
- },[map,peaks,zoom]);
- function expandGroup(items) {
-  const currentZoom=map.getZoom();
-  const bounds=latLngBounds(items.map(p=>p.point));
-  const fitZoom=Math.min(map.getBoundsZoom(bounds,false,[70,70]),Math.max(14,currentZoom+2));
-  // A transitive group can span the whole viewport. Fitting the same bounds
-  // then makes no progress; always zoom further, without an intermediate zoom out.
-  const nextZoom=Math.min(map.getMaxZoom(),fitZoom<=currentZoom?currentZoom+2:fitZoom);
-  map.setView(bounds.getCenter(),nextZoom,{animate:false});
- }
- return groups.map(([key,items])=>{
-  const center=items.reduce((a,p)=>[a[0]+p.point[0]/items.length,a[1]+p.point[1]/items.length],[0,0]);
-  return <Marker key={key} position={center} icon={items.length>1?clusterIcon(items.length):mapIcon('peak')} title={items.length>1?`${t[15]} (${items.length})`:items[0].peak_name} alt={items.length>1?`${items.length}`:items[0].peak_name}>
-   <Popup className="pg-map-popup" maxWidth={240} minWidth={140} autoPanPaddingTopLeft={[12,165]} autoPanPaddingBottomRight={[12,48]}>
-    {items.length>1?<><button type="button" onClick={()=>expandGroup(items)}>{t[15]} ({items.length})</button><ul>{items.map(p=><li key={p.slug}><Link to={`/peaks/${p.slug}`}>{p.peak_name}</Link> · {p.elevation_m} m</li>)}</ul></>:<>
-     <span className="pg-popup-category">{ui.peak}</span><h3>{items[0].peak_name}</h3><p className="pg-popup-altitude">{items[0].elevation_m} m</p><p>{items[0].range_name}</p><Link className="pg-popup-link" to={`/peaks/${items[0].slug}`}>{ui.details}</Link>
-    </>}
-   </Popup>
-  </Marker>;
- });
 }
 
 export default function ExploreMapPage({lang='pl'}) {
@@ -155,7 +113,7 @@ export default function ExploreMapPage({lang='pl'}) {
    {(located.length>0||mapPoints.length>0)&&<><div ref={expandButton} className={`explore-map-canvas${expanded?' is-expanded':''}`} role={expanded?'dialog':'region'} aria-modal={expanded||undefined} aria-label={t[0]}>
     <MapContainer center={[49,20]} zoom={5} zoomAnimation={false} markerZoomAnimation={false} fadeAnimation={false} scrollWheelZoom={false} style={{height:'100%',width:'100%'}}>
      <TileLayer key={layerKey} {...layer} maxZoom={22} eventHandlers={{tileerror:()=>setTileError(layerKey)}}/>
-     <FitResults peaks={mapPoints}/><MapViewport points={mapPoints.length?mapPoints:located} fitRequest={fitRequest} expanded={expanded} onPopupOpen={()=>setLayerPanelOpen(false)}/>{showPeaks&&<Points peaks={located} t={t} ui={ui}/>}<MapOverlays pois={mapPois} trails={mapTrails} sourceLabel={extra.source} ui={ui}/>
+     <FitResults peaks={mapPoints}/><MapViewport points={mapPoints.length?mapPoints:located} fitRequest={fitRequest} expanded={expanded} onPopupOpen={()=>setLayerPanelOpen(false)}/>{showPeaks&&<PeakPoints peaks={located} ui={ui}/>}<MapOverlays pois={mapPois} trails={mapTrails} sourceLabel={extra.source} ui={ui}/>
     </MapContainer>
     <MapTools open={layerPanelOpen} onOpen={setLayerPanelOpen} labels={ui} layerLabels={layers} baseLayer={baseLayer} onLayer={changeLayer} showPeaks={showPeaks} onPeaks={setShowPeaks} showPois={showPois} onPois={setShowPois} showTrails={showTrails} onTrails={setShowTrails} extra={extra} onFit={()=>setFitRequest(v=>v+1)} expanded={expanded} onExpand={()=>setExpanded(v=>!v)} poiKinds={[...new Set(mapPois.map(poiKind))]} hasRoutes={mapTrails.length>0}/>
    </div><p className="pg-map-hint">{t[16]}{showTrails&&<> {extra.geometryHelp}</>}</p></>}

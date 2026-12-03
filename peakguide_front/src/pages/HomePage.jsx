@@ -75,7 +75,7 @@ export default function HomePage({ lang = 'pl' }) {
 			<div className='home-reveal'><Collections t={t} peaks={peaks} /></div>
 			<div className='home-reveal'><FeaturedTrails t={t} trails={enrichedTrails.slice(0, FEATURED_TRAILS)} /></div>
 			<HikeJourney lang={lang} trails={enrichedTrails} />
-			<div className='home-reveal'><MapTeaser t={t} /></div>
+			<div className='home-reveal'><MapTeaser t={t} lang={lang} peaks={peaks} /></div>
 			<div className='home-reveal'><WeatherTeaser lang={lang} /></div>
 			<div className='home-reveal'><WhyPeakGuide t={t} /></div>
 			<div className='home-reveal'><HowItWorks t={t} /></div>
