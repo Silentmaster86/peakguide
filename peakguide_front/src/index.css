@@ -464,6 +464,7 @@ a:focus-visible > .catalogue-card {
 .pg-map-route { filter: drop-shadow(0 0 1px white); }
 .pg-map-popup .leaflet-popup-content { min-width: 140px; max-width: min(240px,calc(100vw - 130px)); color: #152b28; }
 .pg-map-popup h3 { font-size: 20px; margin: 6px 0; }
+.pg-map-popup ul { max-height: min(180px, 35vh); margin: 8px 0 0; padding-left: 18px; overflow-y: auto; overscroll-behavior: contain; }
 .pg-map-popup .pg-popup-category { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: #456159; }
 .pg-map-popup .pg-popup-altitude { margin: 8px 0; font-size: 18px; font-weight: 800; color: #1c704d; }
 .pg-map-popup .pg-popup-link { display: inline-block; padding: 9px 12px; border-radius: 8px; background: #1c704d; color: #fff; text-decoration: none; font-weight: 700; }
