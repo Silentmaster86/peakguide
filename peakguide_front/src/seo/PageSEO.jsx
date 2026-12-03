@@ -1,9 +1,9 @@
 import { SEO, SITE_URL, SITE_NAME } from './SEO';
 const titles = {
-  pl: { weather: 'Prognoza pogody', map: 'Mapa szczytów', peaks: 'Szczyty', ranges: 'Pasma górskie', home: 'Twój przewodnik po górach', trails: 'Trasy', about: 'O PeakGuide' },
-  en: { weather: 'Weather forecast', map: 'Peak map', peaks: 'Peaks', ranges: 'Mountain ranges', home: 'Your mountain guide', trails: 'Trails', about: 'About PeakGuide' },
-  ua: { weather: 'Прогноз погоди', map: 'Мапа вершин', peaks: 'Вершини', ranges: 'Гірські хребти', home: 'Твій путівник по горах', trails: 'Маршрути', about: 'Про PeakGuide' },
-  zh: { weather: '天气预报', map: '山峰地图', peaks: '山峰', ranges: '山脉', home: '你的登山指南', trails: '路线', about: '关于 PeakGuide' },
+  pl: { trailheads: 'Punkty startowe', weather: 'Prognoza pogody', map: 'Mapa szczytów', peaks: 'Szczyty', ranges: 'Pasma górskie', home: 'Twój przewodnik po górach', trails: 'Trasy', about: 'O PeakGuide' },
+  en: { trailheads: 'Trailheads', weather: 'Weather forecast', map: 'Peak map', peaks: 'Peaks', ranges: 'Mountain ranges', home: 'Your mountain guide', trails: 'Trails', about: 'About PeakGuide' },
+  ua: { trailheads: 'Стартові точки', weather: 'Прогноз погоди', map: 'Мапа вершин', peaks: 'Вершини', ranges: 'Гірські хребти', home: 'Твій путівник по горах', trails: 'Маршрути', about: 'Про PeakGuide' },
+  zh: { trailheads: '起点', weather: '天气预报', map: '山峰地图', peaks: '山峰', ranges: '山脉', home: '你的登山指南', trails: '路线', about: '关于 PeakGuide' },
 };
 const descriptions = {
   pl: 'Odkrywaj szczyty, pasma i trasy. Sprawdzaj dostępne mapy, źródła i informacje praktyczne przed wyjściem w góry.',

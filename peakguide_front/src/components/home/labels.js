@@ -21,6 +21,10 @@ export function getLabels(lang) {
       quickRangesBody: 'Przeglądaj regiony',
       quickMap: 'Mapa',
       quickMapBody: 'Odkrywaj wizualnie',
+      quickWeather: 'Pogoda',
+      quickWeatherBody: 'Prognoza w górach',
+      quickTrailheads: 'Punkty startowe',
+      quickTrailheadsBody: 'Gdzie zacząć szlak',
 
       discoverEyebrow: 'Kierunki',
       countriesTitle: 'Odkrywaj według kraju',
@@ -148,6 +152,10 @@ export function getLabels(lang) {
       quickRangesBody: 'Browse regions',
       quickMap: 'Map',
       quickMapBody: 'Explore visually',
+      quickWeather: 'Weather',
+      quickWeatherBody: 'Mountain forecast',
+      quickTrailheads: 'Trailheads',
+      quickTrailheadsBody: 'Where to start',
 
       discoverEyebrow: 'Destinations',
       countriesTitle: 'Explore by country',
@@ -277,6 +285,10 @@ export function getLabels(lang) {
       quickRangesBody: 'Переглядай регіони',
       quickMap: 'Карта',
       quickMapBody: 'Досліджуй візуально',
+      quickWeather: 'Погода',
+      quickWeatherBody: 'Прогноз у горах',
+      quickTrailheads: 'Стартові точки',
+      quickTrailheadsBody: 'Звідки почати',
 
       discoverEyebrow: 'Напрямки',
       countriesTitle: 'Досліджуйте за країною',
@@ -403,6 +415,10 @@ export function getLabels(lang) {
       quickRangesBody: '浏览地区',
       quickMap: '地图',
       quickMapBody: '视觉探索',
+      quickWeather: '天气',
+      quickWeatherBody: '山区天气预报',
+      quickTrailheads: '起点',
+      quickTrailheadsBody: '从哪里出发',
 
       discoverEyebrow: '目的地',
       countriesTitle: '按国家探索',

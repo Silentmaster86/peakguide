@@ -12,6 +12,7 @@ const PeakDetailsPage = lazy(() => import('../pages/PeakDetailsPage'));
 const RangesPage = lazy(() => import('../pages/RangesPage'));
 const RangeDetailsPage = lazy(() => import('../pages/RangeDetailsPage'));
 const TrailsPage = lazy(() => import('../pages/TrailsPage'));
+const TrailheadsPage = lazy(() => import('../pages/TrailheadsPage'));
 
 import Footer from '../components/Footer';
 const AboutPage = lazy(() => import('../pages/AboutPage'));
@@ -63,6 +64,7 @@ export default function App() {
 							<Route path='/map' element={<ExploreMapPage lang={safeLang} />} />
 							<Route path='/weather' element={<WeatherPage lang={safeLang} />} />
 							<Route path='/trails' element={<TrailsPage lang={safeLang} />} />
+							<Route path='/trailheads' element={<TrailheadsPage lang={safeLang} />} />
 
 							<Route path='/ranges' element={<RangesPage lang={safeLang} />} />
 							<Route
