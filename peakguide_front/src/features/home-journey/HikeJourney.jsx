@@ -2,7 +2,7 @@ import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { loadProfile, profileMatches, reviewedProfile } from '../elevation/profile';
 import { formatDuration, localeFor } from '../../utils/format';
-import { CHECKPOINTS, JOURNEY_PEAK_SLUG, JOURNEY_TRAIL_SLUG, SUMMIT_AT, elevationAt, findJourneyTrail, isReached, progressFor } from './journey';
+import { CHECKPOINTS, JOURNEY_PEAK_SLUG, JOURNEY_TRAIL_SLUG, SUMMIT_AT, elevationAt, isReached, progressFor } from './journey';
 import { journeyText } from './text';
 import './HikeJourney.css';
 
@@ -23,16 +23,21 @@ function useReviewedProfile(trail) {
   return loaded.trail === trail ? loaded.data : null;
 }
 
-export default function HikeJourney({ lang = 'pl', trails = [] }) {
+export default function HikeJourney({ lang = 'pl', trail }) {
   const t = journeyText[lang] || journeyText.pl;
   const locale = localeFor(lang);
   const headingId = useId();
-  const trail = useMemo(() => findJourneyTrail(trails), [trails]);
+  const isRysy = !trail || trail.slug === JOURNEY_TRAIL_SLUG;
   const profile = useReviewedProfile(trail);
   const [reduced] = useState(reducedMotion);
   const [view, setView] = useState(() => ({ progress: reduced ? 1 : 0, length: 0, hiker: null, marks: null }));
   const sectionRef = useRef(null);
   const pathRef = useRef(null);
+
+  const routePoints = useMemo(() => isRysy ? CHECKPOINTS : [
+    { id: 'start', at: 0, elevation: null },
+    { id: 'summit', at: 1, elevation: trail?.peak_elevation_m ?? null },
+  ], [isRysy, trail?.peak_elevation_m]);
 
   useEffect(() => {
     const path = pathRef.current;
@@ -46,7 +51,7 @@ export default function HikeJourney({ lang = 'pl', trails = [] }) {
         progress,
         length,
         hiker: length ? point(progress) : null,
-        marks: prev.marks || (length ? CHECKPOINTS.map((c) => point(c.at)) : null),
+        marks: prev.marks || (length ? routePoints.map((c) => point(c.at)) : null),
       }));
     };
     const schedule = () => { if (!frame) frame = requestAnimationFrame(update); };
@@ -59,16 +64,16 @@ export default function HikeJourney({ lang = 'pl', trails = [] }) {
       window.removeEventListener('resize', schedule);
       cancelAnimationFrame(frame);
     };
-  }, [reduced]);
+  }, [reduced, routePoints]);
 
   const { progress, length, hiker, marks } = view;
-  const elevation = elevationAt(progress, profile);
-  const checkpoints = CHECKPOINTS.filter((c) => c.id !== 'start' || trail?.start_point_name);
-  const label = (c) => (c.id === 'start' ? trail.start_point_name : t.points[c.id]);
-  const title = trail && trail.name && trail.name !== trail.slug ? trail.name : t.fallbackTitle;
+  const elevation = profile || isRysy ? elevationAt(progress, profile) : progress === 1 ? trail?.peak_elevation_m ?? null : null;
+  const checkpoints = routePoints.filter((c) => c.id !== 'start' || trail?.start_point_name);
+  const label = (c) => (c.id === 'start' ? trail.start_point_name : c.id === 'summit' ? trail.end_point_name || trail.peak_name : t.points[c.id]);
+  const title = trail && trail.name && trail.name !== trail.slug ? trail.name : isRysy ? t.fallbackTitle : trail?.peak_name;
   const hasDistance = trail?.distance_km != null && Number.isFinite(Number(trail.distance_km));
   const duration = trail ? formatDuration(trail.time_min, lang) : '—';
-  const href = trail ? `/peaks/${JOURNEY_PEAK_SLUG}?tab=trails&trail=${JOURNEY_TRAIL_SLUG}` : `/peaks/${JOURNEY_PEAK_SLUG}`;
+  const href = trail ? `/peaks/${trail.peak_slug || JOURNEY_PEAK_SLUG}?tab=trails&trail=${trail.slug}` : `/peaks/${JOURNEY_PEAK_SLUG}`;
   const atSummit = progress >= SUMMIT_AT;
 
   return (
@@ -104,7 +109,7 @@ export default function HikeJourney({ lang = 'pl', trails = [] }) {
             <path className='hj-trail-bg' d={TRAIL_PATH} />
             <path className='hj-trail' d={TRAIL_PATH} ref={pathRef} style={length ? { strokeDasharray: length, strokeDashoffset: length * (1 - progress) } : undefined} />
             {marks && checkpoints.map((c) => {
-              const m = marks[CHECKPOINTS.indexOf(c)];
+              const m = marks[routePoints.indexOf(c)];
               return (
                 <g key={c.id} className={`hj-mark${isReached(c, progress) ? ' is-on' : ''}`} transform={`translate(${m.x} ${m.y})`}>
                   {LAKES[c.id] && <ellipse className='hj-lake' cy='4' rx={LAKES[c.id]} ry={LAKES[c.id] / 5} />}

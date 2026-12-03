@@ -40,21 +40,20 @@ export default function Navbar({ lang = 'pl', uiLang, setUiLang }) {
 				{ key: 'peaks', href: '/peaks', label: t.peaks },
 				{ key: 'ranges', href: '/ranges', label: t.ranges },
 				{ key: 'routes', href: '/trails', label: t.routes },
+				{ key: 'trailheads', href: '/trailheads', label: t.trailheads },
 					{ key: 'sep-main', type: 'sep' },
 				]
 			: []),
 
-		...(isHome
+		...(isHome || !isTablet
 			? [
 					{ key: 's1', href: '/#why', label: t.why, sub: t.moreHome },
 					{ key: 's2', href: '/#how', label: t.how, sub: t.moreHome },
 					{ key: 's3', href: '/#featured', label: t.featured, sub: t.moreHome },
 					{ key: 's4', href: '/#faq', label: t.faq, sub: t.moreHome },
-					{ key: 'sep-home', type: 'sep' },
 				]
 			: []),
 			
-		{ key: 'trailheads', href: '/trailheads', label: t.trailheads },
 	];
 
 	return (
@@ -148,6 +147,7 @@ export default function Navbar({ lang = 'pl', uiLang, setUiLang }) {
 						<NavLink to='/trails' style={styles.navLink}>
 							{t.routes}
 						</NavLink>
+						<NavLink to='/trailheads' style={styles.navLink}>{t.trailheads}</NavLink>
             <NavLink to='/map' style={styles.navLink}>{t.map}</NavLink>
             <NavLink to='/weather' style={styles.navLink}>{t.weather}</NavLink>
 					</>

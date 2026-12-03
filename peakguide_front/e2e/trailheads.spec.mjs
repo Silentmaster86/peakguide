@@ -96,3 +96,13 @@ test('six quick cards form two rows of three on desktop', async ({ page }) => {
  expect(new Set(tops).size).toBe(2);
  expect(tops.filter(t => t === tops[0])).toHaveLength(3);
 });
+
+test('trailheads immediately follow trails in both navigation layouts', async ({ page }) => {
+ await page.setViewportSize({ width: 1440, height: 900 });
+ await page.goto('/');
+ const nav = page.locator('#main-nav');
+ await expect(nav.locator('a[href="/trails"] + a[href="/trailheads"]')).toBeVisible();
+ await page.setViewportSize({ width: 390, height: 844 });
+ await nav.getByRole('button', { name: /Więcej|More/ }).click();
+ await expect(nav.locator('[role="menuitem"][href="/trails"] + [href="/trailheads"]')).toBeVisible();
+});

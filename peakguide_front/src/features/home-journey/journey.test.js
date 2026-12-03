@@ -1,12 +1,14 @@
 import { describe, expect, it } from 'vitest';
-import { CHECKPOINTS, elevationAt, findJourneyTrail, progressFor, profileElevationAt } from './journey';
+import { CHECKPOINTS, elevationAt, chooseJourney, progressFor, profileElevationAt } from './journey';
 
 describe('journey helpers', () => {
-  it('finds the Rysy trail anywhere in the list', () => {
-    const rysy = { slug: 'rysy-palenica-czerwony-wejscie' };
-    expect(findJourneyTrail([{ slug: 'a' }, { slug: 'b' }, { slug: 'c' }, rysy])).toBe(rysy);
-    expect(findJourneyTrail([{ slug: 'a' }])).toBeNull();
-    expect(findJourneyTrail(null)).toBeNull();
+  it('selects only available reviewed summit ascents, independently of catalogue order', () => {
+    const rysy = { peak_slug: 'rysy', slug: 'rysy-palenica-czerwony-wejscie' };
+    const leskowiec = { peak_slug: 'leskowiec', slug: 'leskowiec-rzyki-mydlarze-wejscie' };
+    expect(chooseJourney([leskowiec, rysy], 0)).toBe(rysy);
+    expect(chooseJourney([rysy, leskowiec], 0.9)).toBe(leskowiec);
+    expect(chooseJourney([{ ...rysy, peak_slug: 'other' }, leskowiec], 0)).toBe(leskowiec);
+    expect(chooseJourney([], 0.5)).toBeNull();
   });
 
   it('computes progress from the section position', () => {

@@ -5,7 +5,7 @@ import { fetchPeaks, fetchTrails } from '../api/peakguide';
 import { useAsync } from '../hooks/useAsync';
 import WeatherTeaser from '../components/WeatherTeaser';
 import HikeJourney from '../features/home-journey/HikeJourney';
-import { JOURNEY_TRAIL_SLUG } from '../features/home-journey/journey';
+import { chooseJourney } from '../features/home-journey/journey';
 import Hero from '../components/home/Hero';
 import HomeSearch from '../components/home/HomeSearch';
 import QuickExplore from '../components/home/QuickExplore';
@@ -44,7 +44,9 @@ export default function HomePage({ lang = 'pl' }) {
 		[trails, activeTrailFilter],
 	);
 	const featuredSlugs = useMemo(() => featuredIndexes.map((index) => trails[index].slug), [featuredIndexes, trails]);
-	const profileSlugs = useMemo(() => [...featuredSlugs, JOURNEY_TRAIL_SLUG], [featuredSlugs]);
+	const [journeyDraw] = useState(Math.random);
+	const journeyTrail = chooseJourney(trails, journeyDraw);
+	const profileSlugs = useMemo(() => [...featuredSlugs, journeyTrail?.slug], [featuredSlugs, journeyTrail?.slug]);
 	const enrichedTrails = useEnrichedTrails(lang, trails, profileSlugs);
 	// useEnrichedTrails keeps the order of `trails`; slugs repeat across peaks, so pick by index.
 	const featuredTrails = useMemo(() => featuredIndexes.map((index) => enrichedTrails[index]).filter(Boolean), [featuredIndexes, enrichedTrails]);
@@ -82,7 +84,7 @@ export default function HomePage({ lang = 'pl' }) {
 			<div className='home-reveal'><FeaturedPeaks t={t} peaksState={peaksState} peaks={featuredPeaks} /></div>
 			<div className='home-reveal'><Collections t={t} peaks={peaks} /></div>
 			<div className='home-reveal'><FeaturedTrails t={t} trails={featuredTrails} chips={trailChips} activeChip={activeTrailFilter} onChip={setTrailFilter} filterLabels={trailFilterLabels(lang)} /></div>
-			<HikeJourney lang={lang} trails={enrichedTrails} />
+			<HikeJourney key={journeyTrail?.slug} lang={lang} trail={enrichedTrails.find(trail => journeyTrail && trail.peak_id === journeyTrail.peak_id && trail.slug === journeyTrail.slug)} />
 			<div className='home-reveal'><MapTeaser t={t} lang={lang} peaks={peaks} /></div>
 			<div className='home-reveal'><WeatherTeaser lang={lang} /></div>
 			<div className='home-reveal'><WhyPeakGuide t={t} /></div>
