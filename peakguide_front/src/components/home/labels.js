@@ -63,6 +63,7 @@ export function getLabels(lang) {
       mapTitle: 'Góry na jednej mapie',
       mapSubtitle: 'Odkrywaj szczyty na mapie, filtruj według kraju i pasma oraz przechodź do szczegółów.',
       mapComingSoon: 'Otwórz mapę szczytów',
+      mapPeaksOnMap: 'Szczyty na mapie',
 
       whyEyebrow: 'PeakGuide',
       whyTitle: 'Wszystko, czego potrzebujesz przed wyjściem',
@@ -191,6 +192,7 @@ export function getLabels(lang) {
       mapTitle: 'Mountains on one map',
       mapSubtitle: 'Explore peaks on the map, filter by country and range, and open their details.',
       mapComingSoon: 'Open peak map',
+      mapPeaksOnMap: 'Peaks on the map',
 
       whyEyebrow: 'PeakGuide',
       whyTitle: 'Everything you need before heading out',
@@ -317,6 +319,7 @@ export function getLabels(lang) {
       mapTitle: 'Гори на одній карті',
       mapSubtitle: 'Досліджуйте вершини на мапі, фільтруйте за країною та хребтом і переглядайте подробиці.',
       mapComingSoon: 'Відкрити мапу вершин',
+      mapPeaksOnMap: 'Вершини на мапі',
 
       whyEyebrow: 'PeakGuide',
       whyTitle: 'Усе необхідне перед виходом у гори',
@@ -442,6 +445,7 @@ export function getLabels(lang) {
       mapTitle: '一张地图探索群山',
       mapSubtitle: '在地图上探索山峰，按国家和山脉筛选，并查看详情。',
       mapComingSoon: '打开山峰地图',
+      mapPeaksOnMap: '地图上的山峰',
 
       whyEyebrow: 'PeakGuide',
       whyTitle: '出发前所需的一切',
