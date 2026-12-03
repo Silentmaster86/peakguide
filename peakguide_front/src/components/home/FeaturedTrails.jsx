@@ -88,7 +88,7 @@ function ProfileSpark({ trail }) {
 
 	return (
 		<svg className='home-trail-profile' viewBox='0 0 300 60' preserveAspectRatio='none' aria-hidden='true' focusable='false'>
-			<path pathLength='1' d={loaded.path} />
+			<path d={loaded.path} />
 		</svg>
 	);
 }

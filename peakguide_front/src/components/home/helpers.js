@@ -1,3 +1,5 @@
+import { profilePaths } from '../../features/elevation/profile';
+
 export function getFeaturedPeaks(peaks, count = 8) {
 	const byCountry = new Map();
 
@@ -51,8 +53,9 @@ export function getTrailName(trail) {
 }
 
 export function profilePath(data) {
-	const samples = data.segments.flat().filter((sample) => sample[2] !== null);
-	if (samples.length < 2 || !(data.distance_m > 0)) return null;
+	if (!(data.distance_m > 0)) return null;
 	const span = data.max_m - data.min_m || 1;
-	return samples.map((sample, index) => `${index ? 'L' : 'M'}${(sample[3] / data.distance_m * 300).toFixed(1)} ${(56 - (sample[2] - data.min_m) / span * 52).toFixed(1)}`).join('');
+	const paths = profilePaths(data.segments, distance => distance / data.distance_m * 300, height => 56 - (height - data.min_m) / span * 52);
+	const drawable = paths.filter(path => path.includes('L'));
+	return drawable.length ? drawable.join(' ') : null;
 }

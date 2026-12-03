@@ -40,7 +40,7 @@ export default function HikeJourney({ lang = 'pl', trails = [] }) {
     const update = () => {
       frame = 0;
       const length = path?.getTotalLength ? path.getTotalLength() : 0;
-      const progress = reduced ? 1 : progressFor(sectionRef.current?.getBoundingClientRect(), window.innerHeight);
+      const progress = reduced ? 1 : progressFor(sectionRef.current?.getBoundingClientRect(), window.innerHeight, window.matchMedia?.('(min-width: 861px)')?.matches);
       const point = (at) => { const p = path.getPointAtLength(length * at); return { x: p.x, y: p.y }; };
       setView((prev) => ({
         progress,
