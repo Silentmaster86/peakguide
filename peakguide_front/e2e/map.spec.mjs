@@ -67,6 +67,8 @@ test('base layer switch preserves filters and markers, updates credits and remem
   await view.selectOption(value);
   await expect(page.locator('.leaflet-tile').first()).toHaveAttribute('src',new RegExp(source.replaceAll('.','\\.')));
   await expect(page.locator('.leaflet-control-attribution')).toContainText(credit);
+  const labelTiles=page.locator('.leaflet-tile[src*="World_Boundaries_and_Places"]');
+  if(value==='satellite') await expect(labelTiles.first()).toBeAttached(); else await expect(labelTiles).toHaveCount(0);
   await expect(page.getByRole('combobox',{name:'Country',exact:true})).toHaveValue('poland');
   await expect(page.locator('.leaflet-interactive')).toHaveCount(1);
  }
