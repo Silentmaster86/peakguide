@@ -19,6 +19,7 @@ import { getLabels } from '../components/home/labels';
 import { getFeaturedPeaks } from '../components/home/helpers';
 import { useEnrichedTrails } from '../components/home/useEnrichedTrails';
 import { useReveal } from '../components/home/useReveal';
+import { chipFilters, matchesTrailFilters, trailFilterChips, trailFilterLabels } from '../features/trails/filters';
 import '../components/home/home.css';
 
 const FEATURED_TRAILS = 3;
@@ -35,11 +36,18 @@ export default function HomePage({ lang = 'pl' }) {
 	const peaks = useMemo(() => (Array.isArray(peaksState?.data) ? peaksState.data : []), [peaksState]);
 	const trails = useMemo(() => (Array.isArray(trailsState?.data) ? trailsState.data : []), [trailsState]);
 
-	const profileSlugs = useMemo(
-		() => [...trails.slice(0, FEATURED_TRAILS).map((trail) => trail.slug), JOURNEY_TRAIL_SLUG],
-		[trails],
+	const [trailFilter, setTrailFilter] = useState('');
+	const trailChips = useMemo(() => trailFilterChips(trails), [trails]);
+	const activeTrailFilter = trailChips.some((chip) => chip.key === trailFilter) ? trailFilter : '';
+	const featuredIndexes = useMemo(
+		() => trails.flatMap((trail, index) => (matchesTrailFilters(trail, chipFilters(activeTrailFilter)) ? [index] : [])).slice(0, FEATURED_TRAILS),
+		[trails, activeTrailFilter],
 	);
+	const featuredSlugs = useMemo(() => featuredIndexes.map((index) => trails[index].slug), [featuredIndexes, trails]);
+	const profileSlugs = useMemo(() => [...featuredSlugs, JOURNEY_TRAIL_SLUG], [featuredSlugs]);
 	const enrichedTrails = useEnrichedTrails(lang, trails, profileSlugs);
+	// useEnrichedTrails keeps the order of `trails`; slugs repeat across peaks, so pick by index.
+	const featuredTrails = useMemo(() => featuredIndexes.map((index) => enrichedTrails[index]).filter(Boolean), [featuredIndexes, enrichedTrails]);
 
 	const countries = useMemo(() => {
 		const grouped = new Map();
@@ -73,7 +81,7 @@ export default function HomePage({ lang = 'pl' }) {
 			<div className='home-reveal'><ExploreCountries countries={countries} t={t} /></div>
 			<div className='home-reveal'><FeaturedPeaks t={t} peaksState={peaksState} peaks={featuredPeaks} /></div>
 			<div className='home-reveal'><Collections t={t} peaks={peaks} /></div>
-			<div className='home-reveal'><FeaturedTrails t={t} trails={enrichedTrails.slice(0, FEATURED_TRAILS)} /></div>
+			<div className='home-reveal'><FeaturedTrails t={t} trails={featuredTrails} chips={trailChips} activeChip={activeTrailFilter} onChip={setTrailFilter} filterLabels={trailFilterLabels(lang)} /></div>
 			<HikeJourney lang={lang} trails={enrichedTrails} />
 			<div className='home-reveal'><MapTeaser t={t} lang={lang} peaks={peaks} /></div>
 			<div className='home-reveal'><WeatherTeaser lang={lang} /></div>

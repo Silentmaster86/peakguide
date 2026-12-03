@@ -206,6 +206,8 @@ a:hover {
    LAYOUT
    ========================= */
 
+.trails-filter-note { margin: -8px 0 12px; color: var(--muted); font-size: 13px; }
+
 .trails-results-bar {
   display: flex;
   align-items: center;
