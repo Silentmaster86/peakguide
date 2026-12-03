@@ -179,7 +179,7 @@ export default function TrailheadsPage({ lang }) {
 		if (value) params.set(name, value);
 		else params.delete(name);
 		return params;
-	});
+	}, { replace: true });
 
 	return (
 		<div className='page trailheads-page'><PageSEO page='trailheads' lang={lang} />
