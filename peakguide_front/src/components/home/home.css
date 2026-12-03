@@ -2,8 +2,15 @@
    HOMEPAGE 2.0
    ========================================================= */
 
+.home-layout {
+  --layout-padding: 0px;
+  --page-width: 100%;
+  --page-padding: clamp(12px, 2vw, 32px);
+}
+
 .home-page {
-  width: 90%;
+  width: 100%;
+  max-width: 1440px;
   margin-inline: auto;
   padding-bottom: 80px;
 }
@@ -1014,7 +1021,6 @@ a.country-showcase-card:hover {
 
 @media (max-width: 600px) {
   .home-page {
-    width: 90%;
     padding-bottom: 24px;
   }
 
