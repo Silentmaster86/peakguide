@@ -1,3 +1,4 @@
+import PersonalSummits from '../features/summits/PersonalSummits';
 import { useMemo, useRef, useState } from 'react';
 import { countLabel, formatDuration } from '../utils/format';
 import PageSEO from '../seo/PageSEO';
@@ -84,6 +85,7 @@ export default function HomePage({ lang = 'pl' }) {
 			<div className='home-reveal'><FeaturedPeaks t={t} peaksState={peaksState} peaks={featuredPeaks} /></div>
 			<div className='home-reveal'><Collections t={t} peaks={peaks} /></div>
 			<div className='home-reveal'><FeaturedTrails t={t} trails={featuredTrails} chips={trailChips} activeChip={activeTrailFilter} onChip={setTrailFilter} filterLabels={trailFilterLabels(lang)} /></div>
+			<PersonalSummits lang={lang} peaks={peaks} catalogueReady={peaksState.status === 'success'} />
 			<HikeJourney key={journeyTrail?.slug} lang={lang} trail={enrichedTrails.find(trail => journeyTrail && trail.peak_id === journeyTrail.peak_id && trail.slug === journeyTrail.slug)} />
 			<div className='home-reveal'><MapTeaser t={t} lang={lang} peaks={peaks} /></div>
 			<div className='home-reveal'><WeatherTeaser lang={lang} /></div>

@@ -1,0 +1,11 @@
+.personal-summits { margin-block: 1rem; padding: clamp(1rem, 3vw, 2rem); border: 1px solid var(--border); border-radius: 18px; background: var(--surface-2); color: var(--text); }
+.personal-summits h2 { margin: 0 0 .75rem; }
+.personal-summits p { margin: .5rem 0; }
+.personal-summits button { font: inherit; font-weight: 650; padding: .55rem .9rem; border-radius: .6rem; border: 1px solid var(--border); background: var(--btn-bg); color: var(--text); cursor: pointer; }
+.personal-summits a { color: var(--text); text-decoration: underline; }
+.personal-summits progress { display: block; width: min(22rem, 100%); margin: .5rem 0 1rem; accent-color: var(--primary); }
+.summit-flag { display: inline-block; }
+@media (prefers-reduced-motion: no-preference) {
+  .summit-flag { animation: summit-flag-in .25s ease-out; }
+  @keyframes summit-flag-in { from { transform: translateY(-.3em); opacity: 0; } }
+}

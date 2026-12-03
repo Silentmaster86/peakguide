@@ -1,3 +1,4 @@
+import PersonalSummits from '../features/summits/PersonalSummits';
 import { Helmet } from 'react-helmet-async';
 import { messageValidation } from '../utils/messageValidation';
 import { useMemo, useState } from 'react';
@@ -44,6 +45,7 @@ export default function PanelPage({ lang = 'pl' }) {
 				</div>
 			</section>
 
+			<PersonalSummits lang={safeLang} />
 			{isAdmin ? (
 				<section style={styles.card}>
 					<div style={styles.tabsRow}>

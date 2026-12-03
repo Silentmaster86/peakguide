@@ -1,3 +1,4 @@
+import PersonalSummits from '../features/summits/PersonalSummits';
 import NotFoundPage from './NotFoundPage';
 import TranslationNotice from '../components/TranslationNotice';
 import { useEffect, useMemo, useState } from 'react';
@@ -361,6 +362,7 @@ export default function PeakDetailsPage({ lang = 'pl' }) {
         )}
       </section>
 
+      <PersonalSummits lang={lang} peakId={peak.id} />
       <PeakAccessNotice peak={peak} lang={lang} />
 
       {/* Tab navigation */}

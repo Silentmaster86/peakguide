@@ -1,3 +1,4 @@
+vi.mock('../features/summits/PersonalSummits', () => ({ default: () => null }));
 import { HelmetProvider } from 'react-helmet-async';
 import React from "react";
 import { render, screen, fireEvent } from "@testing-library/react";
