@@ -2,12 +2,6 @@
    HOMEPAGE 2.0
    ========================================================= */
 
-.home-layout {
-  --layout-padding: 0px;
-  --page-width: 100%;
-  --page-padding: clamp(12px, 2vw, 32px);
-}
-
 .home-page {
   width: 100%;
   max-width: 1440px;

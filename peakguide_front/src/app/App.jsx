@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
-import { Routes, Route, useMatch } from 'react-router-dom';
+import { Routes, Route } from 'react-router-dom';
 const HomePage = lazy(() => import('../pages/HomePage'));
 import Navbar from '../components/Navbar';
 import NavigationScroll from '../components/NavigationScroll';
@@ -25,7 +25,6 @@ import { ProtectedRoute } from '../auth/ProtectedRoute';
 
 
 export default function App() {
-	const isHome = useMatch('/');
 	const [lang, setLang] = useState(
 		() => localStorage.getItem('peakguide_lang') || 'pl',
 	);
@@ -44,7 +43,7 @@ export default function App() {
 	}, [lang, safeLang]);
 
 	return (
-		<div className={isHome ? 'home-layout' : undefined} style={layout}>
+		<div style={layout}>
 			<div style={page}>
 				<a className='skip-link' href='#main-content'>{({ pl: 'Przejdź do treści', en: 'Skip to content', ua: 'Перейти до вмісту', zh: '跳到正文' })[safeLang]}</a>
 				<Navbar lang={safeLang} uiLang={lang} setUiLang={setLang} />
@@ -100,7 +99,7 @@ export default function App() {
 
 const layout = {
 	minHeight: '95vh',
-	padding: 'var(--layout-padding, 14px)',
+	padding: 0,
 	background: 'transparent',
 	color: 'var(--text)',
 	fontFamily: 'system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif',
@@ -108,12 +107,12 @@ const layout = {
 };
 
 const page = {
-	width: 'var(--page-width, 90vw)',
+	width: '100%',
 	margin: '0 auto',
 	background: 'color-mix(in srgb, var(--menu-bg) 70%, transparent)',
 	border: 'none',
 	borderRadius: 22,
-	padding: 'var(--page-padding, 18px)', // extra space for box shadow
+	padding: 'clamp(12px, 2vw, 32px)', // extra space for box shadow
 	boxShadow: 'var(--shadow)',
 	display: 'flex',
 	flexDirection: 'column',
