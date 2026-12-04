@@ -1,3 +1,4 @@
+import { normalizeSearchText } from '../../utils/search';
 import { adminText, adminError } from '../admin/text';
 import { preparePeakPayload } from './validation';
 // src/admin/components/AdminPeaksSection.jsx
@@ -10,6 +11,13 @@ import {
 	adminFetchPeaks,
 	adminUpdatePeak,
 } from './api';
+
+const catalogueFilters = [
+  { label: 'All peaks', match: () => true },
+  { label: 'Missing photo', match: peak => !peak.cover_image_url?.trim() },
+  { label: 'Without trails', match: peak => peak.trail_count === 0 },
+  { label: 'Without POIs', match: peak => peak.poi_count === 0 },
+];
 
 const LANGS = ['pl', 'en', 'ua', 'zh'];
 
@@ -87,6 +95,8 @@ function Button({ children, variant = 'ghost', ...props }) {
 export default function AdminPeaksSection({ lang = 'pl' }) {
   const t = adminText(lang);
 	const [q, setQ] = useState('');
+	const [filter, setFilter] = useState(catalogueFilters[0]);
+	const requestVersion = useRef(0);
 	const [status, setStatus] = useState('idle');
 	const [error, setError] = useState(null);
 	const [items, setItems] = useState([]);
@@ -144,17 +154,21 @@ export default function AdminPeaksSection({ lang = 'pl' }) {
 		i18n: emptyI18n(),
 	}));
 
-	const busy = status === 'loading';
+	const busy = status === 'loading' || status === 'idle';
 
 	async function load() {
+		const version = ++requestVersion.current;
 		setStatus('loading');
 		setError(null);
 
 		try {
-			const data = await adminFetchPeaks({ lang, q });
+			const data = await adminFetchPeaks({ lang });
+			if (version !== requestVersion.current) return;
 			setItems(Array.isArray(data.items) ? data.items : []);
 			setStatus('success');
 		} catch {
+			if (version !== requestVersion.current) return;
+			setItems([]);
 			setError('Load failed');
 			setStatus('error');
 		}
@@ -162,6 +176,7 @@ export default function AdminPeaksSection({ lang = 'pl' }) {
 
 	useEffect(() => {
 		load();
+		return () => { requestVersion.current++; };
 		// eslint-disable-next-line react-hooks/exhaustive-deps
 	}, [lang]);
 
@@ -214,7 +229,11 @@ export default function AdminPeaksSection({ lang = 'pl' }) {
     };
   }, [form.range_id, lang, subrangeRetry]);
 
-	const filtered = useMemo(() => items, [items]);
+	const filtered = useMemo(() => {
+    const query = normalizeSearchText(q);
+    return items.filter(peak => filter.match(peak) && [peak.name, peak.slug, peak.range_name]
+      .some(value => normalizeSearchText(value).includes(query)));
+  }, [items, q, filter]);
 
 	const rangeNameById = useMemo(() => {
 		const map = new Map();
@@ -350,24 +369,24 @@ export default function AdminPeaksSection({ lang = 'pl' }) {
 					</Button>
 				</div>
 
-				<form
-					className='ap-toolbar'
-					onSubmit={(e) => {
-						e.preventDefault();
-						load();
-					}}
-				>
-					<div className='ap-search'>
+        <div className="ap-summary" role="group" aria-label={t('Catalogue overview')}>
+          {catalogueFilters.map(option => (
+            <button type="button" key={option.label} aria-pressed={filter === option}
+              onClick={() => setFilter(option)}>
+              <span>{t(option.label)}</span>
+              <strong>{status === 'success' ? items.filter(option.match).length : '—'}</strong>
+            </button>
+          ))}
+        </div>
+        <div className='ap-toolbar'>
+          <div className='ap-search'>
 						<TextInput
 							value={q}
 							onChange={(e) => setQ(e.target.value)}
-							placeholder={t('Search slug/name...')}
+							type='search'
+							placeholder={t('Name, slug or range')}
 							aria-label={t('Search peaks')}
 						/>
-
-						<Button type='submit' variant='subtle' disabled={busy}>
-							{busy ? t('Loading...') : t('Search')}
-						</Button>
 
 						<Button
 							type='button'
@@ -380,12 +399,12 @@ export default function AdminPeaksSection({ lang = 'pl' }) {
 						</Button>
 					</div>
 
-					<div className='ap-meta'>
+					<div className='ap-meta' aria-live='polite'>
 						{status === 'error' ? (
 							<div className='ap-alert ap-alert--error'>
-								<strong>{t('Error')}:</strong> {t(error)}
+								<strong>{t('Error')}:</strong> {t(error)} <Button type='button' onClick={load}>{t('Reload')}</Button>
 							</div>
-						) : status === 'loading' ? (
+						) : busy ? (
 							<div className='ap-alert ap-alert--info'>{t('Loading peaks...')}</div>
 						) : (
 							<div className='ap-alert ap-alert--ok'>
@@ -393,7 +412,7 @@ export default function AdminPeaksSection({ lang = 'pl' }) {
 							</div>
 						)}
 					</div>
-				</form>
+				</div>
 			</header>
 
 			<div className='ap-card'>
@@ -415,7 +434,7 @@ export default function AdminPeaksSection({ lang = 'pl' }) {
 							<tbody>
 								{filtered.map((r) => (
 									<tr key={r.id}>
-										<td className='ap-strong'>{r.name || '—'}</td>
+										<td><button className="ap-peak-link" type="button" onClick={() => openEdit(r)}>{r.name || r.slug}</button></td>
 										<td className='ap-mono'>{r.slug}</td>
 										<td>{r.elevation_m ?? '—'}</td>
 										<td>{getRangeLabel(r)}</td>
@@ -465,7 +484,7 @@ export default function AdminPeaksSection({ lang = 'pl' }) {
 						<article key={r.id} className='ap-mobileCard'>
 							<div className='ap-mobileTop'>
 								<div>
-									<h3>{r.name || '—'}</h3>
+									<h3><button className="ap-peak-link" type="button" onClick={() => openEdit(r)}>{r.name || r.slug}</button></h3>
 									<p>{getRangeLabel(r)}</p>
 								</div>
 
@@ -624,6 +643,36 @@ export default function AdminPeaksSection({ lang = 'pl' }) {
 							</div>
 
 							<div className='ap-grid ap-grid--2'>
+								<Field label={t('Difficulty')}>
+									<TextInput
+										value={form.difficulty}
+										onChange={(e) =>
+											setForm({ ...form, difficulty: e.target.value })
+										}
+									/>
+								</Field>
+
+								<Field label={t('Best season')}>
+									<TextInput
+										value={form.best_season}
+										onChange={(e) =>
+											setForm({ ...form, best_season: e.target.value })
+										}
+									/>
+								</Field>
+
+							</div>
+
+              <h4>{t('Photo')}</h4>
+              <div className='ap-grid ap-grid--2'>
+								<Field label={t('Cover image URL')}>
+									<TextInput
+										value={form.cover_image_url}
+										onChange={(e) =>
+											setForm({ ...form, cover_image_url: e.target.value })
+										}
+									/>
+								</Field>
 								<Field label={t('Cover image author')}>
 									<TextInput
 										value={form.cover_image_author}
@@ -660,36 +709,9 @@ export default function AdminPeaksSection({ lang = 'pl' }) {
 									/>
 								</Field>
 							</div>
-
-							<div className='ap-grid ap-grid--3'>
-								<Field label={t('Difficulty')}>
-									<TextInput
-										value={form.difficulty}
-										onChange={(e) =>
-											setForm({ ...form, difficulty: e.target.value })
-										}
-									/>
-								</Field>
-
-								<Field label={t('Best season')}>
-									<TextInput
-										value={form.best_season}
-										onChange={(e) =>
-											setForm({ ...form, best_season: e.target.value })
-										}
-									/>
-								</Field>
-
-								<Field label={t('Cover image URL')}>
-									<TextInput
-										value={form.cover_image_url}
-										onChange={(e) =>
-											setForm({ ...form, cover_image_url: e.target.value })
-										}
-									/>
-								</Field>
-							</div>
-
+              {/^https:\/\/|^\/(?!\/)/i.test(form.cover_image_url) && (
+                <img className='ap-cover-preview' src={form.cover_image_url} alt={t('Photo preview')} referrerPolicy='no-referrer' />
+              )}
 							<div className='ap-row'>
 								<Toggle
 									checked={form.is_korona}
@@ -828,6 +850,13 @@ const css = `
 	flex: 1;
 }
 
+.ap-peak-link { border: 0; padding: 3px 0; background: transparent; color: var(--primary); font: inherit; font-weight: 750; text-align: start; cursor: pointer; }
+.ap-peak-link:hover { text-decoration: underline; }
+.ap-summary { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 130px),1fr)); gap: 8px; }
+.ap-summary button { text-align: start; display: grid; gap: 6px; padding: 14px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
+.ap-summary button[aria-pressed="true"] { border-color: var(--primary); box-shadow: inset 0 0 0 1px var(--primary); background: var(--surface-2); }
+.ap-summary strong { font-size: 1.45rem; }
+.ap-cover-preview { display: block; max-width: 100%; max-height: 160px; object-fit: contain; }
 .ap-toolbar {
 	display: grid;
 	grid-template-columns: 1fr auto;

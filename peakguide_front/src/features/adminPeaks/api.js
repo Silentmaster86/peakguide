@@ -54,6 +54,8 @@ function mapPeak(row, lang = 'pl') {
 		difficulty: row.difficulty,
 		best_season: row.best_season,
 		cover_image_url: row.cover_image_url,
+		trail_count: row.trails?.[0]?.count,
+		poi_count: row.pois?.[0]?.count,
 		cover_image_author: row.cover_image_author,
 		cover_image_source_url: row.cover_image_source_url,
 		cover_image_license: row.cover_image_license,
@@ -94,6 +96,8 @@ export async function adminFetchPeaks({ lang = 'pl', q = '' }) {
 			is_korona,
 			active,
 			created_at,
+			trails(count),
+			pois(count),
 			peaks_i18n (
 				lang,
 				name,
