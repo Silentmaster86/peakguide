@@ -13,7 +13,7 @@
 
 ## Zdjęcia i licencje
 
-Nazwa szczytu prowadzi do podglądu zdjęcia, a odnośnik „źródło” do strony pliku w Wikimedia Commons. Wersje WebP zostały pomniejszone i przekodowane. Interfejs kadruje obraz do ramki. Pochodne są udostępniane na licencji wskazanej przy danym zdjęciu.
+Nazwa szczytu prowadzi do podglądu zdjęcia, a odnośnik „źródło” do strony pliku w Wikimedia Commons. Wersje WebP zostały pomniejszone i przekodowane. Pochodne są udostępniane na licencji wskazanej przy danym zdjęciu.
 
 | Szczyt i podgląd | Autor | Licencja |
 | --- | --- | --- |

@@ -307,16 +307,14 @@ export default function PeakDetailsPage({ lang = 'pl' }) {
 
       {peak.cover_image_url ? (
         <figure style={coverFigure}>
-          <div style={coverMedia}>
-            <img
-              src={peak.cover_image_url}
-              alt={`${peak.name} — ${peak.range_name}`}
-              loading="eager"
-              decoding="async"
-              fetchPriority="high"
-              style={coverImage}
-            />
-          </div>
+          <img
+            src={peak.cover_image_url}
+            alt={`${peak.name} — ${peak.range_name}`}
+            loading="eager"
+            decoding="async"
+            fetchPriority="high"
+            style={coverImage}
+          />
 
           {peak.cover_image_author ? (
             <figcaption style={coverCaption}>
@@ -356,7 +354,6 @@ export default function PeakDetailsPage({ lang = 'pl' }) {
                 </>
               ) : null}
 
-              <span>— {labels.cropped}</span>
             </figcaption>
           ) : null}
         </figure>
@@ -759,7 +756,6 @@ function getLabels(lang) {
       notFound: 'Nie znaleziono szczytu',
       photo: 'Zdjęcie',
       photoSource: 'Źródło',
-      cropped: 'wykadrowane',
 
       errorTitle: 'Błąd',
       descriptionMissing: 'Opis nie został jeszcze dodany.',
@@ -814,7 +810,6 @@ function getLabels(lang) {
       notFound: 'Peak not found',
       photo: 'Photo',
       photoSource: 'Source',
-      cropped: 'cropped',
 
       errorTitle: 'Error',
       descriptionMissing: 'Description has not been added yet.',
@@ -869,7 +864,6 @@ function getLabels(lang) {
       notFound: 'Вершину не знайдено',
       photo: 'Фото',
       photoSource: 'Джерело',
-      cropped: 'обрізано',
 
       errorTitle: 'Помилка',
       descriptionMissing: 'Опис ще не додано.',
@@ -925,7 +919,6 @@ function getLabels(lang) {
       notFound: '未找到该山峰',
       photo: '照片',
       photoSource: '来源',
-      cropped: '已裁剪',
 
       errorTitle: '错误',
       descriptionMissing: '尚未添加描述。',
@@ -1235,30 +1228,25 @@ const miniCard = {
 };
 
 const coverFigure = {
+  display: 'grid',
+  justifyItems: 'center',
   margin: '0 0 14px',
-};
-
-const coverMedia = {
-  height: 'clamp(145px, 24vw, 300px)',
-  borderRadius: 22,
-  overflow: 'hidden',
-  border: '1px solid var(--border)',
-  background: 'var(--surface-2)',
-  boxShadow: 'var(--shadow-soft)',
 };
 
 const coverImage = {
   display: 'block',
-  width: '100%',
-  height: '100%',
-  objectFit: 'cover',
-  objectPosition: 'center 42%',
+  width: 'auto',
+  height: 'auto',
+  maxWidth: '100%',
+  maxHeight: 'min(48svh, 360px)',
+  objectFit: 'contain',
+  boxShadow: 'var(--shadow-soft)',
 };
 
 const coverCaption = {
   display: 'flex',
   alignItems: 'center',
-  justifyContent: 'flex-end',
+  justifyContent: 'center',
   flexWrap: 'wrap',
   gap: '4px 7px',
   padding: '7px 4px 0',

@@ -498,7 +498,7 @@ a:focus-visible > .catalogue-card {
 .catalogue-entry-heading p, .catalogue-entry-meta { color: var(--muted); font-size: .85rem; line-height: 1.5; }
 .catalogue-entry-heading p { margin: 4px 0 0; }
 .catalogue-entry-arrow { flex: none; color: var(--primary); font-weight: 750; }
-.catalogue-entry-photo { width: 64px; height: 50px; object-fit: cover; border-radius: 10px; flex: none; }
+.catalogue-entry-photo { width: 64px; height: 50px; object-fit: contain; flex: none; }
 .catalogue-entry-peak { font-size: .9rem; margin: 0; font-weight: 650; }
 .catalogue-entry-stats, .catalogue-entry-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; }
 .catalogue-entry-stats { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--border); font-size: .85rem; }
