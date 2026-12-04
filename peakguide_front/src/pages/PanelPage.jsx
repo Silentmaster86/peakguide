@@ -9,7 +9,7 @@ import AdminPeaksSection from '../features/adminPeaks/AdminPeaksSection';
 import AdminUsersSection from '../features/adminUsers/AdminUsersSection';
 import AdminMessagesSection from '../features/adminMessages/AdminMessagesSection';
 
-const ADMIN_TABS = ['messages', 'peaks', 'users', 'tools'];
+const ADMIN_TABS = ['peaks', 'messages', 'users', 'tools'];
 const SAFE_LANGS = new Set(['pl', 'en', 'ua', 'zh']);
 
 export default function PanelPage({ lang = 'pl' }) {
@@ -17,7 +17,7 @@ export default function PanelPage({ lang = 'pl' }) {
 	const safeLang = SAFE_LANGS.has(lang) ? lang : 'pl';
 	const t = useMemo(() => getLabels(safeLang), [safeLang]);
 
-	const [adminTab, setAdminTab] = useState('messages');
+	const [adminTab, setAdminTab] = useState('peaks');
 	const isAdmin = !!user?.is_admin;
 	const displayName = user?.display_name || user?.displayName || user?.email || '—';
 
@@ -45,7 +45,7 @@ export default function PanelPage({ lang = 'pl' }) {
 				</div>
 			</section>
 
-			<PersonalSummits lang={safeLang} />
+			{!isAdmin && <PersonalSummits lang={safeLang} />}
 			{isAdmin ? (
 				<section style={styles.card}>
 					<div style={styles.tabsRow}>
@@ -53,6 +53,7 @@ export default function PanelPage({ lang = 'pl' }) {
 							<button
 								key={tab}
 								type='button'
+								aria-pressed={adminTab === tab}
 								onClick={() => setAdminTab(tab)}
 								style={{
 									...styles.tabBtn,
@@ -78,6 +79,7 @@ export default function PanelPage({ lang = 'pl' }) {
 			) : (
 				<UserContactBox t={t} user={user} />
 			)}
+			{isAdmin && <PersonalSummits lang={safeLang} />}
 		</div>
 	);
 }

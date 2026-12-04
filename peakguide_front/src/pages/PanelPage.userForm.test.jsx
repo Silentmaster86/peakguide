@@ -15,6 +15,7 @@ vi.mock('../features/adminUsers/AdminUsersSection', () => ({ default: () => null
 beforeEach(() => vi.resetAllMocks());
 it('rejects a short trimmed message before sending', async () => {
   render(<HelmetProvider><PanelPage lang='en' /></HelmetProvider>);
+  expect(screen.queryByRole('button', { name: 'Peaks' })).not.toBeInTheDocument();
   const input = screen.getByLabelText('Message');
   fireEvent.change(input, { target: { value: '  ab  ' } });
   fireEvent.submit(input.closest('form'));

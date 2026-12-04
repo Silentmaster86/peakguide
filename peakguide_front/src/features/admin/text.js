@@ -1,5 +1,14 @@
 const labels = {
   "en": {
+    "Catalogue overview": "Catalogue overview",
+    "All peaks": "All peaks",
+    "Missing photo": "Missing photo",
+    "Without trails": "Without trails",
+    "Without POIs": "Without POIs",
+    "Name, slug or range": "Name, slug or range",
+    "Photo": "Photo",
+    "Photo preview": "Photo preview",
+    "Reload": "Reload",
     "Admin • Peaks": "Admin • Peaks",
     "Admin • Users": "Admin • Users",
     "Admin • Messages": "Admin • Messages",
@@ -95,6 +104,15 @@ const labels = {
     "Add a name for the {lang} translation.": "Add a name for the {lang} translation."
   },
   "pl": {
+    "Catalogue overview": "Przegląd katalogu",
+    "All peaks": "Wszystkie szczyty",
+    "Missing photo": "Brak zdjęcia",
+    "Without trails": "Bez tras",
+    "Without POIs": "Bez POI",
+    "Name, slug or range": "Nazwa, slug lub pasmo",
+    "Photo": "Zdjęcie",
+    "Photo preview": "Podgląd zdjęcia",
+    "Reload": "Wczytaj ponownie",
     "Admin • Peaks": "Panel • Szczyty",
     "Admin • Users": "Panel • Użytkownicy",
     "Admin • Messages": "Panel • Wiadomości",
@@ -190,6 +208,15 @@ const labels = {
     "Add a name for the {lang} translation.": "Dodaj nazwę w tłumaczeniu {lang}."
   },
   "ua": {
+    "Catalogue overview": "Огляд каталогу",
+    "All peaks": "Усі вершини",
+    "Missing photo": "Без фото",
+    "Without trails": "Без маршрутів",
+    "Without POIs": "Без цікавих місць",
+    "Name, slug or range": "Назва, slug або хребет",
+    "Photo": "Фото",
+    "Photo preview": "Перегляд фото",
+    "Reload": "Оновити",
     "Admin • Peaks": "Адміністрування • Вершини",
     "Admin • Users": "Адміністрування • Користувачі",
     "Admin • Messages": "Адміністрування • Повідомлення",
@@ -285,6 +312,15 @@ const labels = {
     "Add a name for the {lang} translation.": "Додайте назву для перекладу {lang}."
   },
   "zh": {
+    "Catalogue overview": "目录概览",
+    "All peaks": "全部山峰",
+    "Missing photo": "缺少照片",
+    "Without trails": "缺少路线",
+    "Without POIs": "缺少兴趣点",
+    "Name, slug or range": "名称、网址简称或山脉",
+    "Photo": "照片",
+    "Photo preview": "照片预览",
+    "Reload": "重新加载",
     "Admin • Peaks": "管理 • 山峰",
     "Admin • Users": "管理 • 用户",
     "Admin • Messages": "管理 • 消息",

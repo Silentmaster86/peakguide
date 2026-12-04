@@ -37,7 +37,10 @@ describe("PanelPage (admin)", () => {
 	it("shows tabs and switches content", () => {
 		render(<HelmetProvider><PanelPage lang='en' /></HelmetProvider>);
 
-		// default: messages
+		// The catalogue dashboard is the admin landing view.
+		expect(screen.getByText("AdminPeaksSection")).toBeInTheDocument();
+
+		fireEvent.click(screen.getByRole("button", { name: /messages/i }));
 		expect(screen.getByText("AdminMessagesSection")).toBeInTheDocument();
 
 		fireEvent.click(screen.getByRole("button", { name: /peaks/i }));

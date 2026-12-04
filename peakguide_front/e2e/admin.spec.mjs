@@ -13,17 +13,29 @@ for (const lang of ['pl','en','ua','zh']) {
   await page.route('https://test.supabase.co/**',route=>{
    const url=new URL(route.request().url());
    let data=[];
+   if(url.pathname.endsWith('/peaks')) data=[
+    {id:1,slug:'sniezka',range_id:1,peaks_i18n:[{lang,name:'Śnieżka'}],trails:[{count:0}],pois:[{count:1}],cover_image_url:'  '},
+    {id:2,slug:'rysy',range_id:2,peaks_i18n:[{lang,name:'Rysy'}],trails:[{count:1}],pois:[{count:0}],cover_image_url:'/images/peaks/kgp-01/rysy.webp'},
+   ];
    if(url.pathname.endsWith('/user'))data=user;
    if(url.pathname.endsWith('/profiles'))data=url.searchParams.has('id')?profile:[profile];
    return route.fulfill({status:200,contentType:'application/json',body:JSON.stringify(data)});
   });
   const errors=[];page.on('pageerror',error=>errors.push(error.message));
   await page.goto('/panel');
-  await expect(page.getByRole('heading',{name:t('Admin • Messages')})).toBeVisible();
-  // Panel tabs are distinct from the public navigation links.
-  const tabs=page.locator('main button');
-  const peakTab={pl:'Szczyty',en:'Peaks',ua:'Вершини',zh:'山峰'}[lang];
-  await tabs.filter({hasText:new RegExp(`^${peakTab}$`)}).click();
+  const overview=page.getByRole('group',{name:t('Catalogue overview')});
+  const missing=overview.getByRole('button',{name:new RegExp(t('Missing photo'))});
+  await expect(missing).toContainText('1');
+  await missing.click();
+  await expect(page.getByRole('button',{name:'Rysy',exact:true})).toHaveCount(0);
+  const search=page.getByRole('searchbox',{name:t('Search peaks')});
+  await search.fill('sniezka');
+  await page.getByRole('button',{name:'Śnieżka',exact:true}).click();
+  await expect(page.getByRole('dialog').getByRole('textbox',{name:t('Slug'),exact:true})).toHaveValue('sniezka');
+  await page.keyboard.press('Escape');
+  await search.fill('');
+  await overview.getByRole('button',{name:new RegExp(t('Without POIs'))}).click();
+  await expect(page.getByRole('button',{name:'Rysy',exact:true})).toBeVisible();
   const add=page.getByRole('button',{name:t('+ Add peak')});
   await add.click();
   const dialog=page.getByRole('dialog',{name:t('Add Peak')});
