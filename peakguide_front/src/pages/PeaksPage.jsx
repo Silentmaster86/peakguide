@@ -228,7 +228,7 @@ export default function PeaksPage({ lang }) {
       {!isError && (
         <>
           {isLoading ? (
-            <div style={grid}>
+            <div className="catalogue-entry-grid">
               {Array.from({ length: 10 }).map((_, i) => (
                 <PeakCardSkeleton key={`peak-${i}`} />
               ))}
@@ -240,7 +240,7 @@ export default function PeaksPage({ lang }) {
                   <h2 style={sectionTitle}>{section.title}</h2>
                   <div style={sectionCount}>{section.peaks.length}</div>
                 </div>
-                <div style={grid}>
+                <div className="catalogue-entry-grid">
                   {section.peaks.map((peak) => (
                     <PeakCard key={peak.slug} peak={peak} lang={lang} />
                   ))}
@@ -372,14 +372,6 @@ const retryBtn = {
   fontWeight: 900,
 };
 
-const grid = {
-  display: 'grid',
-  gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 220px), 1fr))',
-  gap: 12,
-  paddingTop: 10,
-  width: '100%',
-  minWidth: 0,
-};
 
 const emptyBox = {
   border: '1px dashed color-mix(in srgb, var(--primary) 18%, var(--border))',

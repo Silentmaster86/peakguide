@@ -307,9 +307,9 @@ export default function TrailsPage({ lang }) {
 			{filteredTrails.length === 0 ? (
 				<p>{t.noResults}</p>
 			) : (
-				filteredTrails.map((trail) => (
+				<div className="catalogue-entry-grid">{filteredTrails.map((trail) => (
 					<TrailCard key={trail.id} trail={trail} lang={lang} />
-				))
+				))}</div>
 			)}
 		</div>
 	);

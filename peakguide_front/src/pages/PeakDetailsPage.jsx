@@ -288,6 +288,23 @@ export default function PeakDetailsPage({ lang = 'pl' }) {
         </Link>
       </div>
 
+      {/* Hero */}
+      <section style={hero}>
+        {/* Optional small context pill (not duplicating Info) */}
+        <div style={heroTopRow}>
+          <div style={heroPillMuted}>{collectionLabel}</div>
+        </div>
+
+        <h1 style={heroTitle(isMobile)}>{peak.name}</h1>
+          <TranslationNotice contentLang={peak.content_lang} lang={lang} />
+
+        {peak.short_description ? (
+          <p style={heroSubtitle}>{peak.short_description}</p>
+        ) : (
+          <p style={heroSubtitle}>{labels.descriptionMissing}</p>
+        )}
+      </section>
+
       {peak.cover_image_url ? (
         <figure style={coverFigure}>
           <div style={coverMedia}>
@@ -344,23 +361,6 @@ export default function PeakDetailsPage({ lang = 'pl' }) {
           ) : null}
         </figure>
       ) : null}
-
-      {/* Hero */}
-      <section style={hero}>
-        {/* Optional small context pill (not duplicating Info) */}
-        <div style={heroTopRow}>
-          <div style={heroPillMuted}>{collectionLabel}</div>
-        </div>
-
-        <h1 style={heroTitle(isMobile)}>{peak.name}</h1>
-          <TranslationNotice contentLang={peak.content_lang} lang={lang} />
-
-        {peak.short_description ? (
-          <p style={heroSubtitle}>{peak.short_description}</p>
-        ) : (
-          <p style={heroSubtitle}>{labels.descriptionMissing}</p>
-        )}
-      </section>
 
       <PersonalSummits lang={lang} peakId={peak.id} />
       <PeakAccessNotice peak={peak} lang={lang} />
@@ -1239,7 +1239,7 @@ const coverFigure = {
 };
 
 const coverMedia = {
-  aspectRatio: '1235 / 571',
+  height: 'clamp(145px, 24vw, 300px)',
   borderRadius: 22,
   overflow: 'hidden',
   border: '1px solid var(--border)',

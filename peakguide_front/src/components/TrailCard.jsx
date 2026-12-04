@@ -1,6 +1,5 @@
 import { formatDuration } from '../utils/format';
-import TranslationNotice from './TranslationNotice';
-import { Link } from 'react-router-dom';
+import CatalogueEntry from './CatalogueEntry';
 
 const translations = {
   pl: {
@@ -59,112 +58,20 @@ export default function TrailCard({ trail, lang }) {
     .filter(value => value?.trim())
     .join(' · ');
 
-	return (
-    <Link
-      to={`/peaks/${trail.peak_slug}?tab=trails&trail=${encodeURIComponent(trail.slug)}`}
-      style={{
-        display: 'block',
-        textDecoration: 'none',
-        color: 'inherit',
-        marginBottom: 20,
-      }}
-    >
-      <div className='catalogue-card catalogue-card--trail'>
-        <h2 style={title}>{trail.name}</h2>
-        <TranslationNotice contentLang={trail.content_lang} lang={lang} />
-
-        {trailLocation && <p style={location}>{trailLocation}</p>}
-
-        <p style={peakName}>
-          ⛰️ {t.peak}: {trail.peak_name}
-        </p>
-
-        {(trail.difficulty || trail.route_type) && (
-          <div style={meta}>
-            {trail.difficulty && <span style={difficultyBadge}>{t[trail.difficulty] || trail.difficulty}</span>}
-            {trail.route_type && (
-              <span style={routeText}>
-                ↔ {t.route}: {t[trail.route_type] || trail.route_type}
-              </span>
-            )}
-          </div>
-        )}
-
-        {(trail.distance_km != null ||
-          trail.elevation_gain_m != null ||
-          trail.time_min != null) && (
-          <div style={stats}>
-            {trail.distance_km != null && <span style={stat}>🥾 {trail.distance_km} km</span>}
-
-            {trail.elevation_gain_m != null && (
-              <span style={stat}>
-                ↗️ {trail.elevation_gain_m} m {t.gain}
-              </span>
-            )}
-
-            {trail.time_min != null && (
-              <span style={stat}>⏱️ {formatDuration(trail.time_min, lang)}</span>
-            )}
-          </div>
-        )}
-      </div>
-    </Link>
+  return (
+    <CatalogueEntry to={`/peaks/${trail.peak_slug}?tab=trails&trail=${encodeURIComponent(trail.slug)}`}
+      title={trail.name} location={trailLocation} contentLang={trail.content_lang} lang={lang}>
+      {trail.peak_name && <p className="catalogue-entry-peak">{t.peak}: {trail.peak_name}</p>}
+      {(trail.difficulty || trail.route_type) && <div className="catalogue-entry-meta">
+        {trail.difficulty && <span className="catalogue-entry-badge">{t[trail.difficulty] || trail.difficulty}</span>}
+        {trail.route_type && <span>{t.route}: {t[trail.route_type] || trail.route_type}</span>}
+      </div>}
+      {(trail.distance_km != null || trail.elevation_gain_m != null || trail.time_min != null) &&
+        <div className="catalogue-entry-stats">
+          {trail.distance_km != null && <span>{trail.distance_km} km</span>}
+          {trail.elevation_gain_m != null && <span>{trail.elevation_gain_m} m {t.gain}</span>}
+          {trail.time_min != null && <span>{formatDuration(trail.time_min, lang)}</span>}
+        </div>}
+    </CatalogueEntry>
   );
 }
-
-const title = {
-	margin: 0,
-	fontSize: 17,
-	lineHeight: 1.25,
-	wordBreak: 'break-word',
-};
-
-const location = {
-	color: 'var(--muted)',
-	fontSize: 13,
-	margin: 0,
-};
-
-const peakName = {
-	fontWeight: 700,
-	margin: 0,
-};
-
-const stats = {
-	display: 'flex',
-	flexWrap: 'wrap',
-	gap: 8,
-	marginTop: 2,
-};
-
-const stat = {
-	border: '1px solid var(--border)',
-	borderRadius: 999,
-	padding: '6px 9px',
-	fontSize: 12,
-	fontWeight: 700,
-	background: 'var(--pill-bg)',
-};
-
-const meta = {
-	display: 'flex',
-	alignItems: 'center',
-	flexWrap: 'wrap',
-	gap: 10,
-};
-
-const difficultyBadge = {
-	border: '1px solid color-mix(in srgb, var(--primary) 34%, var(--border))',
-	borderRadius: 999,
-	padding: '6px 9px',
-	fontSize: 12,
-	fontWeight: 900,
-	color: 'var(--primary)',
-	background: 'color-mix(in srgb, var(--primary) 12%, transparent)',
-};
-
-const routeText = {
-	color: 'var(--muted)',
-	fontSize: 13,
-	fontWeight: 600,
-};
