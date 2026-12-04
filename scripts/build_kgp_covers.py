@@ -1,9 +1,13 @@
 """Render standalone Supabase SQL files from the reviewed KGP cover manifest."""
+import argparse
 import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PACKAGE = ROOT / 'docs/catalogue/kgp-covers-01'
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('batch', nargs='?', default='kgp-covers-01', choices=('kgp-covers-01', 'kgp-covers-02'))
+batch = parser.parse_args().batch
+PACKAGE = ROOT / 'docs/catalogue' / batch
 RECORDS = json.loads((PACKAGE / 'records.json').read_text())
 FIELDS = [key for key in RECORDS[0] if key.startswith('cover_image_')]
 MANIFEST = json.dumps(RECORDS, ensure_ascii=True, separators=(',', ':'))
@@ -31,8 +35,8 @@ for apply in [True, False]:
         continue;
       end if;
       if jsonb_strip_nulls(actual) <> '{}'::jsonb then raise exception 'Cover already populated: %', e->>'slug'; end if;""" if apply else """if actual <> expected then raise exception 'Cover changed: %', e->>'slug'; end if;"""
-    finish = """insert into peakguide_private.catalogue_batch_receipts(batch_key,snapshot)
-    values ('kgp-covers-01', manifest) on conflict (batch_key) do nothing;""" if apply else """delete from peakguide_private.catalogue_batch_receipts where batch_key = 'kgp-covers-01';"""
+    finish = f"""insert into peakguide_private.catalogue_batch_receipts(batch_key,snapshot)
+    values ('{batch}', manifest) on conflict (batch_key) do nothing;""" if apply else f"""delete from peakguide_private.catalogue_batch_receipts where batch_key = '{batch}';"""
     sql = f"""-- Uses the private receipt table installed by earlier catalogue packages.
 begin;
 set local lock_timeout = '5s';
@@ -46,7 +50,7 @@ declare
 begin
   perform pg_advisory_xact_lock(251122, 4);
   select snapshot into receipt from peakguide_private.catalogue_batch_receipts
-    where batch_key = 'kgp-covers-01' for update;
+    where batch_key = '{batch}' for update;
   if receipt is not null and receipt <> manifest then raise exception 'Different cover package receipt'; end if;
   {'' if apply else 'if receipt is null then return; end if;'}
   for e in select value from jsonb_array_elements(manifest) order by (value->>'id')::bigint loop
