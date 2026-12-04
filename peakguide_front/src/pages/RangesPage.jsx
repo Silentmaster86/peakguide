@@ -1,5 +1,6 @@
+import CatalogueEntry from '../components/CatalogueEntry';
 import { useMemo, useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { useSearchParams } from 'react-router-dom';
 import PageSEO from '../seo/PageSEO';
 import { fetchCountries, fetchRanges } from '../api/peakguide';
 import { useAsync } from '../hooks/useAsync';
@@ -106,27 +107,13 @@ export default function RangesPage({ lang = 'pl' }) {
       )}
 
       {!isError && (
-        <div style={grid}>
+        <div className="catalogue-entry-grid">
           {isLoading
             ? Array.from({ length: 10 }).map((_, i) => <RangeCardSkeleton key={i} />)
             : visibleRanges.map((r) => (
-                <Link
-                  key={r.slug}
-                  to={`/ranges/${r.slug}`}
-                  style={{ textDecoration: 'none', color: 'inherit' }}
-                >
-                  <div className='catalogue-card'>
-                    <div style={cardTop}>
-                      <div>
-                        <h2 style={rangeName}>{r.name}</h2>
-                        <div style={locationText}>
-                          {r.country_flag} {r.region_name || r.country_name}
-                        </div>
-                      </div>
-                      <div style={rangeBadge}>→</div>
-                    </div>
-                  </div>
-                </Link>
+                <CatalogueEntry key={r.slug} to={`/ranges/${r.slug}`} title={r.name} lang={lang}
+                  contentLang={r.content_lang}
+                  location={[r.country_flag, [r.country_name, r.region_name].filter(Boolean).join(' · ')].filter(Boolean).join(' ')} />
               ))}
         </div>
       )}
@@ -252,40 +239,6 @@ const select = {
   color: 'var(--toolbar-text)',
 };
 
-const grid = {
-  display: 'grid',
-  gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
-  gap: 10,
-};
-
-const cardTop = {
-  display: 'flex',
-  justifyContent: 'space-between',
-  gap: 10,
-  alignItems: 'center',
-};
-
-const rangeName = {
-  margin: 0,
-  fontWeight: 800,
-  letterSpacing: '-0.2px',
-  fontSize: 16,
-};
-
-const locationText = {
-  marginTop: 4,
-  color: 'var(--muted)',
-  fontSize: 13,
-};
-
-const rangeBadge = {
-  border: '1px solid color-mix(in srgb, var(--primary) 34%, var(--border))',
-  borderRadius: 999,
-  padding: '6px 10px',
-  fontWeight: 1000,
-  color: 'var(--primary)',
-  background: 'color-mix(in srgb, var(--primary) 12%, transparent)',
-};
 
 const errorBox = {
   border: '1px solid rgba(185,28,28,0.25)',

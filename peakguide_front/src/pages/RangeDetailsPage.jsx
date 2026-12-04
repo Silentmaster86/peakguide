@@ -57,7 +57,7 @@ export default function RangeDetailsPage({ lang = 'pl' }) {
     return (
       <div style={wrap}>
         <div style={hero} />
-        <div style={grid}>
+        <div className="catalogue-entry-grid">
           {Array.from({ length: 8 }).map((_, i) => (
             <PeakCardSkeleton key={i} />
           ))}
@@ -164,7 +164,7 @@ export default function RangeDetailsPage({ lang = 'pl' }) {
         {peaks.length === 0 ? (
           <div style={emptyBox}>{labels.empty}</div>
         ) : (
-          <div style={grid}>
+          <div className="catalogue-entry-grid">
             {peaks.map((p) => (
               <PeakCard key={p.slug} peak={p} lang={lang} />
             ))}
@@ -371,11 +371,4 @@ const emptyBox = {
   background: 'rgba(15,23,42,0.03)',
   color: 'var(--muted)',
   fontWeight: 900,
-};
-
-const grid = {
-  display: 'grid',
-  gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
-  gap: 12,
-  paddingTop: 6,
 };
