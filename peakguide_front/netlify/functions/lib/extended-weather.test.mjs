@@ -279,3 +279,18 @@ test('deployed function entrypoints use the existing flag and expose no upstream
     else process.env.PEAKGUIDE_WEATHER_ENABLED = previous;
   }
 });
+
+test('rounded local point resolves provider time zone and rejects mixed or precise inputs', async () => {
+  const s = harness();
+  for (const query of ['point=52.52437,13.41053','point=91.00,13.41','point=52.52,13.41&city=2950159']) {
+    assert.equal((await forecast(s.handlers, query)).status, 400);
+  }
+  assert.equal(s.calls.length, 0);
+  const result = await forecast(s.handlers, 'point=52.52,13.41');
+  assert.equal(result.status, 200);
+  const data = await result.json();
+  assert.equal(data.time_zone, 'Europe/Berlin');
+  assert.equal(data.location.latitude, 52.52);
+  assert.equal(s.calls[0].url.searchParams.get('timezone'), 'auto');
+  assert.ok(!s.calls[0].url.searchParams.has('elevation'));
+});

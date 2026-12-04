@@ -1,3 +1,4 @@
+import { parseWeatherPoint } from '../../../shared/weather-point.mjs';
 import { createForecastClient, ForecastError } from './forecast-client.mjs';
 import { cityRecord, DAILY_VARIABLES, normalizeCities, normalizeDaily, validCityId, validPoint, validZone } from './forecast-data.mjs';
 
@@ -47,14 +48,19 @@ export function createExtendedWeatherHandlers({ locations = {}, enabled = () => 
     return respond(200, { results: result.value, source: CITY_SOURCE }, ttl(result.expires));
   });
   const forecast = wrap(async request => {
-    const { params, lang } = parameters(request, ['peak', 'city', 'lang']);
+    const { params, lang } = parameters(request, ['peak', 'city', 'point', 'lang']);
     const slug = params.get('peak'), city = params.get('city');
-    if ((slug !== null) === (city !== null)) throw new ForecastError(400, 'invalid_query');
+    const grid = params.get('point');
+    if ([slug, city, grid].filter(value => value !== null).length !== 1) throw new ForecastError(400, 'invalid_query');
     let point;
     if (slug !== null) {
       if (!Object.hasOwn(locations, slug)) throw new ForecastError(404, 'unknown_peak');
       point = { ...locations[slug], kind: 'peak', slug };
       if (!validPoint(point) || !validZone(point.time_zone) || !Number.isFinite(point.elevation_m) || point.elevation_m < -500 || point.elevation_m > 10000) throw new ForecastError(404, 'unknown_peak');
+    } else if (grid !== null) {
+      const coords = parseWeatherPoint(grid);
+      if (!coords) throw new ForecastError(400, 'invalid_query');
+      point = { ...coords, kind: 'point', elevation_m: null };
     } else if (!/^\d{1,10}$/.test(city) || !validCityId(Number(city))) throw new ForecastError(400, 'invalid_query');
     configured();
     if (city !== null) {
@@ -68,10 +74,10 @@ export function createExtendedWeatherHandlers({ locations = {}, enabled = () => 
       }, 24 * 3600_000, 'unknown_city')).value;
     }
     const url = new URL(DAILY_FORECAST);
-    url.search = new URLSearchParams({ latitude: String(point.latitude), longitude: String(point.longitude), timezone: point.time_zone,
+    url.search = new URLSearchParams({ latitude: String(point.latitude), longitude: String(point.longitude), timezone: point.time_zone ?? 'auto',
       daily: DAILY_VARIABLES, forecast_days: '15', timeformat: 'unixtime', temperature_unit: 'celsius', wind_speed_unit: 'kmh', precipitation_unit: 'mm' });
     if (point.elevation_m !== null) url.searchParams.set('elevation', String(point.elevation_m));
-    const result = await load(url, (data, now) => normalizeDaily(data, point, now), (value, now) => {
+    const result = await load(url, (data, now) => normalizeDaily(data, grid === null ? point : { ...point, time_zone: data.timezone }, now), (value, now) => {
       const midnight = value.days.map(day => Date.parse(day.period_start)).find(time => time > now);
       return Math.max(1, Math.min(10 * 60_000, midnight ? midnight - now : Infinity));
     });

@@ -1,3 +1,5 @@
+import { parseWeatherPoint } from '../../shared/weather-point.mjs';
+import { homeWeatherText } from '../features/weather/homeWeatherText';
 import { useCallback, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import PageSEO from '../seo/PageSEO';
@@ -24,11 +26,11 @@ export default function WeatherPage({ lang = 'pl' }) {
   const [searchRetry,setSearchRetry] = useState(0);
   const [forecastRetry,setForecastRetry] = useState(0);
   const forecastRef = useRef(null);
-  const peak = params.get('peak'), city = params.get('city');
-  const invalid = (params.has('peak') && params.has('city')) || params.getAll('peak').length>1 || params.getAll('city').length>1
+  const peak = params.get('peak'), city = params.get('city'), point = params.get('point');
+  const invalid = (['peak', 'city', 'point'].filter(key => params.has(key)).length > 1) || (params.has('point') && (!parseWeatherPoint(point) || params.getAll('point').length > 1)) || params.getAll('peak').length>1 || params.getAll('city').length>1
     || (params.has('city') && (!/^[1-9]\d{0,9}$/.test(city) || Number(city)>2_147_483_647)) || (params.has('peak') && !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(peak));
   const mode = city || params.get('type')==='city' ? 'city' : 'peak';
-  const selection = useMemo(()=>invalid||(!peak&&!city)?null:{kind:city?'city':'peak',value:city||peak},[invalid,peak,city]);
+  const selection = useMemo(()=>invalid||(!peak&&!city&&!point)?null:{kind:point?'point':city?'city':'peak',value:point||city||peak},[invalid,peak,city,point]);
   const requestedDays = dayChoices.includes(Number(params.get('days')))?Number(params.get('days')):5;
   const loadForecast = useCallback(signal=>fetchDailyWeather(selection,lang,signal),[selection,lang]);
   const forecast = useWeatherResource(selection?`${selection.kind}:${selection.value}:${lang}:${forecastRetry}`:'',loadForecast);
@@ -82,7 +84,7 @@ export default function WeatherPage({ lang = 'pl' }) {
       </section>
       <section className="weather-forecast-panel" ref={forecastRef} tabIndex={-1} aria-label={t.forecast}>
         {invalid?<p role="alert">{t.invalid}</p>:forecast.status==='idle'?<p className="weather-prompt">{t.prompt}</p>:forecast.status==='loading'?<p role="status">{t.loading}</p>:forecast.status==='error'?<div role="alert"><p>{t[forecast.error]||t.unavailable}</p><button onClick={()=>setForecastRetry(v=>v+1)}>{t.retry}</button></div>:<>
-          <header className="weather-selected"><h2>{data.location.kind==='peak'?(selectedPeak?.peak_name||data.location.slug):data.location.name}</h2>
+          <header className="weather-selected"><h2>{data.location.kind==='point'?homeWeatherText[lang].area:data.location.kind==='peak'?(selectedPeak?.peak_name||data.location.slug):data.location.name}</h2>
             {data.location.kind==='city'&&<p>{[data.location.admin1,data.location.country].filter(Boolean).join(' · ')}</p>}
             <p>{t.timezone}: <strong>{data.time_zone}</strong></p><p>{t.fetched}: <time dateTime={data.retrieved_at}>{formatTime(data.retrieved_at)}</time></p>
           </header>

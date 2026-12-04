@@ -1,3 +1,4 @@
+import { parseWeatherPoint } from '../../../shared/weather-point.mjs';
 const finite = value => typeof value === 'number' && Number.isFinite(value);
 const zoneOK = zone => { try { return typeof zone === 'string' && Boolean(new Intl.DateTimeFormat('en', { timeZone: zone })); } catch { return false; } };
 const dateOK = date => typeof date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(date) && Number.isFinite(Date.parse(date)) && new Date(date).toISOString().slice(0, 10) === date;
@@ -24,7 +25,11 @@ export async function searchWeatherCities(query, lang, signal) {
 export async function fetchDailyWeather(selection, lang, signal) {
   const data = await json('weather-forecast', { [selection.kind]: selection.value, lang }, signal);
   const location = data?.location;
-  if (!location || location.kind !== selection.kind || (selection.kind === 'city' ? location.id !== Number(selection.value) : location.slug !== selection.value)
+  const point = selection.kind === 'point' ? parseWeatherPoint(selection.value) : null;
+  if (!location || location.kind !== selection.kind
+    || (selection.kind === 'point' && (!point || location.latitude !== point.latitude || location.longitude !== point.longitude))
+    || (selection.kind === 'peak' && location.slug !== selection.value)
+    || (selection.kind === 'city' && location.id !== Number(selection.value))
     || !zoneOK(data.time_zone) || !instantOK(data.retrieved_at) || !Array.isArray(data.days) || !data.days.length || data.days.length > 15
     || data.available_days !== data.days.length || !finite(location.latitude) || !finite(location.longitude) || (location.elevation_m !== null && !finite(location.elevation_m))
     || !finite(data.model_location?.latitude) || !finite(data.model_location?.longitude)

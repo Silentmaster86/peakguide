@@ -62,5 +62,5 @@ test('weather has the same separation as the map and its heading clears the navb
   document.querySelector('#weather h2').getBoundingClientRect().top >=
   document.querySelector('#main-nav').getBoundingClientRect().bottom
  )).toBe(true);
- await expect(weather.getByRole('link')).toHaveAttribute('href', '/weather');
+ await expect(weather.locator('.home-weather-link')).toHaveAttribute('href', /^\/weather\?peak=(rysy|sniezka)$/);
 });

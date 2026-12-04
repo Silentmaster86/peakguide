@@ -58,12 +58,59 @@ test('recoverable outage and malformed identity never display invented values',a
  await page.goto('/weather?peak=rysy');await expect(page.getByRole('alert')).toContainText('unavailable');await expect(page.locator('.weather-day')).toHaveCount(0);
  failed=false;await page.getByRole('button',{name:'Retry',exact:true}).click();await expect(page.locator('.weather-day')).toHaveCount(5);
 });
-test('320px homepage teaser and navbar enter weather at the top without eager forecast requests',async({page})=>{
- await page.setViewportSize({width:320,height:800});await page.addInitScript(()=>{localStorage.setItem('peakguide_lang','en');localStorage.setItem('ui_theme_mode','light');});let calls=0;
- await page.route('**/.netlify/functions/weather-forecast?**',route=>{calls++;return route.fulfill({json:forecast()});});
- await page.goto('/');const teaser=page.locator('.home-weather-teaser');await teaser.scrollIntoViewIfNeeded();await expect(teaser).toBeVisible();expect(calls).toBe(0);
- expect(await teaser.evaluate(el=>getComputedStyle(el).flexDirection)).toBe('column');await teaser.getByRole('link').click();await expect(page).toHaveURL('/weather');await expect.poll(()=>page.evaluate(()=>scrollY)).toBeLessThan(3);
- await page.getByRole('button',{name:/Rysy/}).click();await expect(page.locator('.weather-day')).toHaveCount(5);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);
- await expect.poll(async()=>{const nav=await page.locator('#main-nav').boundingBox(),panel=await page.locator('.weather-forecast-panel').boundingBox();return panel.y-(nav.y+nav.height);}).toBeGreaterThanOrEqual(12);
- await page.locator('#main-nav').getByRole('button',{name:'More',exact:true}).click();await expect(page.getByRole('menuitem',{name:'Weather',exact:true})).toBeVisible();
+test('homepage loads a daily forecast near the viewport and links to its peak', async ({page}) => {
+ await page.setViewportSize({width:320,height:800});
+ await page.addInitScript(() => localStorage.setItem('peakguide_lang','en'));
+ let calls = 0;
+ await page.route('**/.netlify/functions/weather-forecast?**', route => { calls++; return route.fulfill({json:forecast()}); });
+ await page.goto('/');
+ const widget = page.locator('#weather');
+ await expect(widget).toContainText('Rysy');
+ expect(calls).toBe(0);
+ await widget.scrollIntoViewIfNeeded();
+ await expect(widget.locator('.weather-day')).toContainText('Sunrise');
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);
+ await widget.getByRole('link',{name:'View full forecast'}).click();
+ await expect(page).toHaveURL('/weather?peak=rysy');
+ await expect(page.locator('.weather-day')).toHaveCount(5);
+ await expect.poll(()=>page.evaluate(()=>scrollY)).toBeLessThan(3);
+ await page.locator('#main-nav').getByRole('button',{name:'More',exact:true}).click();
+ await expect(page.getByRole('menuitem',{name:'Weather',exact:true})).toBeVisible();
+});
+
+test('local forecast requires a click, rounds coordinates and keeps the place on navigation', async ({page,context}) => {
+ await context.grantPermissions(['geolocation']);
+ await context.setGeolocation({latitude:52.52437, longitude:13.41053});
+ await page.addInitScript(() => localStorage.setItem('peakguide_lang','en'));
+ await page.route('**/.netlify/functions/weather-forecast?**', route => {
+  const grid = new URL(route.request().url()).searchParams.get('point');
+  if (!grid) return route.fulfill({json:forecast()});
+  expect(grid).toBe('52.52,13.41');
+  return route.fulfill({json:forecast({kind:'point',latitude:52.52,longitude:13.41,elevation_m:null,time_zone:'Europe/Berlin'})});
+ });
+ await page.goto('/#weather');
+ const widget = page.locator('#weather');
+ await expect(widget.locator('.weather-day')).toBeVisible();
+ await expect(widget).toContainText('Rysy');
+ await widget.getByRole('button',{name:'Use my location'}).click();
+ await expect(widget).toContainText('Europe/Berlin');
+ await widget.getByRole('link',{name:'View full forecast'}).click();
+ await expect(page.locator('.weather-selected h2')).toHaveText('Your area');
+ await expect(page.locator('.weather-day')).toHaveCount(5);
+});
+
+test('denying location keeps the summit forecast available', async ({page}) => {
+ await page.addInitScript(() => {
+  localStorage.setItem('peakguide_lang','en');
+  Object.defineProperty(navigator,'geolocation',{value:{
+   getCurrentPosition: (_success, failure) => failure({ code: 1 })
+  }});
+ });
+ await page.route('**/.netlify/functions/weather-forecast?**', route => route.fulfill({json:forecast()}));
+ await page.goto('/#weather');
+ const widget = page.locator('#weather');
+ await widget.getByRole('button',{name:'Use my location'}).click();
+ await expect(widget.getByRole('status')).toContainText('Could not determine');
+ await expect(widget.locator('.weather-day')).toBeVisible();
+ await expect(widget.locator('.home-weather-link')).toHaveAttribute('href','/weather?peak=rysy');
 });
