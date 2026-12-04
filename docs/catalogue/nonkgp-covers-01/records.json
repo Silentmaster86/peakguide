@@ -1,0 +1,182 @@
+[
+  {
+    "id": 77,
+    "slug": "barania-gora",
+    "range_id": 25,
+    "cover_image_url": "/images/peaks/nonkgp-01/barania-gora.webp",
+    "cover_image_author": "Adrian Tync",
+    "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Barania_Gora_view_from_Rachowiec.jpg",
+    "cover_image_license": "CC BY-SA 4.0",
+    "cover_image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 72,
+    "slug": "cwilin",
+    "range_id": 22,
+    "cover_image_url": "/images/peaks/nonkgp-01/cwilin.webp",
+    "cover_image_author": "Jerzy Opioła",
+    "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Beskid_Wyspowy_a2.jpg",
+    "cover_image_license": "CC BY-SA 3.0",
+    "cover_image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "id": 64,
+    "slug": "halicz",
+    "range_id": 18,
+    "cover_image_url": "/images/peaks/nonkgp-01/halicz.webp",
+    "cover_image_author": "Henryk Bielamowicz",
+    "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Halicz_%28HB7%29.jpg",
+    "cover_image_license": "CC BY-SA 4.0",
+    "cover_image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 148,
+    "slug": "hoverla",
+    "range_id": 32,
+    "cover_image_url": "/images/peaks/nonkgp-01/hoverla.webp",
+    "cover_image_author": "EugeneB",
+    "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Goverla2013.jpg",
+    "cover_image_license": "CC BY-SA 3.0",
+    "cover_image_license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": 78,
+    "slug": "klimczok",
+    "range_id": 25,
+    "cover_image_url": "/images/peaks/nonkgp-01/klimczok.webp",
+    "cover_image_author": "Adrian Tync",
+    "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Klimczok_Beskid_Slaski.jpg",
+    "cover_image_license": "CC BY-SA 4.0",
+    "cover_image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 60,
+    "slug": "kozi-wierch",
+    "range_id": 16,
+    "cover_image_url": "/images/peaks/nonkgp-01/kozi-wierch.webp",
+    "cover_image_author": "Opioła Jerzy",
+    "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Kozi_Wierch_a1.jpg",
+    "cover_image_license": "CC BY 2.5",
+    "cover_image_license_url": "https://creativecommons.org/licenses/by/2.5"
+  },
+  {
+    "id": 150,
+    "slug": "krivan",
+    "range_id": 34,
+    "cover_image_url": "/images/peaks/nonkgp-01/krivan.webp",
+    "cover_image_author": "Jerzy Opioła",
+    "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Krywa%C5%84_a4.jpg",
+    "cover_image_license": "CC BY-SA 4.0",
+    "cover_image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 63,
+    "slug": "krzemien",
+    "range_id": 18,
+    "cover_image_url": "/images/peaks/nonkgp-01/krzemien.webp",
+    "cover_image_author": "Henryk Bielamowicz",
+    "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Krzemie%C5%84_%28HB1%29.jpg",
+    "cover_image_license": "CC BY-SA 4.0",
+    "cover_image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 65,
+    "slug": "kudlon",
+    "range_id": 19,
+    "cover_image_url": "/images/peaks/nonkgp-01/kudlon.webp",
+    "cover_image_author": "Krzysztof Dudzik-Górnicki (User:ToSter)",
+    "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Turbacz,_Kudlon.jpg",
+    "cover_image_license": "CC BY-SA 3.0",
+    "cover_image_license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": 47,
+    "slug": "lesista-wielka",
+    "range_id": 10,
+    "cover_image_url": "/images/peaks/nonkgp-01/lesista-wielka.webp",
+    "cover_image_author": "MOs810",
+    "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Lesista_Wielka,_5.7.1993r.jpg",
+    "cover_image_license": "CC BY-SA 4.0",
+    "cover_image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 75,
+    "slug": "leskowiec",
+    "range_id": 24,
+    "cover_image_url": "/images/peaks/nonkgp-01/leskowiec.webp",
+    "cover_image_author": "Pudelek (Marcin Szala)",
+    "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Leskowiec_-_wiata_i_krzy%C5%BC.JPG",
+    "cover_image_license": "CC BY-SA 4.0",
+    "cover_image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 61,
+    "slug": "maly-babia-gora",
+    "range_id": 17,
+    "cover_image_url": "/images/peaks/nonkgp-01/maly-babia-gora.webp",
+    "cover_image_author": "Jerzy Opioła",
+    "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Cyl_BG2.jpg",
+    "cover_image_license": "CC BY-SA 3.0",
+    "cover_image_license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": 32,
+    "slug": "maly-snieznik",
+    "range_id": 2,
+    "cover_image_url": "/images/peaks/nonkgp-01/maly-snieznik.webp",
+    "cover_image_author": "Petr Filippov",
+    "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Mal%C3%BD_Sn%C4%9B%C5%BEn%C3%ADk.JPG",
+    "cover_image_license": "CC BY-SA 3.0",
+    "cover_image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "id": 62,
+    "slug": "polica",
+    "range_id": 17,
+    "cover_image_url": "/images/peaks/nonkgp-01/polica.webp",
+    "cover_image_author": "Jerzy Opioła",
+    "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Polica_BM3.1.jpg",
+    "cover_image_license": "CC BY-SA 4.0",
+    "cover_image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 69,
+    "slug": "snieznica",
+    "range_id": 22,
+    "cover_image_url": "/images/peaks/nonkgp-01/snieznica.webp",
+    "cover_image_author": "Jerzy Opioła",
+    "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:%C5%9Anie%C5%BCnica_a9.jpg",
+    "cover_image_license": "CC BY-SA 3.0",
+    "cover_image_license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": 80,
+    "slug": "sokolica",
+    "range_id": 26,
+    "cover_image_url": "/images/peaks/nonkgp-01/sokolica.webp",
+    "cover_image_author": "Jerzy Opioła",
+    "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Sokolica_a1.jpg",
+    "cover_image_license": "CC BY 2.5",
+    "cover_image_license_url": "https://creativecommons.org/licenses/by/2.5"
+  },
+  {
+    "id": 79,
+    "slug": "trzy-korony",
+    "range_id": 26,
+    "cover_image_url": "/images/peaks/nonkgp-01/trzy-korony.webp",
+    "cover_image_author": "Jerzy Opioła",
+    "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Trzy_Korony_P37_%285%29.jpg",
+    "cover_image_license": "CC BY-SA 4.0",
+    "cover_image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 29,
+    "slug": "wielki-szyszak",
+    "range_id": 1,
+    "cover_image_url": "/images/peaks/nonkgp-01/wielki-szyszak.webp",
+    "cover_image_author": "Jacek Halicki",
+    "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:2015_Wielki_Szyszak,_Karkonosze,_Sudety_1.jpg",
+    "cover_image_license": "CC BY-SA 4.0",
+    "cover_image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+]
