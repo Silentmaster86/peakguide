@@ -13,7 +13,7 @@ Dziewięć okładek uzupełnia 19 zdjęć z [paczki 01](../kgp-covers-01/README.
 
 ## Fotografie
 
-Kliknij nazwę szczytu, aby zobaczyć lokalny plik WebP. Fotografie zostały pomniejszone i przekodowane. Interfejs kadruje je do ramki. Wersje pochodne są udostępniane na licencjach wskazanych poniżej.
+Kliknij nazwę szczytu, aby zobaczyć lokalny plik WebP. Fotografie zostały pomniejszone i przekodowane. Wersje pochodne są udostępniane na licencjach wskazanych poniżej.
 
 | Szczyt | Autor | Źródło i licencja |
 | --- | --- | --- |
