@@ -1,12 +1,15 @@
-"""Render standalone Supabase SQL files from the reviewed KGP cover manifest."""
+"""Render standalone Supabase SQL files from the reviewed peak cover manifest."""
 import argparse
 import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
-parser.add_argument('batch', nargs='?', default='kgp-covers-01', choices=('kgp-covers-01', 'kgp-covers-02'))
+parser.add_argument('batch', nargs='?', default='kgp-covers-01', choices=('kgp-covers-01', 'kgp-covers-02', 'nonkgp-covers-01'))
 batch = parser.parse_args().batch
+nonkgp = batch.startswith('nonkgp-')
+wrong_membership = 'p.is_korona is not false' if nonkgp else 'p.is_korona is not true'
+membership = 'p.is_korona is false' if nonkgp else 'p.is_korona'
 PACKAGE = ROOT / 'docs/catalogue' / batch
 RECORDS = json.loads((PACKAGE / 'records.json').read_text())
 FIELDS = [key for key in RECORDS[0] if key.startswith('cover_image_')]
@@ -17,7 +20,7 @@ ACTUAL = "jsonb_build_object(" + ", ".join(f"'{field}', p.{field}" for field in 
 verify = f"""-- Read-only. Status for every expected peak, including missing identities.
 with expected as (select value e from jsonb_array_elements($covers${MANIFEST}$covers$))
 select e->>'slug' as peak_slug,
-  case when p.id is null or p.active is not true or p.is_korona is not true
+  case when p.id is null or p.active is not true or {wrong_membership}
          or p.slug is distinct from e->>'slug' or p.range_id is distinct from (e->>'range_id')::bigint then 'conflict'
        when {ACTUAL} = ({TARGET}) then 'applied'
        when jsonb_strip_nulls({ACTUAL}) = '{{}}'::jsonb then 'ready'
@@ -57,7 +60,7 @@ begin
     expected := {TARGET};
     select {ACTUAL} into strict actual
       from public.peaks p where p.id = (e->>'id')::bigint and p.slug = e->>'slug'
-      and p.range_id = (e->>'range_id')::bigint and p.active and p.is_korona for update;
+      and p.range_id = (e->>'range_id')::bigint and p.active and {membership} for update;
     {guard}
     update public.peaks set
         {assign}
