@@ -3,6 +3,11 @@
   node_bundler = "esbuild"
 
 [[redirects]]
+  from = "/peaks/rudawiec-zlote"
+  to = "/peaks/rudawiec"
+  status = 301
+
+[[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
