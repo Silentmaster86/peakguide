@@ -1,0 +1,7 @@
+# Rudawiec i Ostry Wierch
+
+W Supabase SQL Editor uruchom [preflight.sql](preflight.sql) z uprawnieniami właściciela projektu. Wynik obejmuje trzy identyfikatory, ich treści redakcyjne oraz liczbę powiązanych tras, POI i oznaczeń zdobycia. Zapytanie wykonuje wyłącznie odczyt. Wiersz z pustym `current_slug` oznacza brak rekordu, a różnica względem `expected_slug` wymaga ponownego przeglądu.
+
+**Rudawiec.** W odczycie katalogu z 5 grudnia 2026 r. pinezki rekordów 4 i 46 dzieliło około 8 m. Przewodnik opisuje na tym samym szczycie różnicę między wysokością zmierzoną i podaną na tabliczce, a także zaliczanie Gór Bialskich do Gór Złotych w szerszym podziale. To przemawia za duplikatem. Kandydatem na rekord główny jest 4, który reprezentuje KGP. Przed ewentualnym ukryciem 46 należy przejrzeć powiązania, zachować historię zdobyć oraz obsłużyć dotychczasowy adres strony. [Przewodnik, s. 8](https://bezdroza.pl/pobierz-fragment/korona-polskich-gor-mountainbook-wydanie-3-praca-zbiorowa%2Cbekg3v/pdf#page=8)
+
+**Ostry Wierch.** Dla rekordu 73 katalog podaje 851 m i punkt 49.4178, 20.4204 w Pieninach. Przypisane pasmo i dotychczasowy przegląd opisów wskazują Beskid Niski. Po odczycie aktualnych tłumaczeń i powiązań należy ustalić, który szczyt opisuje ta karta, a następnie zweryfikować współrzędne i wysokość tego konkretnego wierzchołka. Ewentualna korekta lokalizacji obejmie również współrzędne używane przez pogodę. [Karta PTTK](https://malopolska.szlaki.pttk.pl/2311-pttk-malopolska-ostry-wierch) · [Wcześniejsza analiza i źródła](../nonkgp-01/unresolved.json)
