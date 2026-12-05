@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
-import { Routes, Route } from 'react-router-dom';
+import { Navigate, Routes, Route, useLocation } from 'react-router-dom';
 const HomePage = lazy(() => import('../pages/HomePage'));
 import Navbar from '../components/Navbar';
 import NavigationScroll from '../components/NavigationScroll';
@@ -24,6 +24,11 @@ const ResetPasswordPage = lazy(() => import('../pages/ResetPasswordPage'));
 const PanelPage = lazy(() => import('../pages/PanelPage'));
 import { ProtectedRoute } from '../auth/ProtectedRoute';
 
+
+function RudawiecRedirect() {
+	const { search, hash } = useLocation();
+	return <Navigate replace to={{ pathname: '/peaks/rudawiec', search, hash }} />;
+}
 
 export default function App() {
 	const [lang, setLang] = useState(
@@ -55,6 +60,7 @@ export default function App() {
 						<Routes>
 							<Route path='/' element={<HomePage lang={safeLang} />} />
 
+							<Route path='/peaks/rudawiec-zlote' element={<RudawiecRedirect />} />
 							<Route path='/peaks' element={<PeaksPage lang={safeLang} />} />
 							<Route
 								path='/peaks/:slug'

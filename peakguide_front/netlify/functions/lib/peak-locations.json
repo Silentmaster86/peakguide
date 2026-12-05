@@ -258,9 +258,9 @@
     "time_zone": "Europe/Warsaw"
   },
   "ostry-wierch": {
-    "latitude": 49.4178,
-    "longitude": 20.4204,
-    "elevation_m": 851,
+    "latitude": 49.438424,
+    "longitude": 21.122965,
+    "elevation_m": 930,
     "time_zone": "Europe/Warsaw"
   },
   "ostrzyca": {
@@ -309,12 +309,6 @@
     "latitude": 50.24477,
     "longitude": 16.976879,
     "elevation_m": 1112,
-    "time_zone": "Europe/Warsaw"
-  },
-  "rudawiec-zlote": {
-    "latitude": 50.2447,
-    "longitude": 16.9769,
-    "elevation_m": 1107,
     "time_zone": "Europe/Warsaw"
   },
   "rysy": {
