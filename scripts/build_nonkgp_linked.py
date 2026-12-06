@@ -6,7 +6,7 @@ from build_nonkgp_09 import ROOT, render_package
 
 
 def generate(check):
-    for key in ('nonkgp-12', 'nonkgp-13'):
+    for key in ('nonkgp-12', 'nonkgp-13', 'nonkgp-14'):
         folder = ROOT / 'docs/catalogue' / key
         manifest = json.loads((folder / 'manifest.json').read_text(encoding='utf-8'))
         for filename, contents in render_package(manifest, key, 'Added reviewed route and trailhead cards').items():
