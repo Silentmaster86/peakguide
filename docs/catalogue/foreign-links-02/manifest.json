@@ -1,0 +1,118 @@
+[
+  {
+    "kind": "poi",
+    "peak_id": 150,
+    "peak_slug": "krivan",
+    "trail_id": 10,
+    "trail_slug": "krivan-tri-studnicky-loop",
+    "existing_gpx": "https://mapa-turystyczna.pl/route/31p2a.gpx",
+    "url": "https://mapa-turystyczna.pl/route/31p2a",
+    "latitude": 49.139943,
+    "longitude": 19.966308,
+    "type": "trailhead",
+    "i18n": {
+      "pl": {
+        "name": "Tri studničky",
+        "description": "Punkt startowy pętli na Krywań z Tri studničky.",
+        "tips": "Sprawdź bieżące zamknięcia TANAP."
+      },
+      "en": {
+        "name": "Tri studničky",
+        "description": "Starting point of the Kriváň loop from Tri studničky.",
+        "tips": "Check current TANAP closures."
+      },
+      "ua": {
+        "name": "Tri studničky",
+        "description": "Початок кільцевого маршруту на Кривань із Tri studničky.",
+        "tips": "Перевірте актуальні обмеження TANAP."
+      },
+      "zh": {
+        "name": "Tri studničky",
+        "description": "从 Tri studničky 出发的克里万峰环线起点。",
+        "tips": "请查看 TANAP 最新封闭公告。"
+      }
+    }
+  },
+  {
+    "kind": "poi",
+    "peak_id": 148,
+    "peak_slug": "hoverla",
+    "trail_id": 8,
+    "trail_slug": "hoverla-mountain-trail",
+    "existing_gpx": "https://karpatskyi-park.in.ua/wp-content/uploads/2021/01/Na-horu-Hoverla-1.gpx",
+    "url": "https://karpatskyi-park.in.ua/en/route/hoverla-mount/",
+    "latitude": 48.2075,
+    "longitude": 24.5916,
+    "type": "trailhead",
+    "i18n": {
+      "pl": {
+        "name": "Zavoie",
+        "description": "Punkt kontrolny w uroczysku Zavoie, początek trasy parku na Howerlę.",
+        "tips": "Przed wyjazdem sprawdź zasady wejścia u administracji parku."
+      },
+      "en": {
+        "name": "Zavoie",
+        "description": "Checkpoint in the Zavoie tract where the park itinerary to Hoverla begins.",
+        "tips": "Check entry conditions with the park before travelling."
+      },
+      "ua": {
+        "name": "Zavoie",
+        "description": "Контрольний пункт в урочищі Завоє, початок паркового маршруту на Говерлу.",
+        "tips": "Перед поїздкою уточніть правила відвідування в адміністрації парку."
+      },
+      "zh": {
+        "name": "Zavoie",
+        "description": "Zavoie 地区的检查点，是公园霍韦尔拉山徒步路线的起点。",
+        "tips": "出发前请向公园管理处确认入园规定。"
+      }
+    }
+  },
+  {
+    "kind": "poi",
+    "peak_id": 149,
+    "peak_slug": "guangming-ding",
+    "trail_id": 9,
+    "trail_slug": "huangshan-south-gate-guangming-ding",
+    "existing_gpx": null,
+    "url": "https://www.openstreetmap.org/way/137554299",
+    "latitude": 30.13472,
+    "longitude": 118.16412,
+    "type": "accommodation",
+    "i18n": {
+      "pl": {
+        "name": "Hotel Guang Ming Ding",
+        "description": "Budynek hotelu Guang Ming Ding na Huangshan, w pobliżu wierzchołka Guangming Ding.",
+        "tips": "Położenie budynku według © OpenStreetMap contributors (ODbL)."
+      },
+      "en": {
+        "name": "Guang Ming Ding Hotel",
+        "description": "Guang Ming Ding Hotel building near Bright Summit on Huangshan.",
+        "tips": "Building location © OpenStreetMap contributors (ODbL)."
+      },
+      "ua": {
+        "name": "Готель Guang Ming Ding",
+        "description": "Будівля готелю Guang Ming Ding поблизу вершини Ґуанміндін у горах Хуаншань.",
+        "tips": "Розташування будівлі © OpenStreetMap contributors (ODbL)."
+      },
+      "zh": {
+        "name": "光明顶山庄",
+        "description": "黄山光明顶附近的光明顶山庄建筑。",
+        "tips": "建筑位置数据 © OpenStreetMap contributors（ODbL）。"
+      }
+    }
+  },
+  {
+    "kind": "gpx",
+    "trail_id": 5,
+    "trail_slug": "ben-nevis-mountain-track",
+    "peak_id": 147,
+    "peak_slug": "ben-nevis",
+    "route_type": "out-and-back",
+    "start": "Glen Nevis Visitor Centre",
+    "end": "Ben Nevis summit",
+    "url": "https://markxplore.co.uk/downloads/ben-nevis.gpx",
+    "page": "https://markxplore.co.uk/downloads/",
+    "points": 1908,
+    "sha256": "83ed832929fc7f10f045a616bec2ff3b39e0c4f463cc02a2ab02cd8bb4b73dff"
+  }
+]
