@@ -92,7 +92,7 @@ function Button({ children, variant = 'ghost', ...props }) {
 	);
 }
 
-export default function AdminPeaksSection({ lang = 'pl' }) {
+export default function AdminPeaksSection({ lang = 'pl', onOpenCatalogue }) {
   const t = adminText(lang);
 	const [q, setQ] = useState('');
 	const [filter, setFilter] = useState(catalogueFilters[0]);
@@ -133,6 +133,7 @@ export default function AdminPeaksSection({ lang = 'pl' }) {
 	const [mode, setMode] = useState('create');
 	const [saving, setSaving] = useState(false);
 	const [editId, setEditId] = useState(null);
+	const editingRow = items.find((row) => row.id === editId);
 	const [activeLangTab, setActiveLangTab] = useState('pl');
 
 	const [form, setForm] = useState(() => ({
@@ -728,6 +729,17 @@ export default function AdminPeaksSection({ lang = 'pl' }) {
 									}
 									label={t('Active')}
 								/>
+
+								{mode === 'edit' && onOpenCatalogue && (
+									<>
+										<Button type='button' disabled={saving} onClick={() => { setOpen(false); onOpenCatalogue('trail', editId); }}>
+											{t('Peak trails')} ({editingRow?.trail_count ?? 0})
+										</Button>
+										<Button type='button' disabled={saving} onClick={() => { setOpen(false); onOpenCatalogue('poi', editId); }}>
+											{t('Peak POIs')} ({editingRow?.poi_count ?? 0})
+										</Button>
+									</>
+								)}
 
 								<div className='ap-spacer' />
 
