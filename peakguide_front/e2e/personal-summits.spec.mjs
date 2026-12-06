@@ -50,6 +50,8 @@ test('records survive refresh, count only KGP, and failed saves can be retried',
   await card.screenshot({ path: info.outputPath('kgp-progress.png') });
   await card.getByRole('link').click();
   await expect(card.getByRole('link')).toHaveCount(2);
+  await expect(card).toContainText('Zdobyte: 2, w tym z Korony Gór Polski: 1');
+  await expect(card.locator('.summit-badge')).toHaveCount(1);
   await expect(card.getByRole('progressbar')).toHaveAttribute('value', '1');
   await card.getByRole('link', {name:'Rysy'}).click();
   await card.getByRole('button', {name:'Cofnij zdobycie'}).click();

@@ -189,13 +189,13 @@ function getLabels(lang) {
 			/* --- user contact --- */
 			contributeTitle: 'Chcesz dodać coś do PeakGuide?',
 			contributeText:
-				'Jeśli znasz ciekawy szczyt, fajny szlak albo przydatny punkt (parking/schronisko/POI) — napisz do mnie. Wiadomość trafi do zakładki Messages (admin).',
+				'Jeśli znasz ciekawy szczyt, fajny szlak albo przydatny punkt (parking/schronisko/POI) — napisz do mnie. Wiadomość trafi do zakładki „Wiadomości” w panelu admina.',
 			yourEmail: 'Twój email',
 			message: 'Wiadomość',
 			messagePh: 'Np. nazwa szczytu + link do mapy/źródła + krótki opis…',
 			send: 'Wyślij',
 			sentOk: 'Dzięki! Wiadomość wysłana ✅',
-			contactNote: 'Wiadomość trafia do panelu admina (zakładka Messages).',
+			contactNote: 'Wiadomość trafia do panelu admina (zakładka „Wiadomości”).',
 
 			tabs: {
 				messages: 'Wiadomości',
@@ -261,7 +261,7 @@ function getLabels(lang) {
 
 			contributeTitle: 'Хочете додати щось до PeakGuide?',
 			contributeText:
-				'Якщо ви знаєте цікаву вершину, маршрут або корисне місце (парковка/притулок/POI) — надішліть повідомлення. Воно з’явиться у вкладці Messages (адмін).',
+				'Якщо ви знаєте цікаву вершину, маршрут або корисне місце (парковка/притулок/POI) — надішліть повідомлення. Воно з’явиться у вкладці «Повідомлення» панелі адміністратора.',
 			yourEmail: 'Ваш email',
 			message: 'Повідомлення',
 			messagePh:
@@ -298,7 +298,7 @@ function getLabels(lang) {
 
 			contributeTitle: '想为 PeakGuide 提供内容？',
 			contributeText:
-				'如果你知道不错的山峰、路线或实用地点（停车/山屋/POI）— 请留言。信息会出现在管理员的 Messages 标签页。',
+				'如果你知道不错的山峰、路线或实用地点（停车/山屋/POI）— 请留言。信息会出现在管理员的「消息」标签页。',
 			yourEmail: '你的邮箱',
 			message: '留言',
 			messagePh: '例如：山峰名称 + 地图/来源链接 + 简短说明…',
