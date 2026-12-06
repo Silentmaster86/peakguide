@@ -52,11 +52,18 @@ function Summits({ userId, peakId, lang, peaks, catalogueReady = true }) {
     );
   } else if (list) {
     const entries = catalogue.filter(peak => marked.has(peak.id));
-    content = entries.length ? (
+    const crown = catalogue.filter(peak => peak.is_korona);
+    const climbed = entries.filter(peak => peak.is_korona).length;
+    content = <>
+      {crown.length > 0 && <p>{t.progress} <strong>{climbed} / {crown.length}</strong>
+        <progress aria-label={t.progress} value={climbed} max={crown.length} />
+      </p>}
+      {entries.length ? (
       <ul>{entries.map(peak => (
         <li key={peak.id}><Link to={'/peaks/' + peak.slug}>{peak.peak_name}</Link></li>
       ))}</ul>
-    ) : <p>{t.empty}</p>;
+    ) : <p>{t.empty} <Link to="/peaks">{t.browse}</Link></p>}
+    </>;
   } else {
     const crown = peaks.filter(peak => peak.active && peak.is_korona);
     const count = crown.filter(peak => marked.has(peak.id)).length;

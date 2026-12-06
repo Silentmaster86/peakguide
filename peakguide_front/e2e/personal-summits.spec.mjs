@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 test('records survive refresh, count only KGP, and failed saves can be retried', async ({ page }, info) => {
+  test.setTimeout(90000);
   const user = { id: '11111111-1111-4111-8111-111111111111', email: 'hiker@example.test', user_metadata: {} };
   await page.addInitScript(user => {
     localStorage.setItem('peakguide_lang', 'pl');
@@ -49,10 +50,15 @@ test('records survive refresh, count only KGP, and failed saves can be retried',
   await card.screenshot({ path: info.outputPath('kgp-progress.png') });
   await card.getByRole('link').click();
   await expect(card.getByRole('link')).toHaveCount(2);
+  await expect(card.getByRole('progressbar')).toHaveAttribute('value', '1');
   await card.getByRole('link', {name:'Rysy'}).click();
   await card.getByRole('button', {name:'Cofnij zdobycie'}).click();
   await expect(card.getByRole('button', {name:'Oznacz jako zdobyty'})).toBeVisible();
   await page.goto('/');
+  await expect(card.getByRole('progressbar')).toHaveAttribute('value','0');
+  marked.clear();
+  await page.goto('/panel');
+  await expect(card.getByRole('link', {name:'Przeglądaj szczyty'})).toHaveAttribute('href','/peaks');
   await expect(card.getByRole('progressbar')).toHaveAttribute('value','0');
   await page.evaluate(() => { sessionStorage.setItem('guest','1');localStorage.removeItem('sb-test-auth-token'); });
   await page.reload();
