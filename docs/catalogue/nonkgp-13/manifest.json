@@ -1,0 +1,514 @@
+{
+  "version": 1,
+  "peaks": [
+    {
+      "id": 60,
+      "slug": "kozi-wierch",
+      "range_id": 16,
+      "latitude": 49.21825,
+      "longitude": 20.0286,
+      "elevation_m": 2291,
+      "is_korona": false,
+      "active": true
+    },
+    {
+      "id": 67,
+      "slug": "wielki-rogal",
+      "range_id": 20,
+      "latitude": 49.4399,
+      "longitude": 20.6103,
+      "elevation_m": 1182,
+      "is_korona": false,
+      "active": true
+    },
+    {
+      "id": 84,
+      "slug": "lisa-gora",
+      "range_id": 28,
+      "latitude": 50.860278,
+      "longitude": 21.046944,
+      "elevation_m": 594,
+      "is_korona": false,
+      "active": true
+    },
+    {
+      "id": 29,
+      "slug": "wielki-szyszak",
+      "range_id": 1,
+      "latitude": 50.7775,
+      "longitude": 15.5675,
+      "elevation_m": 1510,
+      "is_korona": false,
+      "active": true
+    },
+    {
+      "id": 81,
+      "slug": "radunia",
+      "range_id": 27,
+      "latitude": 50.837369,
+      "longitude": 16.710386,
+      "elevation_m": 573,
+      "is_korona": false,
+      "active": true
+    }
+  ],
+  "ranges": [
+    {
+      "id": 1,
+      "slug": "karkonosze"
+    },
+    {
+      "id": 16,
+      "slug": "tatry"
+    },
+    {
+      "id": 20,
+      "slug": "beskid-sadecki"
+    },
+    {
+      "id": 28,
+      "slug": "gory-swietokrzyskie"
+    },
+    {
+      "id": 27,
+      "slug": "masyw-slezy"
+    }
+  ],
+  "records": [
+    {
+      "kind": "trail",
+      "body": {
+        "peak_slug": "kozi-wierch",
+        "slug": "kozi-wierch-xdq3",
+        "start_point_name": "Dolina Pięciu Stawów Polskich, pod Kozim Wierchem",
+        "end_point_name": "Kozi Wierch",
+        "distance_km": 1.5,
+        "time_min": 105,
+        "elevation_gain_m": 581,
+        "difficulty": null,
+        "route_type": "point-to-point",
+        "active": true,
+        "source_url": "https://mapa-turystyczna.pl/route/xdq3",
+        "last_verified_at": "2026-12-06T00:00:00Z",
+        "map_url": "https://mapa-turystyczna.pl/route/xdq3",
+        "gpx_url": "https://mapa-turystyczna.pl/route/xdq3.gpx",
+        "route_geometry": null,
+        "geometry_source_url": null,
+        "geometry_verified_at": null,
+        "i18n": {
+          "pl": {
+            "name": "Dolina Pięciu Stawów Polskich – Kozi Wierch",
+            "description": "Początek: Dolina Pięciu Stawów Polskich, pod Kozim Wierchem. Koniec: Kozi Wierch. Dystans i czas dotyczą całego wariantu podanego przez Mapa Turystyczna.",
+            "notes": "Na podejściu występuje zagrożenie lawinowe. Sprawdź komunikaty TOPR i TPN."
+          },
+          "en": {
+            "name": "Dolina Pięciu Stawów Polskich – Kozi Wierch",
+            "description": "Start: Dolina Pięciu Stawów Polskich, pod Kozim Wierchem. Finish: Kozi Wierch. Distance and time cover the full itinerary published by Mapa Turystyczna.",
+            "notes": "The ascent crosses avalanche terrain. Check TOPR and Tatra National Park notices."
+          },
+          "ua": {
+            "name": "Dolina Pięciu Stawów Polskich – Kozi Wierch",
+            "description": "Початок: Dolina Pięciu Stawów Polskich, pod Kozim Wierchem. Кінець: Kozi Wierch. Відстань і час наведено для всього маршруту Mapa Turystyczna.",
+            "notes": "Підйом проходить лавинонебезпечною місцевістю. Перевірте повідомлення TOPR і Татранського національного парку."
+          },
+          "zh": {
+            "name": "Dolina Pięciu Stawów Polskich – Kozi Wierch",
+            "description": "起点：Dolina Pięciu Stawów Polskich, pod Kozim Wierchem。终点：Kozi Wierch。距离和时间按 Mapa Turystyczna 公布的完整路线计算。",
+            "notes": "上山途中存在雪崩风险。出发前请查看 TOPR 及塔特拉国家公园公告。"
+          }
+        },
+        "distance_source_url": "https://mapa-turystyczna.pl/route/xdq3",
+        "distance_verified_at": "2026-12-06T00:00:00Z",
+        "elevation_gain_source_url": "https://mapa-turystyczna.pl/route/xdq3",
+        "elevation_gain_verified_at": "2026-12-06T00:00:00Z",
+        "time_source_url": "https://mapa-turystyczna.pl/route/xdq3",
+        "time_verified_at": "2026-12-06T00:00:00Z"
+      }
+    },
+    {
+      "kind": "poi",
+      "body": {
+        "peak_slug": "kozi-wierch",
+        "trail_id": null,
+        "type_slug": "trailhead",
+        "latitude": 49.210598,
+        "longitude": 20.035276,
+        "active": true,
+        "source_url": "https://mapa-turystyczna.pl/route/xdq3",
+        "last_verified_at": "2026-12-06T00:00:00Z",
+        "website_url": null,
+        "google_maps_url": null,
+        "i18n": {
+          "pl": {
+            "name": "Dolina Pięciu Stawów Polskich, pod Kozim Wierchem — początek trasy",
+            "description": "Tu rozpoczyna się wariant Dolina Pięciu Stawów Polskich – Kozi Wierch.",
+            "tips": null
+          },
+          "en": {
+            "name": "Dolina Pięciu Stawów Polskich, pod Kozim Wierchem — trailhead",
+            "description": "The Dolina Pięciu Stawów Polskich – Kozi Wierch itinerary starts here.",
+            "tips": null
+          },
+          "ua": {
+            "name": "Dolina Pięciu Stawów Polskich, pod Kozim Wierchem — початок маршруту",
+            "description": "Тут починається маршрут Dolina Pięciu Stawów Polskich – Kozi Wierch.",
+            "tips": null
+          },
+          "zh": {
+            "name": "Dolina Pięciu Stawów Polskich, pod Kozim Wierchem（步道起点）",
+            "description": "这里是路线 Dolina Pięciu Stawów Polskich – Kozi Wierch 的起点。",
+            "tips": null
+          }
+        }
+      }
+    },
+    {
+      "kind": "trail",
+      "body": {
+        "peak_slug": "wielki-rogal",
+        "slug": "wielki-rogal-kta",
+        "start_point_name": "Obidza",
+        "end_point_name": "Wielki Rogacz",
+        "distance_km": 2.6,
+        "time_min": 65,
+        "elevation_gain_m": 229,
+        "difficulty": null,
+        "route_type": "point-to-point",
+        "active": true,
+        "source_url": "https://mapa-turystyczna.pl/route/kta",
+        "last_verified_at": "2026-12-06T00:00:00Z",
+        "map_url": "https://mapa-turystyczna.pl/route/kta",
+        "gpx_url": "https://mapa-turystyczna.pl/route/kta.gpx",
+        "route_geometry": null,
+        "geometry_source_url": null,
+        "geometry_verified_at": null,
+        "i18n": {
+          "pl": {
+            "name": "Obidza – Wielki Rogacz",
+            "description": "Początek: Obidza. Koniec: Wielki Rogacz. Dystans i czas dotyczą całego wariantu podanego przez Mapa Turystyczna.",
+            "notes": "Trasa prowadzi w rejonie szczytu. Osobno zaplanuj powrót."
+          },
+          "en": {
+            "name": "Obidza – Wielki Rogacz",
+            "description": "Start: Obidza. Finish: Wielki Rogacz. Distance and time cover the full itinerary published by Mapa Turystyczna.",
+            "notes": "This route passes through the summit area. Plan the return separately."
+          },
+          "ua": {
+            "name": "Obidza – Wielki Rogacz",
+            "description": "Початок: Obidza. Кінець: Wielki Rogacz. Відстань і час наведено для всього маршруту Mapa Turystyczna.",
+            "notes": "Маршрут проходить поблизу вершини. Зворотний шлях сплануйте окремо."
+          },
+          "zh": {
+            "name": "Obidza – Wielki Rogacz",
+            "description": "起点：Obidza。终点：Wielki Rogacz。距离和时间按 Mapa Turystyczna 公布的完整路线计算。",
+            "notes": "路线经过山顶附近。请另行规划返程。"
+          }
+        },
+        "distance_source_url": "https://mapa-turystyczna.pl/route/kta",
+        "distance_verified_at": "2026-12-06T00:00:00Z",
+        "elevation_gain_source_url": "https://mapa-turystyczna.pl/route/kta",
+        "elevation_gain_verified_at": "2026-12-06T00:00:00Z",
+        "time_source_url": "https://mapa-turystyczna.pl/route/kta",
+        "time_verified_at": "2026-12-06T00:00:00Z"
+      }
+    },
+    {
+      "kind": "poi",
+      "body": {
+        "peak_slug": "wielki-rogal",
+        "trail_id": null,
+        "type_slug": "trailhead",
+        "latitude": 49.420253,
+        "longitude": 20.616867,
+        "active": true,
+        "source_url": "https://mapa-turystyczna.pl/route/kta",
+        "last_verified_at": "2026-12-06T00:00:00Z",
+        "website_url": null,
+        "google_maps_url": null,
+        "i18n": {
+          "pl": {
+            "name": "Obidza — początek trasy",
+            "description": "Tu rozpoczyna się wariant Obidza – Wielki Rogacz.",
+            "tips": null
+          },
+          "en": {
+            "name": "Obidza — trailhead",
+            "description": "The Obidza – Wielki Rogacz itinerary starts here.",
+            "tips": null
+          },
+          "ua": {
+            "name": "Obidza — початок маршруту",
+            "description": "Тут починається маршрут Obidza – Wielki Rogacz.",
+            "tips": null
+          },
+          "zh": {
+            "name": "Obidza（步道起点）",
+            "description": "这里是路线 Obidza – Wielki Rogacz 的起点。",
+            "tips": null
+          }
+        }
+      }
+    },
+    {
+      "kind": "trail",
+      "body": {
+        "peak_slug": "lisa-gora",
+        "slug": "lisa-gora-36cfy",
+        "start_point_name": "Nowa Słupia, Opatówka",
+        "end_point_name": "Nowa Słupia, rozejście szlaków",
+        "distance_km": 11.6,
+        "time_min": 214,
+        "elevation_gain_m": 415,
+        "difficulty": null,
+        "route_type": "point-to-point",
+        "active": true,
+        "source_url": "https://mapa-turystyczna.pl/route/36cfy",
+        "last_verified_at": "2026-12-06T00:00:00Z",
+        "map_url": "https://mapa-turystyczna.pl/route/36cfy",
+        "gpx_url": "https://mapa-turystyczna.pl/route/36cfy.gpx",
+        "route_geometry": null,
+        "geometry_source_url": null,
+        "geometry_verified_at": null,
+        "i18n": {
+          "pl": {
+            "name": "Nowa Słupia – Łysa Góra – Nowa Słupia",
+            "description": "Początek: Nowa Słupia, Opatówka. Koniec: Nowa Słupia, rozejście szlaków. Dystans i czas dotyczą całego wariantu podanego przez Mapa Turystyczna.",
+            "notes": "Przed wizytą sprawdź komunikat parku o zamknięciu galerii widokowej na gołoborzu."
+          },
+          "en": {
+            "name": "Nowa Słupia – Łysa Góra – Nowa Słupia",
+            "description": "Start: Nowa Słupia, Opatówka. Finish: Nowa Słupia, rozejście szlaków. Distance and time cover the full itinerary published by Mapa Turystyczna.",
+            "notes": "Check the park notice about closure of the boulder-field viewing gallery before visiting."
+          },
+          "ua": {
+            "name": "Nowa Słupia – Łysa Góra – Nowa Słupia",
+            "description": "Початок: Nowa Słupia, Opatówka. Кінець: Nowa Słupia, rozejście szlaków. Відстань і час наведено для всього маршруту Mapa Turystyczna.",
+            "notes": "Перед виходом перевірте повідомлення парку про закриття оглядової галереї над кам’яним розсипом."
+          },
+          "zh": {
+            "name": "Nowa Słupia – Łysa Góra – Nowa Słupia",
+            "description": "起点：Nowa Słupia, Opatówka。终点：Nowa Słupia, rozejście szlaków。距离和时间按 Mapa Turystyczna 公布的完整路线计算。",
+            "notes": "出发前请核实公园关于石海观景台关闭的公告。"
+          }
+        },
+        "distance_source_url": "https://mapa-turystyczna.pl/route/36cfy",
+        "distance_verified_at": "2026-12-06T00:00:00Z",
+        "elevation_gain_source_url": "https://mapa-turystyczna.pl/route/36cfy",
+        "elevation_gain_verified_at": "2026-12-06T00:00:00Z",
+        "time_source_url": "https://mapa-turystyczna.pl/route/36cfy",
+        "time_verified_at": "2026-12-06T00:00:00Z"
+      }
+    },
+    {
+      "kind": "poi",
+      "body": {
+        "peak_slug": "lisa-gora",
+        "trail_id": null,
+        "type_slug": "trailhead",
+        "latitude": 50.861629,
+        "longitude": 21.085914,
+        "active": true,
+        "source_url": "https://mapa-turystyczna.pl/route/36cfy",
+        "last_verified_at": "2026-12-06T00:00:00Z",
+        "website_url": null,
+        "google_maps_url": null,
+        "i18n": {
+          "pl": {
+            "name": "Nowa Słupia, Opatówka — początek trasy",
+            "description": "Tu rozpoczyna się wariant Nowa Słupia – Łysa Góra – Nowa Słupia.",
+            "tips": null
+          },
+          "en": {
+            "name": "Nowa Słupia, Opatówka — trailhead",
+            "description": "The Nowa Słupia – Łysa Góra – Nowa Słupia itinerary starts here.",
+            "tips": null
+          },
+          "ua": {
+            "name": "Nowa Słupia, Opatówka — початок маршруту",
+            "description": "Тут починається маршрут Nowa Słupia – Łysa Góra – Nowa Słupia.",
+            "tips": null
+          },
+          "zh": {
+            "name": "Nowa Słupia, Opatówka（步道起点）",
+            "description": "这里是路线 Nowa Słupia – Łysa Góra – Nowa Słupia 的起点。",
+            "tips": null
+          }
+        }
+      }
+    },
+    {
+      "kind": "trail",
+      "body": {
+        "peak_slug": "wielki-szyszak",
+        "slug": "wielki-szyszak-tqbt",
+        "start_point_name": "Rozdroże pod Wielkim Szyszakiem",
+        "end_point_name": "Śnieżne Kotły",
+        "distance_km": 1.8,
+        "time_min": 55,
+        "elevation_gain_m": 281,
+        "difficulty": null,
+        "route_type": "point-to-point",
+        "active": true,
+        "source_url": "https://mapa-turystyczna.pl/route/tqbt",
+        "last_verified_at": "2026-12-06T00:00:00Z",
+        "map_url": "https://mapa-turystyczna.pl/route/tqbt",
+        "gpx_url": "https://mapa-turystyczna.pl/route/tqbt.gpx",
+        "route_geometry": null,
+        "geometry_source_url": null,
+        "geometry_verified_at": null,
+        "i18n": {
+          "pl": {
+            "name": "Rozdroże pod Wielkim Szyszakiem – Śnieżne Kotły",
+            "description": "Początek: Rozdroże pod Wielkim Szyszakiem. Koniec: Śnieżne Kotły. Dystans i czas dotyczą całego wariantu podanego przez Mapa Turystyczna.",
+            "notes": "Źródło wskazuje zimowe zamknięcie odcinka z powodu lawin. Sprawdź aktualny wariant w Karkonoskim Parku Narodowym."
+          },
+          "en": {
+            "name": "Rozdroże pod Wielkim Szyszakiem – Śnieżne Kotły",
+            "description": "Start: Rozdroże pod Wielkim Szyszakiem. Finish: Śnieżne Kotły. Distance and time cover the full itinerary published by Mapa Turystyczna.",
+            "notes": "The source flags a winter avalanche closure. Check the current route with Karkonosze National Park."
+          },
+          "ua": {
+            "name": "Rozdroże pod Wielkim Szyszakiem – Śnieżne Kotły",
+            "description": "Початок: Rozdroże pod Wielkim Szyszakiem. Кінець: Śnieżne Kotły. Відстань і час наведено для всього маршруту Mapa Turystyczna.",
+            "notes": "Через лавинну небезпеку ділянку взимку закривають. Перевірте актуальний маршрут у Карконоському національному парку."
+          },
+          "zh": {
+            "name": "Rozdroże pod Wielkim Szyszakiem – Śnieżne Kotły",
+            "description": "起点：Rozdroże pod Wielkim Szyszakiem。终点：Śnieżne Kotły。距离和时间按 Mapa Turystyczna 公布的完整路线计算。",
+            "notes": "部分路段因雪崩风险在冬季关闭。请向卡尔科诺谢国家公园核实当前路线。"
+          }
+        },
+        "distance_source_url": "https://mapa-turystyczna.pl/route/tqbt",
+        "distance_verified_at": "2026-12-06T00:00:00Z",
+        "elevation_gain_source_url": "https://mapa-turystyczna.pl/route/tqbt",
+        "elevation_gain_verified_at": "2026-12-06T00:00:00Z",
+        "time_source_url": "https://mapa-turystyczna.pl/route/tqbt",
+        "time_verified_at": "2026-12-06T00:00:00Z"
+      }
+    },
+    {
+      "kind": "poi",
+      "body": {
+        "peak_slug": "wielki-szyszak",
+        "trail_id": null,
+        "type_slug": "trailhead",
+        "latitude": 50.784343,
+        "longitude": 15.573527,
+        "active": true,
+        "source_url": "https://mapa-turystyczna.pl/route/tqbt",
+        "last_verified_at": "2026-12-06T00:00:00Z",
+        "website_url": null,
+        "google_maps_url": null,
+        "i18n": {
+          "pl": {
+            "name": "Rozdroże pod Wielkim Szyszakiem — początek trasy",
+            "description": "Tu rozpoczyna się wariant Rozdroże pod Wielkim Szyszakiem – Śnieżne Kotły.",
+            "tips": null
+          },
+          "en": {
+            "name": "Rozdroże pod Wielkim Szyszakiem — trailhead",
+            "description": "The Rozdroże pod Wielkim Szyszakiem – Śnieżne Kotły itinerary starts here.",
+            "tips": null
+          },
+          "ua": {
+            "name": "Rozdroże pod Wielkim Szyszakiem — початок маршруту",
+            "description": "Тут починається маршрут Rozdroże pod Wielkim Szyszakiem – Śnieżne Kotły.",
+            "tips": null
+          },
+          "zh": {
+            "name": "Rozdroże pod Wielkim Szyszakiem（步道起点）",
+            "description": "这里是路线 Rozdroże pod Wielkim Szyszakiem – Śnieżne Kotły 的起点。",
+            "tips": null
+          }
+        }
+      }
+    },
+    {
+      "kind": "trail",
+      "body": {
+        "peak_slug": "radunia",
+        "slug": "radunia-30tn4",
+        "start_point_name": "Droga przy Przełęczy Słupickiej",
+        "end_point_name": "Przełęcz Słupicka",
+        "distance_km": 14.1,
+        "time_min": 272,
+        "elevation_gain_m": 570,
+        "difficulty": null,
+        "route_type": "point-to-point",
+        "active": true,
+        "source_url": "https://mapa-turystyczna.pl/route/30tn4",
+        "last_verified_at": "2026-12-06T00:00:00Z",
+        "map_url": "https://mapa-turystyczna.pl/route/30tn4",
+        "gpx_url": "https://mapa-turystyczna.pl/route/30tn4.gpx",
+        "route_geometry": null,
+        "geometry_source_url": null,
+        "geometry_verified_at": null,
+        "i18n": {
+          "pl": {
+            "name": "Przełęcz Słupicka – Tąpadła – rejon Ślęży",
+            "description": "Początek: Droga przy Przełęczy Słupickiej. Koniec: Przełęcz Słupicka. Dystans i czas dotyczą całego wariantu podanego przez Mapa Turystyczna.",
+            "notes": "Trzymaj się szlaku przy rezerwacie. Wstęp na wierzchołek Raduni jest zabroniony."
+          },
+          "en": {
+            "name": "Przełęcz Słupicka – Tąpadła – rejon Ślęży",
+            "description": "Start: Droga przy Przełęczy Słupickiej. Finish: Przełęcz Słupicka. Distance and time cover the full itinerary published by Mapa Turystyczna.",
+            "notes": "Follow the trail beside the reserve. Access to the summit of Radunia is prohibited."
+          },
+          "ua": {
+            "name": "Przełęcz Słupicka – Tąpadła – rejon Ślęży",
+            "description": "Початок: Droga przy Przełęczy Słupickiej. Кінець: Przełęcz Słupicka. Відстань і час наведено для всього маршруту Mapa Turystyczna.",
+            "notes": "Тримайтеся стежки біля заповідника. Вхід на вершину Радуні заборонено."
+          },
+          "zh": {
+            "name": "Przełęcz Słupicka – Tąpadła – rejon Ślęży",
+            "description": "起点：Droga przy Przełęczy Słupickiej。终点：Przełęcz Słupicka。距离和时间按 Mapa Turystyczna 公布的完整路线计算。",
+            "notes": "请沿保护区边缘的步道行走。禁止进入拉杜尼亚山顶。"
+          }
+        },
+        "distance_source_url": "https://mapa-turystyczna.pl/route/30tn4",
+        "distance_verified_at": "2026-12-06T00:00:00Z",
+        "elevation_gain_source_url": "https://mapa-turystyczna.pl/route/30tn4",
+        "elevation_gain_verified_at": "2026-12-06T00:00:00Z",
+        "time_source_url": "https://mapa-turystyczna.pl/route/30tn4",
+        "time_verified_at": "2026-12-06T00:00:00Z"
+      }
+    },
+    {
+      "kind": "poi",
+      "body": {
+        "peak_slug": "radunia",
+        "trail_id": null,
+        "type_slug": "trailhead",
+        "latitude": 50.833752,
+        "longitude": 16.740974,
+        "active": true,
+        "source_url": "https://mapa-turystyczna.pl/route/30tn4",
+        "last_verified_at": "2026-12-06T00:00:00Z",
+        "website_url": null,
+        "google_maps_url": null,
+        "i18n": {
+          "pl": {
+            "name": "Droga przy Przełęczy Słupickiej — początek trasy",
+            "description": "Tu rozpoczyna się wariant Przełęcz Słupicka – Tąpadła – rejon Ślęży.",
+            "tips": null
+          },
+          "en": {
+            "name": "Droga przy Przełęczy Słupickiej — trailhead",
+            "description": "The Przełęcz Słupicka – Tąpadła – rejon Ślęży itinerary starts here.",
+            "tips": null
+          },
+          "ua": {
+            "name": "Droga przy Przełęczy Słupickiej — початок маршруту",
+            "description": "Тут починається маршрут Przełęcz Słupicka – Tąpadła – rejon Ślęży.",
+            "tips": null
+          },
+          "zh": {
+            "name": "Droga przy Przełęczy Słupickiej（步道起点）",
+            "description": "这里是路线 Przełęcz Słupicka – Tąpadła – rejon Ślęży 的起点。",
+            "tips": null
+          }
+        }
+      }
+    }
+  ]
+}
