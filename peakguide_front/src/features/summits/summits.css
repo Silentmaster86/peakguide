@@ -9,3 +9,9 @@
   .summit-flag { animation: summit-flag-in .25s ease-out; }
   @keyframes summit-flag-in { from { transform: translateY(-.3em); opacity: 0; } }
 }
+.personal-summits .summit-list { list-style: none; margin: .75rem 0 0; padding: 0; display: grid; gap: .6rem; grid-template-columns: repeat(auto-fill, minmax(min(14rem, 100%), 1fr)); }
+.personal-summits .summit-list a { display: flex; align-items: center; gap: .6rem; padding: .7rem .9rem; border: 1px solid var(--border); border-radius: .8rem; background: var(--surface); text-decoration: none; }
+.personal-summits .summit-list a:hover, .personal-summits .summit-list a:focus-visible { border-color: var(--primary); }
+.personal-summits .summit-name { font-weight: 650; flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.personal-summits .summit-meta { color: var(--muted); font-size: .9em; white-space: nowrap; }
+.personal-summits .summit-badge { padding: .1rem .5rem; border-radius: 999px; background: var(--primary); color: var(--on-primary, #fff); font-size: .75em; font-weight: 700; white-space: nowrap; }
