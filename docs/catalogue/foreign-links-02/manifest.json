@@ -114,19 +114,5 @@
     "page": "https://markxplore.co.uk/downloads/",
     "points": 1908,
     "sha256": "83ed832929fc7f10f045a616bec2ff3b39e0c4f463cc02a2ab02cd8bb4b73dff"
-  },
-  {
-    "kind": "gpx",
-    "trail_id": 7,
-    "trail_slug": "scafell-pike-hollow-stones",
-    "peak_id": 145,
-    "peak_slug": "scafell-pike",
-    "route_type": "out-and-back",
-    "start": "Lake Head National Trust car park, Wasdale",
-    "end": "Scafell Pike summit",
-    "url": "https://www.uklakedistrict.com/assets/gpx/wainwrights/001-scafell-pike.gpx",
-    "page": "https://www.uklakedistrict.com/walks/scafell-pike/",
-    "points": 425,
-    "sha256": "2a6b90e0dd36fee0dd5de5c1adef0e8d0af423849298ad7db3c88581dc5343fe"
   }
 ]
