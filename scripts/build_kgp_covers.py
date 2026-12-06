@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
-parser.add_argument('batch', nargs='?', default='kgp-covers-01', choices=('kgp-covers-01', 'kgp-covers-02', 'nonkgp-covers-01', 'nonkgp-covers-02', 'nonkgp-covers-03', 'nonkgp-covers-04'))
+parser.add_argument('batch', nargs='?', default='kgp-covers-01', choices=('kgp-covers-01', 'kgp-covers-02', 'nonkgp-covers-01', 'nonkgp-covers-02', 'nonkgp-covers-03', 'nonkgp-covers-04', 'nonkgp-covers-05'))
 batch = parser.parse_args().batch
 nonkgp = batch.startswith('nonkgp-')
 wrong_membership = 'p.is_korona is not false' if nonkgp else 'p.is_korona is not true'
