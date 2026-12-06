@@ -18,6 +18,7 @@ export default function PanelPage({ lang = 'pl' }) {
 	const t = useMemo(() => getLabels(safeLang), [safeLang]);
 
 	const [adminTab, setAdminTab] = useState('peaks');
+	const [toolsFocus, setToolsFocus] = useState(null);
 	const isAdmin = !!user?.is_admin;
 	const displayName = user?.display_name || user?.displayName || user?.email || '—';
 
@@ -54,7 +55,7 @@ export default function PanelPage({ lang = 'pl' }) {
 								key={tab}
 								type='button'
 								aria-pressed={adminTab === tab}
-								onClick={() => setAdminTab(tab)}
+								onClick={() => { setAdminTab(tab); setToolsFocus(null); }}
 								style={{
 									...styles.tabBtn,
 									...(adminTab === tab ? styles.tabBtnActive : null),
@@ -69,10 +70,10 @@ export default function PanelPage({ lang = 'pl' }) {
 						{adminTab === 'messages' && (
 							<AdminMessagesSection lang={safeLang} />
 						)}
-						{adminTab === 'peaks' && <AdminPeaksSection lang={safeLang} />}
+						{adminTab === 'peaks' && <AdminPeaksSection lang={safeLang} onOpenCatalogue={(kind, peakId) => { setToolsFocus({ kind, peakId }); setAdminTab('tools'); }} />}
 						{adminTab === 'users' && <AdminUsersSection lang={safeLang} />}
 						{adminTab === 'tools' && (
-							<AdminTools lang={safeLang}/>
+							<AdminTools lang={safeLang} focus={toolsFocus} onClearFocus={() => setToolsFocus(null)} />
 						)}
 					</div>
 				</section>

@@ -43,3 +43,27 @@ test('admin can create a trail, preserve failed drafts and edit a POI',async({pa
  expect(writes[2]).toMatchObject({p_id:4,p_expected_updated_at:'2026-11-15T00:00:00Z',p_body:{active:false}});
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);
 });
+test('admin opens the trails and POIs of the edited peak',async({page})=>{
+ const user={id:'11111111-1111-4111-8111-111111111111',email:'admin@example.test',user_metadata:{}};
+ const profile={...user,role:'admin',is_admin:true};
+ await page.addInitScript(user=>{localStorage.setItem('peakguide_lang','pl');localStorage.setItem('sb-test-auth-token',JSON.stringify({access_token:'test-token',refresh_token:'test-refresh',expires_at:Math.floor(Date.now()/1000)+3600,user}));},user);
+ const peaks=[1,2].map(id=>({id,slug:'peak-'+id,active:true,peaks_i18n:[{lang:'pl',name:'Szczyt '+id}],trails:[{count:1}],pois:[{count:1}]}));
+ await page.route('https://test.supabase.co/**',async route=>{
+  const url=new URL(route.request().url());const name=url.pathname.split('/').at(-1);let data=[];
+  if(name==='user')data=user;
+  if(name==='profiles')data=url.searchParams.has('id')?profile:[profile];
+  if(name==='peaks')data=peaks;
+  if(name==='trails')data=[1,2].map(id=>({id,peak_id:id,slug:'trail-'+id,active:true,trails_i18n:[{lang:'pl',name:'Trasa '+id}]}));
+  if(name==='pois')data=[1,2].map(id=>({id,peak_id:id,type_id:1,active:true,pois_i18n:[{lang:'pl',name:'Punkt '+id}]}));
+  return route.fulfill({status:200,contentType:'application/json',body:JSON.stringify(data)});
+ });
+ await page.goto('/panel');
+ await page.locator('.ap-peak-link:visible',{hasText:'Szczyt 2'}).first().click();
+ await page.getByRole('button',{name:'Trasy tego szczytu (1)'}).click();
+ const list=page.locator('.catalogue-editor-list li');
+ await expect(list).toHaveCount(1);await expect(list).toContainText('Trasa 2');
+ await page.getByRole('button',{name:'Punkty POI',exact:true}).click();
+ await expect(list).toHaveCount(1);await expect(list).toContainText('Punkt 2');
+ await page.getByRole('button',{name:'Pokaż wszystkie'}).click();
+ await expect(list).toHaveCount(2);
+});

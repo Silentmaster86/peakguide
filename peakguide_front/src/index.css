@@ -503,3 +503,4 @@ a:focus-visible > .catalogue-card {
 .catalogue-entry-stats, .catalogue-entry-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; }
 .catalogue-entry-stats { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--border); font-size: .85rem; }
 .catalogue-entry-badge { background: var(--pill-bg); color: var(--text); padding: 3px 9px; border-radius: 999px; }
+.catalogue-editor-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 12px 0; }

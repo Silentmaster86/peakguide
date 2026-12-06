@@ -4,12 +4,13 @@ import {loadCatalogue,saveCatalogue} from './api';
 import {catalogueLabels} from './labels';
 import {commonFields,fields,langs,draftFor,payloadFor} from './fields';
 
-export default function AdminCatalogueSection({kind='trail',lang='pl'}){
+export default function AdminCatalogueSection({kind='trail',lang='pl',peakId=null,onClearPeak}){
  const t=catalogueLabels(lang);
  const [data,setData]=useState({items:[],peaks:[],types:[],trails:[]});
  const [loading,setLoading]=useState(true),[error,setError]=useState(''),[retry,setRetry]=useState(0);
  const [editing,setEditing]=useState(null),[draft,setDraft]=useState(null),[busy,setBusy]=useState(false),[locale,setLocale]=useState(lang);
  const formRef=useRef(null),generation=useRef(0),draftVersion=useRef(0);
+ const items=peakId==null?data.items:data.items.filter(row=>String(row.peak_id)===String(peakId));
  const label=(rows,id,table)=>{const row=rows.find(r=>String(r.id)===String(id));return row?.[table]?.find(r=>r.lang===lang)?.name||row?.[table]?.[0]?.name||row?.slug||id;};
  useEffect(()=>{
   let alive=true;
@@ -54,6 +55,7 @@ export default function AdminCatalogueSection({kind='trail',lang='pl'}){
    {['name','description',kind==='trail'?'notes':'tips'].map(key=><label key={key}>{t[key]} ({locale.toUpperCase()})<textarea disabled={busy} rows={key==='name'?1:4} value={draft.i18n[locale]?.[key]||''} onChange={e=>setDraft({...draft,i18n:{...draft.i18n,[locale]:{...draft.i18n[locale],[key]:e.target.value}}})}/></label>)}
    <div className="catalogue-editor-actions"><button disabled={busy} type="submit">{busy?t.loading:t.save}</button><button disabled={busy} type="button" onClick={()=>{draftVersion.current++;setDraft(null);setEditing(null);setError('');}}>{t.cancel}</button></div>
   </form>}
-  {loading?<p role="status">{t.loading}</p>:!data.items.length?<p>{t.empty}</p>:<ul className="catalogue-editor-list">{data.items.map(row=><li key={row.id}><span>{label(data.items,row.id,`${kind==='trail'?'trails':'pois'}_i18n`)} · {row.active?t.active:t.unpublished}</span><button disabled={busy} type="button" onClick={()=>open(row)}>{t.edit}</button></li>)}</ul>}
+  {peakId!=null&&!loading&&<p className="catalogue-editor-filter">{t.peak}: <strong>{label(data.peaks,peakId,'peaks_i18n')}</strong> <button type="button" onClick={onClearPeak}>{t.showAll}</button></p>}
+  {loading?<p role="status">{t.loading}</p>:!items.length?<p>{t.empty}</p>:<ul className="catalogue-editor-list">{items.map(row=><li key={row.id}><span>{label(data.items,row.id,`${kind==='trail'?'trails':'pois'}_i18n`)} · {row.active?t.active:t.unpublished}</span><button disabled={busy} type="button" onClick={()=>open(row)}>{t.edit}</button></li>)}</ul>}
  </section>;
 }
