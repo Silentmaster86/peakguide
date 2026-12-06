@@ -1,6 +1,6 @@
 import PersonalSummits from '../features/summits/PersonalSummits';
 import { useMemo, useRef, useState } from 'react';
-import { countLabel, formatDuration } from '../utils/format';
+import { countLabel, countNoun, formatDuration } from '../utils/format';
 import PageSEO from '../seo/PageSEO';
 import { fetchPeaks, fetchTrails } from '../api/peakguide';
 import { useAsync } from '../hooks/useAsync';
@@ -26,7 +26,7 @@ import '../components/home/home.css';
 const FEATURED_TRAILS = 3;
 
 export default function HomePage({ lang = 'pl' }) {
-	const t = useMemo(() => ({ ...getLabels(lang), count: (number, noun) => countLabel(number, noun, lang), duration: (minutes) => formatDuration(minutes, lang), difficulty: (value) => ({ pl: { easy: 'łatwa', moderate: 'średnia', hard: 'trudna' }, en: { easy: 'easy', moderate: 'moderate', hard: 'hard' }, ua: { easy: 'легкий', moderate: 'середній', hard: 'складний' }, zh: { easy: '简单', moderate: '中等', hard: '困难' } })[lang]?.[value] || value }), [lang]);
+	const t = useMemo(() => ({ ...getLabels(lang), count: (number, noun) => countLabel(number, noun, lang), countNoun: (number, noun) => countNoun(number, noun, lang), duration: (minutes) => formatDuration(minutes, lang), difficulty: (value) => ({ pl: { easy: 'łatwa', moderate: 'średnia', hard: 'trudna' }, en: { easy: 'easy', moderate: 'moderate', hard: 'hard' }, ua: { easy: 'легкий', moderate: 'середній', hard: 'складний' }, zh: { easy: '简单', moderate: '中等', hard: '困难' } })[lang]?.[value] || value }), [lang]);
 	const [retryKey, setRetryKey] = useState(0);
 	const rootRef = useRef(null);
 	useReveal(rootRef);
