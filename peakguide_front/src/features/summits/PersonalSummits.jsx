@@ -62,7 +62,7 @@ function Summits({ userId, peakId, lang, peaks, catalogueReady = true }) {
       </p>}
       {entries.length ? <>
       <p>{t.summary(entries.length, climbed)}</p>
-      <ul className="summit-list">{entries.map(peak => (
+      <ul className="summit-list" role="list">{entries.map(peak => (
         <li key={peak.id}>
           <Link to={'/peaks/' + peak.slug}>
             <span className="summit-name">{peak.peak_name}</span>
