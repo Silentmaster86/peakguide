@@ -58,7 +58,7 @@ test('admin opens the trails and POIs of the edited peak',async({page})=>{
   return route.fulfill({status:200,contentType:'application/json',body:JSON.stringify(data)});
  });
  await page.goto('/panel');
- await page.getByRole('row',{name:/Szczyt 2/}).getByRole('button',{name:'Edytuj'}).click();
+ await page.locator('.ap-peak-link:visible',{hasText:'Szczyt 2'}).first().click();
  await page.getByRole('button',{name:'Trasy tego szczytu (1)'}).click();
  const list=page.locator('.catalogue-editor-list li');
  await expect(list).toHaveCount(1);await expect(list).toContainText('Trasa 2');
