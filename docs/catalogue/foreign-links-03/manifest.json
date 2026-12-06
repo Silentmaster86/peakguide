@@ -1,0 +1,16 @@
+[
+ {
+  "kind": "gpx",
+  "trail_id": 6,
+  "trail_slug": "yr-wyddfa-llanberis-path",
+  "peak_id": 146,
+  "peak_slug": "yr-wyddfa",
+  "route_type": "out-and-back",
+  "start": "Far end of Victoria Terrace, Llanberis",
+  "end": "Yr Wyddfa summit",
+  "url": "https://britlens.com/walks/llanberis-path-snowdon.gpx",
+  "page": "https://britlens.com/walks/llanberis-path-snowdon/",
+  "points": 351,
+  "sha256": "ce6d3561590ff98d0c74f3c5d534a9d92b5a10d93f1dd797ffb32fbffbef0014"
+ }
+]

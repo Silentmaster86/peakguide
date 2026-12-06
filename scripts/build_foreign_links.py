@@ -3,9 +3,14 @@ import argparse
 import json
 from pathlib import Path
 
-FOLDER = Path(__file__).resolve().parents[1] / 'docs/catalogue/foreign-links-02'
-KEY = 'foreign-links-02'
-manifest = json.dumps(json.loads((FOLDER / 'manifest.json').read_text()), ensure_ascii=True, separators=(',', ':'))
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('batch', nargs='?', default='foreign-links-02', choices=('foreign-links-02', 'foreign-links-03'))
+parser.add_argument('--check', action='store_true')
+args = parser.parse_args()
+KEY = args.batch
+FOLDER = Path(__file__).resolve().parents[1] / 'docs/catalogue' / KEY
+records = json.loads((FOLDER / 'manifest.json').read_text())
+manifest = json.dumps(records, ensure_ascii=True, separators=(',', ':'))
 header = f"""begin;
 set local lock_timeout='5s';
 set local timezone='UTC';
@@ -85,7 +90,7 @@ rollback = header + "  if saved is null then return; end if;\n" + loop + """
 end $batch$;
 commit;
 """
-verify = f"""-- Read-only. Five rows with both flags true after import.
+verify = f"""-- Read-only. {len(records)} rows with both flags true after import.
 with expected as (select value r from jsonb_array_elements($m${manifest}$m$::jsonb)),
 receipt as (select snapshot s from peakguide_private.catalogue_batch_receipts where batch_key='{KEY}')
 select r->>'peak_slug' peak_slug,r->>'kind' kind,
@@ -99,9 +104,7 @@ select r->>'peak_slug' peak_slug,r->>'kind' kind,
 from expected left join receipt on true left join public.peaks p on p.id=(r->>'peak_id')::bigint and p.slug=r->>'peak_slug'
 left join public.trails t on t.id=(r->>'trail_id')::bigint and t.slug=r->>'trail_slug' order by peak_slug;
 """
-parser = argparse.ArgumentParser(description=__doc__)
-parser.add_argument('--check', action='store_true')
-check = parser.parse_args().check
+check = args.check
 for name, sql in [('apply', apply), ('rollback', rollback), ('verify', verify)]:
     path = FOLDER / (name + '.sql')
     if check:
