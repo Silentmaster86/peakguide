@@ -439,7 +439,7 @@
         "source_url": "https://mapa-turystyczna.pl/route/30tn4",
         "last_verified_at": "2026-12-06T00:00:00Z",
         "map_url": "https://mapa-turystyczna.pl/route/30tn4",
-        "gpx_url": "https://mapa-turystyczna.pl/route/30tn4.gpx",
+        "gpx_url": null,
         "route_geometry": null,
         "geometry_source_url": null,
         "geometry_verified_at": null,
