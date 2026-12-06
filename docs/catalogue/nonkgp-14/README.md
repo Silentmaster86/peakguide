@@ -2,10 +2,10 @@
 
 | Szczyt | Wariant | Dystans / podejście / czas | Źródło |
 |---|---|---|---|
-| dzikowiec | Schronisko PTTK Andrzejówka → Dzikowiec Wielki | 10.4 km / 386 m / 194 min | [Planer Mapa Turystyczna](https://mapa-turystyczna.pl/route?q=50.684909,16.278203;50.723889,16.205833) |
-| maly-snieznik | Międzygórze, ul. Pocztowa → Mały Śnieżnik | 8.9 km / 769 m / 215 min | [Planer Mapa Turystyczna](https://mapa-turystyczna.pl/route?q=50.22855,16.765037;50.1914,16.8153) |
+| dzikowiec | Schronisko PTTK Andrzejówka → Dzikowiec Wielki | 10.4 km / 386 m / 194 min | [Planer](https://mapa-turystyczna.pl/route?q=50.684909,16.278203;50.723889,16.205833) · [GPX](https://mapa-turystyczna.pl/route/export?q=50.684909,16.278203;50.723889,16.205833) |
+| maly-snieznik | Międzygórze, ul. Pocztowa → Mały Śnieżnik | 8.9 km / 769 m / 215 min | [Planer](https://mapa-turystyczna.pl/route?q=50.22855,16.765037;50.1914,16.8153) · [GPX](https://mapa-turystyczna.pl/route/export?q=50.22855,16.765037;50.1914,16.8153) |
 
-Obie trasy wyznaczono w planerze Mapa Turystyczna od punktu startowego do współrzędnych wierzchołka z katalogu. Planer kończy trasę ok. 10 m (Dzikowiec Wielki) i ok. 40 m (Mały Śnieżnik) od tych współrzędnych. Dzikowiec Wielki prowadzi w całości znakowanymi szlakami. Na Mały Śnieżnik ostatnie ok. 100 m prowadzi ścieżką nieoznakowaną; karta trasy o tym informuje. Planer nie udostępnia pliku GPX, dlatego `gpx_url` jest pusty. Punkt startowy to pierwszy punkt trasy w planerze.
+Obie trasy wyznaczono w planerze Mapa Turystyczna od punktu startowego do współrzędnych wierzchołka z katalogu. Ostatni punkt GPX z planera leży ok. 10 m (Dzikowiec Wielki) i ok. 60 m (Mały Śnieżnik) od tych współrzędnych. Dzikowiec Wielki prowadzi w całości znakowanymi szlakami. Na Mały Śnieżnik ostatnie ok. 100 m prowadzi ścieżką nieoznakowaną; karta trasy o tym informuje. `gpx_url` wskazuje eksport GPX tego samego wariantu (`/route/export?q=…`, przycisk „Pobierz GPX” w planerze). Punkt startowy to pierwszy punkt trasy w planerze.
 
 Pozostałe szczyty bez trasy nie weszły do paczki:
 
