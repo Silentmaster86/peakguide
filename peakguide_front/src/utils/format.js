@@ -1,14 +1,17 @@
 export const localeFor = (lang) => ({ pl: 'pl-PL', en: 'en-GB', ua: 'uk-UA', zh: 'zh-CN' })[lang] || 'pl-PL';
-export function countLabel(count, noun, lang = 'pl') {
-  const forms = {
-    pl: { peaks: { one: 'szczyt', few: 'szczyty', other: 'szczytów' }, ranges: { one: 'pasmo', few: 'pasma', other: 'pasm' } },
-    en: { peaks: { one: 'peak', other: 'peaks' }, ranges: { one: 'range', other: 'ranges' } },
-    ua: { peaks: { one: 'вершина', few: 'вершини', other: 'вершин' }, ranges: { one: 'хребет', few: 'хребти', other: 'хребтів' } },
-    zh: { peaks: { other: '座山峰' }, ranges: { other: '条山脉' } },
-  };
-  const dict = (forms[lang] || forms.pl)[noun];
+const COUNT_FORMS = {
+  pl: { peaks: { one: 'szczyt', few: 'szczyty', other: 'szczytów' }, ranges: { one: 'pasmo', few: 'pasma', other: 'pasm' }, trails: { one: 'trasa', few: 'trasy', other: 'tras' }, countries: { one: 'kraj', few: 'kraje', other: 'krajów' } },
+  en: { peaks: { one: 'peak', other: 'peaks' }, ranges: { one: 'range', other: 'ranges' }, trails: { one: 'trail', other: 'trails' }, countries: { one: 'country', other: 'countries' } },
+  ua: { peaks: { one: 'вершина', few: 'вершини', other: 'вершин' }, ranges: { one: 'хребет', few: 'хребти', other: 'хребтів' }, trails: { one: 'маршрут', few: 'маршрути', other: 'маршрутів' }, countries: { one: 'країна', few: 'країни', other: 'країн' } },
+  zh: { peaks: { other: '座山峰' }, ranges: { other: '条山脉' }, trails: { other: '条路线' }, countries: { other: '个国家' } },
+};
+export function countNoun(count, noun, lang = 'pl') {
+  const dict = (COUNT_FORMS[lang] || COUNT_FORMS.pl)[noun];
   const category = new Intl.PluralRules(localeFor(lang)).select(count);
-  return `${count.toLocaleString(localeFor(lang))} ${dict[category] || dict.other}`;
+  return dict[category] || dict.other;
+}
+export function countLabel(count, noun, lang = 'pl') {
+  return `${count.toLocaleString(localeFor(lang))} ${countNoun(count, noun, lang)}`;
 }
 export function formatDuration(minutes, lang = 'pl') {
   const total = Number(minutes);

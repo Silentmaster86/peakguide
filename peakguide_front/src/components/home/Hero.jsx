@@ -56,9 +56,9 @@ export default function Hero({ t, peaksCount, trailsCount, countriesCount, searc
 				</div>
 
 				<div className='home-hero-stats'>
-					<HeroStat value={peaksCount} label={t.peaksLabel} />
-					<HeroStat value={trailsCount} label={t.trailsLabel} />
-					<HeroStat value={countriesCount} label={t.countriesLabel} />
+					<HeroStat value={peaksCount} label={t.countNoun(peaksCount, 'peaks')} />
+					<HeroStat value={trailsCount} label={t.countNoun(trailsCount, 'trails')} />
+					<HeroStat value={countriesCount} label={t.countNoun(countriesCount, 'countries')} />
 				</div>
 			</div>
 

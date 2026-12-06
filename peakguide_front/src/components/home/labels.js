@@ -9,10 +9,6 @@ export function getLabels(lang) {
       explorePeaks: 'Odkrywaj szczyty',
       exploreTrails: 'Odkrywaj trasy',
 
-      peaksLabel: 'Szczyty',
-      trailsLabel: 'Trasy',
-      countriesLabel: 'Kraje',
-
       quickPeaks: 'Szczyty',
       quickPeaksBody: 'Odkrywaj góry',
       quickTrails: 'Trasy',
@@ -139,10 +135,6 @@ export function getLabels(lang) {
 
       explorePeaks: 'Explore Peaks',
       exploreTrails: 'Explore Trails',
-
-      peaksLabel: 'Peaks',
-      trailsLabel: 'Trails',
-      countriesLabel: 'Countries',
 
       quickPeaks: 'Peaks',
       quickPeaksBody: 'Discover mountains',
@@ -273,10 +265,6 @@ export function getLabels(lang) {
       explorePeaks: 'Досліджувати вершини',
       exploreTrails: 'Досліджувати маршрути',
 
-      peaksLabel: 'Вершини',
-      trailsLabel: 'Маршрути',
-      countriesLabel: 'Країни',
-
       quickPeaks: 'Вершини',
       quickPeaksBody: 'Відкривай гори',
       quickTrails: 'Маршрути',
@@ -402,10 +390,6 @@ export function getLabels(lang) {
 
       explorePeaks: '探索山峰',
       exploreTrails: '探索路线',
-
-      peaksLabel: '山峰',
-      trailsLabel: '路线',
-      countriesLabel: '国家',
 
       quickPeaks: '山峰',
       quickPeaksBody: '探索山地',
