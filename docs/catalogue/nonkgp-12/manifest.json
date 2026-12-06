@@ -1,0 +1,510 @@
+{
+  "version": 1,
+  "peaks": [
+    {
+      "id": 37,
+      "slug": "jeleniec-orlickie",
+      "range_id": 10,
+      "latitude": 50.69015,
+      "longitude": 16.31135,
+      "elevation_m": 902,
+      "is_korona": false,
+      "active": true
+    },
+    {
+      "id": 40,
+      "slug": "sredniak-sowie",
+      "range_id": 10,
+      "latitude": 50.6717,
+      "longitude": 16.2353,
+      "elevation_m": 781,
+      "is_korona": false,
+      "active": true
+    },
+    {
+      "id": 36,
+      "slug": "iwinka",
+      "range_id": 4,
+      "latitude": 50.23963,
+      "longitude": 16.98216,
+      "elevation_m": 1079,
+      "is_korona": false,
+      "active": true
+    },
+    {
+      "id": 49,
+      "slug": "naroza",
+      "range_id": 11,
+      "latitude": 50.4591,
+      "longitude": 16.3467,
+      "elevation_m": 849,
+      "is_korona": false,
+      "active": true
+    },
+    {
+      "id": 73,
+      "slug": "ostry-wierch",
+      "range_id": 23,
+      "latitude": 49.438424,
+      "longitude": 21.122965,
+      "elevation_m": 930,
+      "is_korona": false,
+      "active": true
+    }
+  ],
+  "ranges": [
+    {
+      "id": 4,
+      "slug": "gory-bialskie"
+    },
+    {
+      "id": 10,
+      "slug": "gory-kamienne"
+    },
+    {
+      "id": 11,
+      "slug": "gory-stolowe"
+    },
+    {
+      "id": 23,
+      "slug": "beskid-niski"
+    }
+  ],
+  "records": [
+    {
+      "kind": "trail",
+      "body": {
+        "peak_slug": "jeleniec-orlickie",
+        "slug": "jeleniec-orlickie-egi9",
+        "start_point_name": "Andrzejówka, parking",
+        "end_point_name": "Skalna Brama",
+        "distance_km": 3.6,
+        "time_min": 74,
+        "elevation_gain_m": 200,
+        "difficulty": null,
+        "route_type": "point-to-point",
+        "active": true,
+        "source_url": "https://mapa-turystyczna.pl/route/egi9",
+        "last_verified_at": "2026-12-06T00:00:00Z",
+        "map_url": "https://mapa-turystyczna.pl/route/egi9",
+        "gpx_url": "https://mapa-turystyczna.pl/route/egi9.gpx",
+        "route_geometry": null,
+        "geometry_source_url": null,
+        "geometry_verified_at": null,
+        "i18n": {
+          "pl": {
+            "name": "Andrzejówka – Skalna Brama",
+            "description": "Początek: Andrzejówka, parking. Koniec: Skalna Brama. Dystans i czas dotyczą całego wariantu podanego przez Mapa Turystyczna.",
+            "notes": "Trasa prowadzi w rejonie szczytu. Osobno zaplanuj powrót."
+          },
+          "en": {
+            "name": "Andrzejówka – Skalna Brama",
+            "description": "Start: Andrzejówka, parking. Finish: Skalna Brama. Distance and time cover the full itinerary published by Mapa Turystyczna.",
+            "notes": "This route passes through the summit area. Plan the return separately."
+          },
+          "ua": {
+            "name": "Andrzejówka – Skalna Brama",
+            "description": "Початок: Andrzejówka, parking. Кінець: Skalna Brama. Відстань і час наведено для всього маршруту Mapa Turystyczna.",
+            "notes": "Маршрут проходить поблизу вершини. Зворотний шлях сплануйте окремо."
+          },
+          "zh": {
+            "name": "Andrzejówka – Skalna Brama",
+            "description": "起点：Andrzejówka, parking。终点：Skalna Brama。距离和时间按 Mapa Turystyczna 公布的完整路线计算。",
+            "notes": "路线经过山顶附近。请另行规划返程。"
+          }
+        },
+        "distance_source_url": "https://mapa-turystyczna.pl/route/egi9",
+        "distance_verified_at": "2026-12-06T00:00:00Z",
+        "elevation_gain_source_url": "https://mapa-turystyczna.pl/route/egi9",
+        "elevation_gain_verified_at": "2026-12-06T00:00:00Z",
+        "time_source_url": "https://mapa-turystyczna.pl/route/egi9",
+        "time_verified_at": "2026-12-06T00:00:00Z"
+      }
+    },
+    {
+      "kind": "poi",
+      "body": {
+        "peak_slug": "jeleniec-orlickie",
+        "trail_id": null,
+        "type_slug": "trailhead",
+        "latitude": 50.685243,
+        "longitude": 16.278333,
+        "active": true,
+        "source_url": "https://mapa-turystyczna.pl/route/egi9",
+        "last_verified_at": "2026-12-06T00:00:00Z",
+        "website_url": null,
+        "google_maps_url": null,
+        "i18n": {
+          "pl": {
+            "name": "Andrzejówka, parking — początek trasy",
+            "description": "Tu rozpoczyna się wariant Andrzejówka – Skalna Brama.",
+            "tips": null
+          },
+          "en": {
+            "name": "Andrzejówka, parking — trailhead",
+            "description": "The Andrzejówka – Skalna Brama itinerary starts here.",
+            "tips": null
+          },
+          "ua": {
+            "name": "Andrzejówka, parking — початок маршруту",
+            "description": "Тут починається маршрут Andrzejówka – Skalna Brama.",
+            "tips": null
+          },
+          "zh": {
+            "name": "Andrzejówka, parking（步道起点）",
+            "description": "这里是路线 Andrzejówka – Skalna Brama 的起点。",
+            "tips": null
+          }
+        }
+      }
+    },
+    {
+      "kind": "trail",
+      "body": {
+        "peak_slug": "sredniak-sowie",
+        "slug": "sredniak-sowie-3u62t",
+        "start_point_name": "Sokołowsko, poczta",
+        "end_point_name": "Mieroszów",
+        "distance_km": 23.0,
+        "time_min": 418,
+        "elevation_gain_m": 713,
+        "difficulty": null,
+        "route_type": "point-to-point",
+        "active": true,
+        "source_url": "https://mapa-turystyczna.pl/route/3u62t",
+        "last_verified_at": "2026-12-06T00:00:00Z",
+        "map_url": "https://mapa-turystyczna.pl/route/3u62t",
+        "gpx_url": "https://mapa-turystyczna.pl/route/3u62t.gpx",
+        "route_geometry": null,
+        "geometry_source_url": null,
+        "geometry_verified_at": null,
+        "i18n": {
+          "pl": {
+            "name": "Sokołowsko – Mieroszów",
+            "description": "Początek: Sokołowsko, poczta. Koniec: Mieroszów. Dystans i czas dotyczą całego wariantu podanego przez Mapa Turystyczna.",
+            "notes": "Sprawdź dojście do początku i powrót z końca trasy."
+          },
+          "en": {
+            "name": "Sokołowsko – Mieroszów",
+            "description": "Start: Sokołowsko, poczta. Finish: Mieroszów. Distance and time cover the full itinerary published by Mapa Turystyczna.",
+            "notes": "Plan how to reach the start and get back from the finish."
+          },
+          "ua": {
+            "name": "Sokołowsko – Mieroszów",
+            "description": "Початок: Sokołowsko, poczta. Кінець: Mieroszów. Відстань і час наведено для всього маршруту Mapa Turystyczna.",
+            "notes": "Заздалегідь сплануйте підхід до початку та повернення з кінцевої точки."
+          },
+          "zh": {
+            "name": "Sokołowsko – Mieroszów",
+            "description": "起点：Sokołowsko, poczta。终点：Mieroszów。距离和时间按 Mapa Turystyczna 公布的完整路线计算。",
+            "notes": "请提前规划前往起点及从终点返回的交通。"
+          }
+        },
+        "distance_source_url": "https://mapa-turystyczna.pl/route/3u62t",
+        "distance_verified_at": "2026-12-06T00:00:00Z",
+        "elevation_gain_source_url": "https://mapa-turystyczna.pl/route/3u62t",
+        "elevation_gain_verified_at": "2026-12-06T00:00:00Z",
+        "time_source_url": "https://mapa-turystyczna.pl/route/3u62t",
+        "time_verified_at": "2026-12-06T00:00:00Z"
+      }
+    },
+    {
+      "kind": "poi",
+      "body": {
+        "peak_slug": "sredniak-sowie",
+        "trail_id": null,
+        "type_slug": "trailhead",
+        "latitude": 50.68728,
+        "longitude": 16.237206,
+        "active": true,
+        "source_url": "https://mapa-turystyczna.pl/route/3u62t",
+        "last_verified_at": "2026-12-06T00:00:00Z",
+        "website_url": null,
+        "google_maps_url": null,
+        "i18n": {
+          "pl": {
+            "name": "Sokołowsko, poczta — początek trasy",
+            "description": "Tu rozpoczyna się wariant Sokołowsko – Mieroszów.",
+            "tips": null
+          },
+          "en": {
+            "name": "Sokołowsko, poczta — trailhead",
+            "description": "The Sokołowsko – Mieroszów itinerary starts here.",
+            "tips": null
+          },
+          "ua": {
+            "name": "Sokołowsko, poczta — початок маршруту",
+            "description": "Тут починається маршрут Sokołowsko – Mieroszów.",
+            "tips": null
+          },
+          "zh": {
+            "name": "Sokołowsko, poczta（步道起点）",
+            "description": "这里是路线 Sokołowsko – Mieroszów 的起点。",
+            "tips": null
+          }
+        }
+      }
+    },
+    {
+      "kind": "trail",
+      "body": {
+        "peak_slug": "iwinka",
+        "slug": "iwinka-1h2l",
+        "start_point_name": "Przełęcz Płoszczyna",
+        "end_point_name": "Bielice, leśniczówka",
+        "distance_km": 11.1,
+        "time_min": 205,
+        "elevation_gain_m": 359,
+        "difficulty": null,
+        "route_type": "point-to-point",
+        "active": true,
+        "source_url": "https://mapa-turystyczna.pl/route/1h2l",
+        "last_verified_at": "2026-12-06T00:00:00Z",
+        "map_url": "https://mapa-turystyczna.pl/route/1h2l",
+        "gpx_url": "https://mapa-turystyczna.pl/route/1h2l.gpx",
+        "route_geometry": null,
+        "geometry_source_url": null,
+        "geometry_verified_at": null,
+        "i18n": {
+          "pl": {
+            "name": "Przełęcz Płoszczyna – Bielice",
+            "description": "Początek: Przełęcz Płoszczyna. Koniec: Bielice, leśniczówka. Dystans i czas dotyczą całego wariantu podanego przez Mapa Turystyczna.",
+            "notes": "Trasa prowadzi w rejonie szczytu. Osobno zaplanuj powrót."
+          },
+          "en": {
+            "name": "Przełęcz Płoszczyna – Bielice",
+            "description": "Start: Przełęcz Płoszczyna. Finish: Bielice, leśniczówka. Distance and time cover the full itinerary published by Mapa Turystyczna.",
+            "notes": "This route passes through the summit area. Plan the return separately."
+          },
+          "ua": {
+            "name": "Przełęcz Płoszczyna – Bielice",
+            "description": "Початок: Przełęcz Płoszczyna. Кінець: Bielice, leśniczówka. Відстань і час наведено для всього маршруту Mapa Turystyczna.",
+            "notes": "Маршрут проходить поблизу вершини. Зворотний шлях сплануйте окремо."
+          },
+          "zh": {
+            "name": "Przełęcz Płoszczyna – Bielice",
+            "description": "起点：Przełęcz Płoszczyna。终点：Bielice, leśniczówka。距离和时间按 Mapa Turystyczna 公布的完整路线计算。",
+            "notes": "路线经过山顶附近。请另行规划返程。"
+          }
+        },
+        "distance_source_url": "https://mapa-turystyczna.pl/route/1h2l",
+        "distance_verified_at": "2026-12-06T00:00:00Z",
+        "elevation_gain_source_url": "https://mapa-turystyczna.pl/route/1h2l",
+        "elevation_gain_verified_at": "2026-12-06T00:00:00Z",
+        "time_source_url": "https://mapa-turystyczna.pl/route/1h2l",
+        "time_verified_at": "2026-12-06T00:00:00Z"
+      }
+    },
+    {
+      "kind": "poi",
+      "body": {
+        "peak_slug": "iwinka",
+        "trail_id": null,
+        "type_slug": "trailhead",
+        "latitude": 50.225881,
+        "longitude": 16.921876,
+        "active": true,
+        "source_url": "https://mapa-turystyczna.pl/route/1h2l",
+        "last_verified_at": "2026-12-06T00:00:00Z",
+        "website_url": null,
+        "google_maps_url": null,
+        "i18n": {
+          "pl": {
+            "name": "Przełęcz Płoszczyna — początek trasy",
+            "description": "Tu rozpoczyna się wariant Przełęcz Płoszczyna – Bielice.",
+            "tips": null
+          },
+          "en": {
+            "name": "Przełęcz Płoszczyna — trailhead",
+            "description": "The Przełęcz Płoszczyna – Bielice itinerary starts here.",
+            "tips": null
+          },
+          "ua": {
+            "name": "Przełęcz Płoszczyna — початок маршруту",
+            "description": "Тут починається маршрут Przełęcz Płoszczyna – Bielice.",
+            "tips": null
+          },
+          "zh": {
+            "name": "Przełęcz Płoszczyna（步道起点）",
+            "description": "这里是路线 Przełęcz Płoszczyna – Bielice 的起点。",
+            "tips": null
+          }
+        }
+      }
+    },
+    {
+      "kind": "trail",
+      "body": {
+        "peak_slug": "naroza",
+        "slug": "naroza-3co2t",
+        "start_point_name": "Narożnik",
+        "end_point_name": "Lisia Przełęcz, parking",
+        "distance_km": 13.5,
+        "time_min": 238,
+        "elevation_gain_m": 286,
+        "difficulty": null,
+        "route_type": "point-to-point",
+        "active": true,
+        "source_url": "https://mapa-turystyczna.pl/route/3co2t",
+        "last_verified_at": "2026-12-06T00:00:00Z",
+        "map_url": "https://mapa-turystyczna.pl/route/3co2t",
+        "gpx_url": "https://mapa-turystyczna.pl/route/3co2t.gpx",
+        "route_geometry": null,
+        "geometry_source_url": null,
+        "geometry_verified_at": null,
+        "i18n": {
+          "pl": {
+            "name": "Narożnik – Lisia Przełęcz",
+            "description": "Początek: Narożnik. Koniec: Lisia Przełęcz, parking. Dystans i czas dotyczą całego wariantu podanego przez Mapa Turystyczna.",
+            "notes": "Sprawdź dojście do początku i powrót z końca trasy."
+          },
+          "en": {
+            "name": "Narożnik – Lisia Przełęcz",
+            "description": "Start: Narożnik. Finish: Lisia Przełęcz, parking. Distance and time cover the full itinerary published by Mapa Turystyczna.",
+            "notes": "Plan how to reach the start and get back from the finish."
+          },
+          "ua": {
+            "name": "Narożnik – Lisia Przełęcz",
+            "description": "Початок: Narożnik. Кінець: Lisia Przełęcz, parking. Відстань і час наведено для всього маршруту Mapa Turystyczna.",
+            "notes": "Заздалегідь сплануйте підхід до початку та повернення з кінцевої точки."
+          },
+          "zh": {
+            "name": "Narożnik – Lisia Przełęcz",
+            "description": "起点：Narożnik。终点：Lisia Przełęcz, parking。距离和时间按 Mapa Turystyczna 公布的完整路线计算。",
+            "notes": "请提前规划前往起点及从终点返回的交通。"
+          }
+        },
+        "distance_source_url": "https://mapa-turystyczna.pl/route/3co2t",
+        "distance_verified_at": "2026-12-06T00:00:00Z",
+        "elevation_gain_source_url": "https://mapa-turystyczna.pl/route/3co2t",
+        "elevation_gain_verified_at": "2026-12-06T00:00:00Z",
+        "time_source_url": "https://mapa-turystyczna.pl/route/3co2t",
+        "time_verified_at": "2026-12-06T00:00:00Z"
+      }
+    },
+    {
+      "kind": "poi",
+      "body": {
+        "peak_slug": "naroza",
+        "trail_id": null,
+        "type_slug": "trailhead",
+        "latitude": 50.459362,
+        "longitude": 16.347474,
+        "active": true,
+        "source_url": "https://mapa-turystyczna.pl/route/3co2t",
+        "last_verified_at": "2026-12-06T00:00:00Z",
+        "website_url": null,
+        "google_maps_url": null,
+        "i18n": {
+          "pl": {
+            "name": "Narożnik — początek trasy",
+            "description": "Tu rozpoczyna się wariant Narożnik – Lisia Przełęcz.",
+            "tips": null
+          },
+          "en": {
+            "name": "Narożnik — trailhead",
+            "description": "The Narożnik – Lisia Przełęcz itinerary starts here.",
+            "tips": null
+          },
+          "ua": {
+            "name": "Narożnik — початок маршруту",
+            "description": "Тут починається маршрут Narożnik – Lisia Przełęcz.",
+            "tips": null
+          },
+          "zh": {
+            "name": "Narożnik（步道起点）",
+            "description": "这里是路线 Narożnik – Lisia Przełęcz 的起点。",
+            "tips": null
+          }
+        }
+      }
+    },
+    {
+      "kind": "trail",
+      "body": {
+        "peak_slug": "ostry-wierch",
+        "slug": "ostry-wierch-vdqm",
+        "start_point_name": "Pod Ostrym Wierchem",
+        "end_point_name": "Wysowa-Zdrój",
+        "distance_km": 14.2,
+        "time_min": 249,
+        "elevation_gain_m": 318,
+        "difficulty": null,
+        "route_type": "point-to-point",
+        "active": true,
+        "source_url": "https://mapa-turystyczna.pl/route/vdqm",
+        "last_verified_at": "2026-12-06T00:00:00Z",
+        "map_url": "https://mapa-turystyczna.pl/route/vdqm",
+        "gpx_url": "https://mapa-turystyczna.pl/route/vdqm.gpx",
+        "route_geometry": null,
+        "geometry_source_url": null,
+        "geometry_verified_at": null,
+        "i18n": {
+          "pl": {
+            "name": "Pod Ostrym Wierchem – Wysowa-Zdrój",
+            "description": "Początek: Pod Ostrym Wierchem. Koniec: Wysowa-Zdrój. Dystans i czas dotyczą całego wariantu podanego przez Mapa Turystyczna.",
+            "notes": "Sprawdź dojście do początku i powrót z końca trasy."
+          },
+          "en": {
+            "name": "Pod Ostrym Wierchem – Wysowa-Zdrój",
+            "description": "Start: Pod Ostrym Wierchem. Finish: Wysowa-Zdrój. Distance and time cover the full itinerary published by Mapa Turystyczna.",
+            "notes": "Plan how to reach the start and get back from the finish."
+          },
+          "ua": {
+            "name": "Pod Ostrym Wierchem – Wysowa-Zdrój",
+            "description": "Початок: Pod Ostrym Wierchem. Кінець: Wysowa-Zdrój. Відстань і час наведено для всього маршруту Mapa Turystyczna.",
+            "notes": "Заздалегідь сплануйте підхід до початку та повернення з кінцевої точки."
+          },
+          "zh": {
+            "name": "Pod Ostrym Wierchem – Wysowa-Zdrój",
+            "description": "起点：Pod Ostrym Wierchem。终点：Wysowa-Zdrój。距离和时间按 Mapa Turystyczna 公布的完整路线计算。",
+            "notes": "请提前规划前往起点及从终点返回的交通。"
+          }
+        },
+        "distance_source_url": "https://mapa-turystyczna.pl/route/vdqm",
+        "distance_verified_at": "2026-12-06T00:00:00Z",
+        "elevation_gain_source_url": "https://mapa-turystyczna.pl/route/vdqm",
+        "elevation_gain_verified_at": "2026-12-06T00:00:00Z",
+        "time_source_url": "https://mapa-turystyczna.pl/route/vdqm",
+        "time_verified_at": "2026-12-06T00:00:00Z"
+      }
+    },
+    {
+      "kind": "poi",
+      "body": {
+        "peak_slug": "ostry-wierch",
+        "trail_id": null,
+        "type_slug": "trailhead",
+        "latitude": 49.43656,
+        "longitude": 21.123966,
+        "active": true,
+        "source_url": "https://mapa-turystyczna.pl/route/vdqm",
+        "last_verified_at": "2026-12-06T00:00:00Z",
+        "website_url": null,
+        "google_maps_url": null,
+        "i18n": {
+          "pl": {
+            "name": "Pod Ostrym Wierchem — początek trasy",
+            "description": "Tu rozpoczyna się wariant Pod Ostrym Wierchem – Wysowa-Zdrój.",
+            "tips": null
+          },
+          "en": {
+            "name": "Pod Ostrym Wierchem — trailhead",
+            "description": "The Pod Ostrym Wierchem – Wysowa-Zdrój itinerary starts here.",
+            "tips": null
+          },
+          "ua": {
+            "name": "Pod Ostrym Wierchem — початок маршруту",
+            "description": "Тут починається маршрут Pod Ostrym Wierchem – Wysowa-Zdrój.",
+            "tips": null
+          },
+          "zh": {
+            "name": "Pod Ostrym Wierchem（步道起点）",
+            "description": "这里是路线 Pod Ostrym Wierchem – Wysowa-Zdrój 的起点。",
+            "tips": null
+          }
+        }
+      }
+    }
+  ]
+}
