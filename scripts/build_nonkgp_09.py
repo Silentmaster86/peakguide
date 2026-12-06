@@ -109,7 +109,7 @@ def generate():
 
 
 def render_package(data, key, applied_notice, *, before_parent_check='', after_removal=''):
-    if key not in {'nonkgp-09', 'nonkgp-10', 'nonkgp-11', 'nonkgp-12', 'nonkgp-13'}:
+    if key not in {'nonkgp-09', 'nonkgp-10', 'nonkgp-11', 'nonkgp-12', 'nonkgp-13', 'nonkgp-14'}:
         raise ValueError('Unknown catalogue package')
     quoted_key = "'" + key + "'"
     receipt_check = CHECK_RECEIPT.replace('{record_count}', str(len(data['records'])))

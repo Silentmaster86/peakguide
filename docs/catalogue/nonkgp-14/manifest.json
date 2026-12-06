@@ -1,0 +1,211 @@
+{
+ "version": 1,
+ "peaks": [
+  {
+   "id": 52,
+   "slug": "dzikowiec",
+   "range_id": 12,
+   "latitude": 50.723889,
+   "longitude": 16.205833,
+   "elevation_m": 836,
+   "is_korona": false,
+   "active": true
+  },
+  {
+   "id": 32,
+   "slug": "maly-snieznik",
+   "range_id": 2,
+   "latitude": 50.1914,
+   "longitude": 16.8153,
+   "elevation_m": 1327,
+   "is_korona": false,
+   "active": true
+  }
+ ],
+ "ranges": [
+  {
+   "id": 12,
+   "slug": "gory-walbrzyskie"
+  },
+  {
+   "id": 2,
+   "slug": "masyw-snieznika"
+  }
+ ],
+ "records": [
+  {
+   "kind": "trail",
+   "body": {
+    "peak_slug": "dzikowiec",
+    "slug": "dzikowiec-andrzejowka",
+    "start_point_name": "Schronisko PTTK Andrzejówka",
+    "end_point_name": "Dzikowiec Wielki",
+    "distance_km": 10.4,
+    "time_min": 194,
+    "elevation_gain_m": 386,
+    "difficulty": null,
+    "route_type": "point-to-point",
+    "active": true,
+    "source_url": "https://mapa-turystyczna.pl/route?q=50.684909,16.278203;50.723889,16.205833",
+    "last_verified_at": "2026-12-06T00:00:00Z",
+    "map_url": "https://mapa-turystyczna.pl/route?q=50.684909,16.278203;50.723889,16.205833",
+    "gpx_url": "https://mapa-turystyczna.pl/route/export?q=50.684909,16.278203;50.723889,16.205833",
+    "route_geometry": null,
+    "geometry_source_url": null,
+    "geometry_verified_at": null,
+    "i18n": {
+     "pl": {
+      "name": "Schronisko PTTK Andrzejówka – Dzikowiec Wielki",
+      "description": "Początek: Schronisko PTTK Andrzejówka. Koniec: Dzikowiec Wielki. Dystans i czas dotyczą całego wariantu wyznaczonego w planerze Mapa Turystyczna.",
+      "notes": "Cała trasa prowadzi znakowanymi szlakami. Osobno zaplanuj powrót."
+     },
+     "en": {
+      "name": "Schronisko PTTK Andrzejówka – Dzikowiec Wielki",
+      "description": "Start: Schronisko PTTK Andrzejówka. Finish: Dzikowiec Wielki. Distance and time cover the full itinerary planned with Mapa Turystyczna.",
+      "notes": "The whole itinerary follows waymarked trails. Plan the return separately."
+     },
+     "ua": {
+      "name": "Schronisko PTTK Andrzejówka – Dzikowiec Wielki",
+      "description": "Початок: Schronisko PTTK Andrzejówka. Кінець: Dzikowiec Wielki. Відстань і час наведено для всього маршруту, прокладеного в планувальнику Mapa Turystyczna.",
+      "notes": "Увесь маршрут проходить маркованими стежками. Повернення сплануйте окремо."
+     },
+     "zh": {
+      "name": "Schronisko PTTK Andrzejówka – Dzikowiec Wielki",
+      "description": "起点：Schronisko PTTK Andrzejówka。终点：Dzikowiec Wielki。距离和时间按 Mapa Turystyczna 路线规划器给出的完整路线计算。",
+      "notes": "全程沿有标记的步道行走。请另行安排返程。"
+     }
+    },
+    "distance_source_url": "https://mapa-turystyczna.pl/route?q=50.684909,16.278203;50.723889,16.205833",
+    "distance_verified_at": "2026-12-06T00:00:00Z",
+    "elevation_gain_source_url": "https://mapa-turystyczna.pl/route?q=50.684909,16.278203;50.723889,16.205833",
+    "elevation_gain_verified_at": "2026-12-06T00:00:00Z",
+    "time_source_url": "https://mapa-turystyczna.pl/route?q=50.684909,16.278203;50.723889,16.205833",
+    "time_verified_at": "2026-12-06T00:00:00Z"
+   }
+  },
+  {
+   "kind": "poi",
+   "body": {
+    "peak_slug": "dzikowiec",
+    "trail_id": null,
+    "type_slug": "trailhead",
+    "latitude": 50.684909,
+    "longitude": 16.278203,
+    "active": true,
+    "source_url": "https://mapa-turystyczna.pl/route?q=50.684909,16.278203;50.723889,16.205833",
+    "last_verified_at": "2026-12-06T00:00:00Z",
+    "website_url": null,
+    "google_maps_url": null,
+    "i18n": {
+     "pl": {
+      "name": "Schronisko PTTK Andrzejówka — początek trasy",
+      "description": "Tu rozpoczyna się wariant Schronisko PTTK Andrzejówka – Dzikowiec Wielki.",
+      "tips": null
+     },
+     "en": {
+      "name": "Schronisko PTTK Andrzejówka — trailhead",
+      "description": "The Schronisko PTTK Andrzejówka – Dzikowiec Wielki itinerary starts here.",
+      "tips": null
+     },
+     "ua": {
+      "name": "Schronisko PTTK Andrzejówka — початок маршруту",
+      "description": "Тут починається маршрут Schronisko PTTK Andrzejówka – Dzikowiec Wielki.",
+      "tips": null
+     },
+     "zh": {
+      "name": "Schronisko PTTK Andrzejówka（步道起点）",
+      "description": "这里是路线 Schronisko PTTK Andrzejówka – Dzikowiec Wielki 的起点。",
+      "tips": null
+     }
+    }
+   }
+  },
+  {
+   "kind": "trail",
+   "body": {
+    "peak_slug": "maly-snieznik",
+    "slug": "maly-snieznik-miedzygorze",
+    "start_point_name": "Międzygórze, ul. Pocztowa",
+    "end_point_name": "Mały Śnieżnik",
+    "distance_km": 8.9,
+    "time_min": 215,
+    "elevation_gain_m": 769,
+    "difficulty": null,
+    "route_type": "point-to-point",
+    "active": true,
+    "source_url": "https://mapa-turystyczna.pl/route?q=50.22855,16.765037;50.1914,16.8153",
+    "last_verified_at": "2026-12-06T00:00:00Z",
+    "map_url": "https://mapa-turystyczna.pl/route?q=50.22855,16.765037;50.1914,16.8153",
+    "gpx_url": "https://mapa-turystyczna.pl/route/export?q=50.22855,16.765037;50.1914,16.8153",
+    "route_geometry": null,
+    "geometry_source_url": null,
+    "geometry_verified_at": null,
+    "i18n": {
+     "pl": {
+      "name": "Międzygórze, ul. Pocztowa – Mały Śnieżnik",
+      "description": "Początek: Międzygórze, ul. Pocztowa. Koniec: Mały Śnieżnik. Dystans i czas dotyczą całego wariantu wyznaczonego w planerze Mapa Turystyczna.",
+      "notes": "Ostatnie ok. 100 m do wierzchołka prowadzi ścieżką nieoznakowaną. Osobno zaplanuj powrót."
+     },
+     "en": {
+      "name": "Międzygórze, ul. Pocztowa – Mały Śnieżnik",
+      "description": "Start: Międzygórze, ul. Pocztowa. Finish: Mały Śnieżnik. Distance and time cover the full itinerary planned with Mapa Turystyczna.",
+      "notes": "The last ~100 m to the summit follow an unmarked path. Plan the return separately."
+     },
+     "ua": {
+      "name": "Międzygórze, ul. Pocztowa – Mały Śnieżnik",
+      "description": "Початок: Międzygórze, ul. Pocztowa. Кінець: Mały Śnieżnik. Відстань і час наведено для всього маршруту, прокладеного в планувальнику Mapa Turystyczna.",
+      "notes": "Останні ~100 м до вершини проходять немаркованою стежкою. Повернення сплануйте окремо."
+     },
+     "zh": {
+      "name": "Międzygórze, ul. Pocztowa – Mały Śnieżnik",
+      "description": "起点：Międzygórze, ul. Pocztowa。终点：Mały Śnieżnik。距离和时间按 Mapa Turystyczna 路线规划器给出的完整路线计算。",
+      "notes": "到达山顶前最后约 100 米为无标记小路。请另行安排返程。"
+     }
+    },
+    "distance_source_url": "https://mapa-turystyczna.pl/route?q=50.22855,16.765037;50.1914,16.8153",
+    "distance_verified_at": "2026-12-06T00:00:00Z",
+    "elevation_gain_source_url": "https://mapa-turystyczna.pl/route?q=50.22855,16.765037;50.1914,16.8153",
+    "elevation_gain_verified_at": "2026-12-06T00:00:00Z",
+    "time_source_url": "https://mapa-turystyczna.pl/route?q=50.22855,16.765037;50.1914,16.8153",
+    "time_verified_at": "2026-12-06T00:00:00Z"
+   }
+  },
+  {
+   "kind": "poi",
+   "body": {
+    "peak_slug": "maly-snieznik",
+    "trail_id": null,
+    "type_slug": "trailhead",
+    "latitude": 50.22855,
+    "longitude": 16.765037,
+    "active": true,
+    "source_url": "https://mapa-turystyczna.pl/route?q=50.22855,16.765037;50.1914,16.8153",
+    "last_verified_at": "2026-12-06T00:00:00Z",
+    "website_url": null,
+    "google_maps_url": null,
+    "i18n": {
+     "pl": {
+      "name": "Międzygórze, ul. Pocztowa — początek trasy",
+      "description": "Tu rozpoczyna się wariant Międzygórze, ul. Pocztowa – Mały Śnieżnik.",
+      "tips": null
+     },
+     "en": {
+      "name": "Międzygórze, ul. Pocztowa — trailhead",
+      "description": "The Międzygórze, ul. Pocztowa – Mały Śnieżnik itinerary starts here.",
+      "tips": null
+     },
+     "ua": {
+      "name": "Międzygórze, ul. Pocztowa — початок маршруту",
+      "description": "Тут починається маршрут Międzygórze, ul. Pocztowa – Mały Śnieżnik.",
+      "tips": null
+     },
+     "zh": {
+      "name": "Międzygórze, ul. Pocztowa（步道起点）",
+      "description": "这里是路线 Międzygórze, ul. Pocztowa – Mały Śnieżnik 的起点。",
+      "tips": null
+     }
+    }
+   }
+  }
+ ]
+}
