@@ -4,7 +4,13 @@ import { parseCoordinates } from "../utils/coordinates";
 import { SITE_URL, SITE_NAME } from './site';
 
 const DEFAULT_IMAGE = `${SITE_URL}/og-image.jpg`;
-const absoluteUrl = (value) => (value ? new URL(value, SITE_URL).href : DEFAULT_IMAGE);
+function absoluteUrl(value) {
+	try {
+		return value ? new URL(value, SITE_URL).href : DEFAULT_IMAGE;
+	} catch {
+		return DEFAULT_IMAGE;
+	}
+}
 export { SITE_URL, SITE_NAME } from './site';
 
 /**
