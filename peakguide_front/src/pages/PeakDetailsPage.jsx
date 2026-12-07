@@ -307,14 +307,16 @@ export default function PeakDetailsPage({ lang = 'pl' }) {
 
       {peak.cover_image_url ? (
         <figure style={coverFigure}>
-          <img
-            src={peak.cover_image_url}
-            alt={`${peak.name} — ${peak.range_name}`}
-            loading="eager"
-            decoding="async"
-            fetchPriority="high"
-            style={coverImage}
-          />
+          <div style={coverFrame}>
+            <img
+              src={peak.cover_image_url}
+              alt={`${peak.name} — ${peak.range_name}`}
+              loading="eager"
+              decoding="async"
+              fetchPriority="high"
+              style={coverImage}
+            />
+          </div>
 
           {peak.cover_image_author ? (
             <figcaption style={coverCaption}>
@@ -1231,6 +1233,14 @@ const coverFigure = {
   display: 'grid',
   justifyItems: 'center',
   margin: '0 0 14px',
+};
+
+// Reserves the photo height so the page does not jump when it loads.
+const coverFrame = {
+  display: 'grid',
+  placeItems: 'center',
+  width: '100%',
+  height: 'min(48svh, 360px)',
 };
 
 const coverImage = {

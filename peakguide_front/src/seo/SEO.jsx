@@ -2,6 +2,9 @@ import { Helmet } from "react-helmet-async";
 import { parseCoordinates } from "../utils/coordinates";
 
 import { SITE_URL, SITE_NAME } from './site';
+
+const DEFAULT_IMAGE = `${SITE_URL}/og-image.jpg`;
+const absoluteUrl = (value) => (value ? new URL(value, SITE_URL).href : DEFAULT_IMAGE);
 export { SITE_URL, SITE_NAME } from './site';
 
 /**
@@ -15,6 +18,7 @@ export function SEO({
 	type = "website",
 }) {
 	const url = canonical;
+	const imageUrl = absoluteUrl(image);
 
 	return (
 		<Helmet>
@@ -27,16 +31,17 @@ export function SEO({
 
 			{/* OpenGraph */}
 			<meta property='og:type' content={type} />
+			<meta property='og:site_name' content={SITE_NAME} />
 			<meta property='og:title' content={title} />
 			<meta property='og:description' content={description} />
 			{url && <meta property='og:url' content={url} />}
-			{image && <meta property='og:image' content={image} />}
+			<meta property='og:image' content={imageUrl} />
 
 			{/* Twitter */}
 			<meta name='twitter:card' content='summary_large_image' />
 			<meta name='twitter:title' content={title} />
 			<meta name='twitter:description' content={description} />
-			{image && <meta name='twitter:image' content={image} />}
+			<meta name='twitter:image' content={imageUrl} />
 		</Helmet>
 	);
 }
@@ -82,6 +87,7 @@ export function PeakSEO({ peak, lang = "pl" }) {
 				title={title}
 				description={description}
 				canonical={canonical}
+				image={peak.cover_image_url}
 				type='article'
 			/>
 

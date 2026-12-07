@@ -135,6 +135,7 @@ const contentCol = {
 
 const main = {
 	width: '100%',
+	minHeight: '100svh',
 	padding: '10px 0 24px',
 	flex: 1,
 };
