@@ -1,236 +1,118 @@
 # PeakGuide
 
-Aktualny raport i wykonane poprawki: [audyt 7 listopada 2026](docs/audit/2026-11-07/raport.md).
-[Gotowe commity](docs/audit/2026-11-07/commity.md) · [Kolejność wdrożenia](docs/audit/2026-11-07/wdrozenie.md).
-[Masz tylko produkcyjny Supabase? Przygotowanie stagingu](docs/audit/2026-11-08/staging.md).
-[Weryfikacja definicji bazy i test współbieżności — 9 listopada](docs/audit/2026-11-09/database-findings.md).
-[Potwierdzone uprawnienia i poprawka ochrony administratorów](docs/audit/2026-11-09/access-verification.md).
-[Brakująca funkcja usuwania kont — kod, testy i wdrożenie](docs/audit/2026-11-09/edge-function.md).
+**A multilingual mountain guide and hike planner: peaks, trails with GPX, trailheads, weather and personal summit progress.**
 
-Testy aktywnego frontendu: `cd peakguide_front && npm ci && npm run check`;
-przeglądarka: `npm run test:e2e`. Testy archiwalnego backendu w `_archive/`
-nie zastępują sprawdzenia obecnego Supabase.
+🌍 **Live:** [peak-guide.netlify.app](https://peak-guide.netlify.app) · 🇵🇱 🇬🇧 🇺🇦 🇨🇳 · light & dark theme
 
-**PeakGuide** is a full-stack web application for exploring the **Crown of Polish Mountains (Korona Gór Polski)** and other mountain peaks.
+![PeakGuide home page](docs/screenshots/release/home.jpg)
 
-This project was built as a **portfolio-grade MVP**, focusing on clean architecture, real API integration, multilingual support, and scalable backend design — similar to a production travel or outdoor platform.
+| | |
+|---|---|
+| **Catalogue** | 86 peaks in 5 countries, incl. the full Crown of Polish Mountains (Korona Gór Polski, 28 peaks), 78 trails with map and GPX links, trailheads and points of interest |
+| **Quality** | 223 unit tests (Vitest), 406 browser tests (Playwright, desktop + mobile), Firefox and WebKit run in CI |
+| **Lighthouse (home)** | Performance 97 desktop / 98 mobile, Accessibility 100, SEO 100 |
+| **Security** | Row Level Security, role checks in the database for admin writes, CSP and HSTS headers |
 
 ---
 
-## 🌍 Live Demo
+## The problem
 
-[Frontend](https://peak-guide.netlify.app/)
----
+Planning a day in the mountains usually means jumping between a peak list, a trail map, a GPX download, a car-park search and a weather site. PeakGuide puts those in one place: pick a peak, see how to get there, which trail to take, where it starts and what the weather will be. Hikers collecting the Crown of Polish Mountains can tick off summits and track their progress.
 
-## 🎯 Project Purpose
+## Features
 
-PeakGuide was created to demonstrate:
+- **Search with suggestions** for peaks, ranges and trails, straight from the home page.
+- **Peak map** with clustering, place names, borders and a satellite layer.
+- **Trail filters** by difficulty, duration and elevation gain; each trail links to a map and a GPX file.
+- **Trailheads** page showing where each trail starts.
+- **Weather** forecast for every peak (temperature, wind, precipitation, sunrise and sunset).
+- **Personal progress:** signed-in users mark summits; the profile shows summit cards with elevation, a KGP badge and a Crown of Polish Mountains counter.
+- **Four languages** for both the interface and the catalogue content, with correct plural forms (*86 szczytów, 78 tras, 5 krajów*).
+- **Admin panel:** edit peaks, trails, POIs, users and contact messages; jump from a peak straight to its trails and POIs.
+- **Link previews** for LinkedIn, X and messengers (static Open Graph tags for crawlers, per-page tags in the browser).
 
-- Full-stack architecture using React and Supabase
-- Real database integration (no mock data)
-- Multilingual content management (UI + database i18n)
-- Role-based administration system
-- Scalable project structure
-- Production-style deployment workflow
-- Geographic data handling for mountain locations
+| Peak page | Peak map |
+|---|---|
+| ![Rysy peak page](docs/screenshots/release/peak-details.jpg) | ![Peak map](docs/screenshots/release/map.jpg) |
+| **Trails with filters** | **Weather** |
+| ![Trails](docs/screenshots/release/trails.jpg) | ![Weather](docs/screenshots/release/weather.jpg) |
 
-The goal was to build something closer to a **real-world product** rather than just a UI portfolio demo.
-
----
-
-## 🧱 Tech Stack
-
-### Frontend
-
-- React (Vite)
-- React Router
-- Custom hooks (`useAsync`, `useMediaQuery`)
-- Responsive design
-- Leaflet / React Leaflet
-- Multilingual UI (PL / EN / UA / ZH)
-- ESLint
-
-### Backend Services
-
-- Supabase Authentication
-- Supabase PostgreSQL
-- Supabase ROW Level Security (RLS)
-- Supabase REST API
-- Supabase Storage (planned)
-
-### Database
-
-- `peaks_i18n`
-- `mountain_ranges_i18n`
-- `trails_i18n`
-- `pois_i18n`
-
-### Testing
-
-- Vitest
-- Supertest
-- API smoke tests
-
-### Deployment
-
-- Netlify — Frontend
-- Supabase — Authentication, Database & Storage
+<p>
+  <img src="docs/screenshots/release/mobile-home.jpg" alt="Mobile home page" width="260" />
+  <img src="docs/screenshots/release/mobile-peak.jpg" alt="Mobile peak page" width="260" />
+</p>
 
 ---
 
-## ✨ Core Features (MVP)
+## Architecture
 
-### Public Features
+```
+Browser (React 19 SPA, Vite, React Router, Leaflet)
+   │
+   ├── Supabase  ── Auth (sign-up, password reset, account e-mails)
+   │             ── PostgreSQL + Row Level Security (catalogue, profiles, summits, messages)
+   │             ── RPC functions for admin writes (e.g. admin_save_peak)
+   │             ── Edge Functions (Deno): admin-delete-user, welcome-email
+   │
+   └── Netlify   ── static hosting, security headers, deploy preview for every PR
+                 ── Functions: weather proxy to Open-Meteo
+```
 
-- 🌍 Multilingual Interface (PL / EN / UA / ZH)
-- ⛰️ Mountain Peaks Catalogue
-- 🏔️ Mountain Range Directory
-- 📄 Detailed Peak Pages
-- 🔎 Filtering by Mountain Range
-- 🧭 Breadcrumb Navigation
-- 📱 Responsive Design
-- 🖼️ Language-Specific Backgrounds
-- 🗺️ Geographic Coordinates Integration
+| Folder | What's inside |
+|---|---|
+| `peakguide_front/` | React app, Netlify functions, Vitest and Playwright tests |
+| `supabase/` | SQL migrations, Edge Functions, database tests |
+| `scripts/` | Python generators for catalogue batches and elevation profiles |
+| `docs/catalogue/` | Reviewed catalogue batches (`verify.sql`, `apply.sql`, `rollback.sql`, manifest, sources) |
+| `docs/audit/` | Security, database and performance audits |
+| `_archive/` | Earlier Express + Prisma backend, kept for reference |
 
-### Admin (API-ready structure)
+## Key decisions
 
-- 🔐 Role-Based Access Control
-- 👥 User Management
-- 📨 Contact Message Management
-- ⛰️ Peak Management
-- ⚙️ Expandable Admin Dashboard
+- **Security lives in the database, not the UI.** Tables are protected with Row Level Security. Anonymous users can only read the public catalogue; profiles, summits and messages are visible only to their owner or an admin. Admin writes are checked by RLS policies and database functions such as `admin_save_peak`, so hiding a button is never the only protection.
+- **Catalogue data is reviewed before it goes live.** New peaks, trails and photos arrive as batches generated by Python scripts. CI regenerates each batch (`--check`) and runs it against a fresh PostgreSQL. In production the batch is applied by hand: `verify.sql` → `apply.sql` → `verify.sql`, with a `rollback.sql` for undoing it. Applied batches leave a receipt in a private, RLS-protected table.
+- **No made-up data.** A trail is only added when its route, start point and source can be verified; photos only with a known author and a free licence. Where that wasn't possible (e.g. a closed trail, a GPX that doesn't match the described route), the gap is documented in the batch README instead of being filled with guesses.
+- **Translations are data.** Peaks, ranges, trails and POIs have `*_i18n` tables, so a new language does not need new code.
+- **Link previews in an SPA.** Crawlers don't run JavaScript, so `index.html` carries static Open Graph tags, and `react-helmet-async` replaces them with per-page tags (e.g. the peak's cover photo) once the app starts.
 
----
+## Testing and CI
 
-## 🏗️ Project Structure
+Every pull request runs GitHub Actions and gets its own Netlify preview:
 
-peakguide_front/          # React + Supabase application
-legacy_peakguide_api/     # Archived Express backend
-docs/
+- `frontend`: ESLint, Vitest, Node tests for the weather functions, production build, Playwright on Chromium (desktop and mobile).
+- `cross-browser`: Playwright on Firefox and WebKit.
+- `data-and-transactions`: SQL tests on PostgreSQL (admin functions, profile protection, concurrent writes, catalogue batches).
+- `account-emails`: Deno and Node tests for the e-mail templates and the welcome-email function.
 
----
+Run locally:
 
-## 🧩 Architecture Overview
+```bash
+cd peakguide_front
+cp .env.example .env.local   # point it at a staging Supabase project
+npm ci
+npm run dev                  # http://localhost:5173
+npm run check                # lint, unit tests, build
+npm run test:e2e             # Playwright
+```
 
-### Frontend
+## How it was built
 
-- Feature-based structure
-- Reusable UI components
-- Dedicated API layer
-- Custom hooks for business logic
-- Role-aware rendering
-- Route-based navigation
+I built PeakGuide as the tech lead of a small team of AI coding agents (Devin, Codex, ChatGPT). I split the work into issues, each agent worked on its own branch and opened a pull request, and CI plus automated code review caught problems before they reached me. I set the direction, reviewed the results, ran production migrations myself and made every merge decision.
 
-### Backend Services
+The main lesson: agents write code fast, but a person still has to own the rules — data sources, security and what "done" means. More than once I stopped a trail from going live because its source could not be verified.
 
-PeakGuide currently uses Supabase as its backend platform:
+## Status and next steps
 
-- Authentication
-- Database
-- Role Management
-- Row Level Security
-- REST API Access
+The app is live and feature-complete for the current scope. Known gaps are data, not code: a few peaks without a licensed cover photo, a few without a verified trail. Possible next steps: page transitions and server-side rendering of peak pages for faster mobile loading.
 
-A legacy Express + Prisma backend is preserved in the repository for educational and
-reference purposes.
+## Project documentation
 
----
+- [Audits](docs/audit/): security, database, access and performance reports (in Polish)
+- [Catalogue batches](docs/catalogue/): sources and SQL for every data import
+- [Staging setup](docs/audit/2026-11-08/staging.md): how to test writes without touching production
 
-## 📸 Screenshots
+## Author
 
-## Frontend
+**Przemysław Pietkun**: Frontend / Full-Stack Developer
 
-### Home page
-
-![Home](/docs/screenshots/front/01-home.png)
-
-### Peaks list page
-
-![Peaks List](/docs/screenshots/front/02-peak-list.png)
-
-### Peak details page
-
-![Peak details](/docs/screenshots/front/03-peak-details.png)
-
-### Peak map page
-
-![Map](/docs/screenshots/front/04-map.png)
-
-### Admin Panel page
-
-![Admin Panel](/docs/screenshots/front/05-admin-panel.png)
-
-### Mobile Home page
-
-![Mobile Home](/docs/screenshots/front/06-mobile-home.png)
-
-### Mobile peaks list page
-
-![Mobile peaks list](/docs/screenshots/front/07-mobile-peaks.png)
-
----
-
-## 🏔️ Future Development
-
-- 🥾 Hiking routes & trailheads
-
-- 🗺️ GPX track support
-
-- ⏱️ Estimated hiking time
-
-- ⭐ User progress tracking
-
-- 📷 Image Uploads via Supabase Storage
-
-- 📍 Nearby Points of Interest
-
-- 🛠️ Extended Admin Tools
-
-The current architecture is intentionally designed to support these future expansion.
-
----
-
-## 🧠 What I Learned
-
-Through this project I gained practical experience in:
-
-- Building scalable React applications
-- Designing multilingual database structures
-- Working with PostgreSQL and geographic data
-- Implementing role-based authorization
-- Integrating Supabase Authentication
-- Managing application deployment with Netlify and Supabase
-- Migrating a project from a custom Express backend to a modern Backend-as-a-Service architecture
-- Structuring projects using production-oriented patterns
-
----
-
-## 📌 Status
-
-### Production-Ready MVP — Actively Expanding
-
-The core browsing experience is complete and stable.
-
-Current development focuses on:
-
-- Hiking routes
-- Trail management
-- Points of interest
-- User progress tracking
-- Extended administration tools
-
----
-
-## 👨‍💻 Author
-
-### Przemysław Pietkun
-
-**Frontend / Full-Stack Developer**
-
-- [GitHub](https://github.com/Silentmaster86)
-
-- [LinkedIn](https://www.linkedin.com/in/przemyslaw-pietkun-front-end-dev)
-
-- [Portfolio](https://przemyslawpietkun.co.uk)
-
----
+[GitHub](https://github.com/Silentmaster86) · [LinkedIn](https://www.linkedin.com/in/przemyslaw-pietkun-front-end-dev) · [Portfolio](https://przemyslawpietkun.co.uk)
