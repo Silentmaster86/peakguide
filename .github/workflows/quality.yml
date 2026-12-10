@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   account-emails:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -27,7 +27,7 @@ jobs:
       - run: deno test --allow-env --allow-read --allow-sys supabase/tests/welcome_email_mime.test.ts
       - run: deno test --allow-env --allow-read --allow-sys supabase/tests/welcome_dashboard.test.ts
   cross-browser:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     defaults:
       run:
         working-directory: peakguide_front
@@ -50,7 +50,7 @@ jobs:
           path: peakguide_front/playwright-report
           retention-days: 7
   frontend:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     defaults:
       run:
         working-directory: peakguide_front
@@ -77,7 +77,7 @@ jobs:
           path: peakguide_front/playwright-report
           retention-days: 7
   data-and-transactions:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     services:
       postgres:
         image: postgis/postgis:16-3.5
